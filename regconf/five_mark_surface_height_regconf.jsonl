@@ -1,0 +1,11 @@
+{"row": "560,561,576,600,602", "status": "complete", "height": 40, "seed": [0, 1, 2], "steps": [[0, 3], [1, 4], [4, 5], [2, 6]], "closing": 3, "visited": [10488, 14226, 504, 0, 0], "found": []}
+{"row": "560,561,578,601,613", "status": "complete", "height": 40, "seed": [0, 1, 2], "steps": [[0, 3], [1, 4], [2, 5], [3, 6]], "closing": 4, "visited": [10488, 14226, 504, 0, 0], "found": []}
+{"row": "560,561,600,601,602", "status": "complete", "height": 40, "seed": [0, 1, 2], "steps": [[0, 3], [1, 4], [3, 5], [2, 6]], "closing": 4, "visited": [10488, 14226, 504, 0, 0], "found": []}
+{"row": "560,561,600,601,609", "status": "complete", "height": 40, "seed": [0, 1, 2], "steps": [[0, 3], [1, 4], [3, 5], [2, 6]], "closing": 4, "visited": [10488, 14226, 504, 0, 0], "found": []}
+{"row": "560,561,601,602,607", "status": "complete", "height": 40, "seed": [0, 1, 2], "steps": [[0, 3], [1, 4], [2, 5], [3, 6]], "closing": 4, "visited": [10488, 14226, 504, 0, 0], "found": []}
+{"row": "560,561,601,606,612", "status": "complete", "height": 40, "seed": [0, 1, 2], "steps": [[0, 3], [1, 4], [2, 5], [3, 6]], "closing": 4, "visited": [10488, 14226, 504, 0, 0], "found": []}
+{"row": "560,567,574,595,612", "status": "complete", "height": 40, "seed": [0, 1, 2], "steps": [[0, 3], [1, 4], [2, 5], [3, 6]], "closing": 4, "visited": [10488, 14226, 14196, 0, 0], "found": []}
+{"row": "560,567,574,603,615", "status": "no triangular chart"}
+{"row": "560,567,591,599,607", "status": "no triangular chart"}
+{"row": "560,567,591,600,609", "status": "no triangular chart"}
+{"row": "560,567,595,599,607", "status": "complete", "height": 40, "seed": [0, 1, 2], "steps": [[0, 3], [1, 4], [3, 5], [2, 6]], "closing": 4, "visited": [10488, 14226, 14196, 0, 0], "found": []}

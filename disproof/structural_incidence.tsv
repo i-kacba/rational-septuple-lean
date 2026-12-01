@@ -1,0 +1,48 @@
+family	key	theorem	witness	in_342
+mirror+3	565,596,601	no_regular_siblings	0135 / 24	0
+mirror+3	581,596,610	no_regular_siblings	1235 / 04	0
+mirror+3	596,601,603	no_three_regular_fifths	24 / 6	0
+mirror+3	596,610,612	no_three_regular_fifths	04 / 6	0
+four marks	0,315,564,600	no_regular_siblings	1256 / 04	0
+four marks	0,315,576,600	no_regular_siblings	1256 / 04	0
+four marks	0,315,595,600	no_regular_siblings	1256 / 04	0
+four marks	0,315,596,600	no_regular_siblings	1256 / 04	0
+four marks	0,315,600,601	no_regular_siblings	1256 / 04	0
+four marks	0,560,586,601	no_regular_siblings	1345 / 06	0
+four marks	0,560,589,604	no_regular_siblings	1456 / 03	0
+four marks	0,560,595,596	no_regular_siblings	0123 / 45	0
+four marks	0,560,596,597	no_regular_siblings	0123 / 56	0
+four marks	0,564,590,605	no_regular_siblings	2345 / 06	0
+four marks	0,564,592,607	no_regular_siblings	2356 / 04	0
+four marks	0,564,595,601	no_regular_siblings	0134 / 25	0
+four marks	0,564,600,612	no_regular_siblings	1256 / 03	0
+four marks	0,565,587,602	no_regular_siblings	1346 / 05	0
+four marks	0,565,590,605	no_regular_siblings	2345 / 06	0
+four marks	0,565,591,606	no_regular_siblings	2346 / 05	0
+four marks	0,565,596,601	no_regular_siblings	0135 / 24	0
+four marks	0,576,588,603	no_regular_siblings	1356 / 04	0
+four marks	0,576,595,611	no_regular_siblings	1234 / 06	0
+four marks	0,576,600,612	no_regular_siblings	1256 / 03	0
+four marks	0,586,596,601	no_regular_siblings	1345 / 06	0
+four marks	0,586,597,601	no_regular_siblings	1345 / 06	0
+four marks	0,586,600,601	no_regular_siblings	1345 / 06	0
+four marks	0,586,601,606	no_regular_siblings	1345 / 06	0
+four marks	0,586,601,607	no_regular_siblings	1345 / 06	0
+four marks	0,595,596,611	no_regular_siblings	1234 / 06	0
+four marks	0,595,600,610	no_regular_siblings	1234 / 05	0
+four marks	0,595,603,610	no_regular_siblings	1234 / 05	0
+four marks	315,405,567,579	no_K23	04 / 123	0
+four marks	315,560,595,596	no_regular_siblings	0123 / 45	0
+four marks	315,561,586,601	no_regular_siblings	1345 / 06	0
+four marks	315,561,588,603	no_regular_siblings	1356 / 04	0
+four marks	315,561,595,598	no_regular_siblings	0124 / 35	0
+four marks	315,567,584,599	no_regular_siblings	1246 / 05	0
+four marks	315,567,591,606	no_regular_siblings	2346 / 05	0
+four marks	315,567,598,601	no_regular_siblings	0145 / 23	0
+four marks	315,583,595,598	no_regular_siblings	1245 / 06	0
+four marks	315,583,597,598	no_regular_siblings	1245 / 06	0
+four marks	315,583,598,602	no_regular_siblings	1245 / 06	0
+regconf	315,405	no_K23	04 / 123	0
+regconf	315,405,637	no_K23	04 / 123	0
+regconf	315,405,638	no_K23	04 / 123	0
+regconf	315,405,642	no_K23	04 / 123	0

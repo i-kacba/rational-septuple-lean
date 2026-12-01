@@ -1,0 +1,6 @@
+'FourPiezasChart.products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourPiezasChart.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourPiezasChart.cross_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourPiezasChart.recover_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourPiezasChart.elliptic_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+CHECK: OK

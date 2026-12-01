@@ -1,0 +1,4 @@
+(568, 4, 4) excluded identically zero entries [] collisions [(2, 5), (4, 6)]
+(568, 5, 4) excluded identically zero entries [] collisions [(4, 6)]
+(568, 5, 5) ordinary over algebraic closure
+(568, 5, 5) parameter fibres 121589939 exact fibres 6 quotient roots 3 guarded decodes 2

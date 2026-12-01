@@ -1,0 +1,7 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /regconf/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /regconf/../venv
+MODEL 315,560,567,568 7
+FACTOR (315, 560, 567, 568) 0 u 100000 7 0
+FACTOR (315, 560, 567, 568) 1 u 100000 5 0
+FACTOR (315, 560, 567, 568) 2 u 100000 9 0
+FACTOR (315, 560, 567, 568) 3 u 100000 8 0

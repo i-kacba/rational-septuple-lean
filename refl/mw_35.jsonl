@@ -1,0 +1,401 @@
+{"kind": "curve", "f": "1/2", "rank": [1, 1], "ngen": 1, "orbits": 20, "anchored": 4, "classes": 4, "best": 0, "best7": 0, "pairs": 41, "single": 0, "both": 0}
+{"kind": "curve", "f": "1/3", "rank": [1, 1], "ngen": 1, "orbits": 20, "anchored": 4, "classes": 4, "best": 0, "best7": 0, "pairs": 41, "single": 0, "both": 0}
+{"kind": "curve", "f": "2/3", "rank": [1, 1], "ngen": 1, "orbits": 20, "anchored": 4, "classes": 4, "best": 0, "best7": 0, "pairs": 41, "single": 0, "both": 0}
+{"kind": "curve", "f": "1/4", "rank": [2, 2], "ngen": 2, "orbits": 248, "anchored": 61, "classes": 4, "best": 0, "best7": 0, "pairs": 7565, "single": 29, "both": 0}
+{"kind": "edge", "f": "3/4", "d": "1/25", "values": ["24/7", "-1/7", "7", "-237336/4139527", "161616/37249"], "regular": false}
+{"kind": "edge", "f": "3/4", "d": "1/25", "values": ["24/7", "-1/7", "7", "6703301412963144/82309487199932167", "3085607332652208/1179273030897025"], "regular": false}
+{"kind": "edge", "f": "3/4", "d": "1/25", "values": ["24/7", "-1/7", "7", "-1444394806262647952948773041504/14939696013105415927911428325889", "368663467958368517940515691111864/69912396741434360624609445285127"], "regular": false}
+{"kind": "curve", "f": "3/4", "rank": [1, 1], "ngen": 1, "orbits": 40, "anchored": 10, "classes": 4, "best": 5, "best7": 0, "pairs": 180, "single": 0, "both": 4, "anchor_edges": 4}
+{"kind": "curve", "f": "1/5", "rank": [2, 2], "ngen": 2, "orbits": 246, "anchored": 59, "classes": 4, "best": 0, "best7": 0, "pairs": 7450, "single": 0, "both": 0}
+{"kind": "curve", "f": "2/5", "rank": [1, 1], "ngen": 1, "orbits": 20, "anchored": 4, "classes": 4, "best": 0, "best7": 0, "pairs": 41, "single": 0, "both": 0}
+{"kind": "curve", "f": "3/5", "rank": [2, 2], "ngen": 2, "orbits": 222, "anchored": 56, "classes": 4, "best": 0, "best7": 0, "pairs": 6052, "single": 26, "both": 0}
+{"kind": "curve", "f": "4/5", "rank": [1, 1], "ngen": 1, "orbits": 20, "anchored": 4, "classes": 4, "best": 0, "best7": 0, "pairs": 41, "single": 0, "both": 0}
+{"kind": "curve", "f": "1/6", "rank": [2, 2], "ngen": 2, "orbits": 225, "anchored": 28, "classes": 8, "best": 0, "best7": 0, "pairs": 3059, "single": 0, "both": 0}
+{"kind": "curve", "f": "5/6", "rank": [2, 2], "ngen": 2, "orbits": 136, "anchored": 33, "classes": 4, "best": 0, "best7": 0, "pairs": 2245, "single": 0, "both": 0}
+{"kind": "curve", "f": "1/7", "rank": [1, 1], "ngen": 1, "orbits": 18, "anchored": 4, "classes": 4, "best": 0, "best7": 0, "pairs": 32, "single": 4, "both": 0}
+{"kind": "curve", "f": "2/7", "rank": [1, 1], "ngen": 1, "orbits": 18, "anchored": 4, "classes": 4, "best": 0, "best7": 0, "pairs": 32, "single": 0, "both": 0}
+{"kind": "curve", "f": "3/7", "rank": [1, 1], "ngen": 1, "orbits": 18, "anchored": 4, "classes": 4, "best": 0, "best7": 0, "pairs": 32, "single": 0, "both": 0}
+{"kind": "curve", "f": "4/7", "rank": [2, 2], "ngen": 2, "orbits": 232, "anchored": 57, "classes": 4, "best": 0, "best7": 0, "pairs": 6613, "single": 0, "both": 0}
+{"kind": "curve", "f": "5/7", "rank": [2, 2], "ngen": 2, "orbits": 174, "anchored": 42, "classes": 4, "best": 0, "best7": 0, "pairs": 3700, "single": 0, "both": 0}
+{"kind": "curve", "f": "6/7", "rank": [1, 1], "ngen": 1, "orbits": 18, "anchored": 4, "classes": 4, "best": 0, "best7": 0, "pairs": 32, "single": 0, "both": 0}
+{"kind": "curve", "f": "1/8", "rank": [1, 1], "ngen": 1, "orbits": 18, "anchored": 4, "classes": 4, "best": 0, "best7": 0, "pairs": 32, "single": 0, "both": 0}
+{"kind": "curve", "f": "3/8", "rank": [2, 2], "ngen": 2, "orbits": 106, "anchored": 26, "classes": 4, "best": 0, "best7": 0, "pairs": 1352, "single": 14, "both": 0}
+{"kind": "curve", "f": "5/8", "rank": [1, 1], "ngen": 1, "orbits": 18, "anchored": 4, "classes": 4, "best": 0, "best7": 0, "pairs": 32, "single": 0, "both": 0}
+{"kind": "curve", "f": "7/8", "rank": [2, 2], "ngen": 2, "orbits": 137, "anchored": 34, "classes": 4, "best": 0, "best7": 0, "pairs": 2278, "single": 16, "both": 0}
+{"kind": "curve", "f": "1/9", "rank": [1, 1], "ngen": 1, "orbits": 18, "anchored": 4, "classes": 4, "best": 0, "best7": 0, "pairs": 32, "single": 0, "both": 0}
+{"kind": "curve", "f": "2/9", "rank": [2, 2], "ngen": 2, "orbits": 259, "anchored": 32, "classes": 8, "best": 0, "best7": 0, "pairs": 4064, "single": 0, "both": 0}
+{"kind": "curve", "f": "4/9", "rank": [2, 2], "ngen": 2, "orbits": 98, "anchored": 24, "classes": 4, "best": 0, "best7": 0, "pairs": 1152, "single": 12, "both": 0}
+{"kind": "curve", "f": "5/9", "rank": [1, 1], "ngen": 1, "orbits": 18, "anchored": 4, "classes": 4, "best": 0, "best7": 0, "pairs": 32, "single": 0, "both": 0}
+{"kind": "curve", "f": "7/9", "rank": [1, 1], "ngen": 1, "orbits": 18, "anchored": 4, "classes": 4, "best": 0, "best7": 0, "pairs": 32, "single": 0, "both": 0}
+{"kind": "curve", "f": "8/9", "rank": [1, 1], "ngen": 1, "orbits": 17, "anchored": 4, "classes": 4, "best": 0, "best7": 0, "pairs": 28, "single": 0, "both": 0}
+{"kind": "curve", "f": "1/10", "rank": [2, 2], "ngen": 2, "orbits": 76, "anchored": 18, "classes": 4, "best": 0, "best7": 0, "pairs": 685, "single": 0, "both": 0}
+{"kind": "curve", "f": "3/10", "rank": [1, 1], "ngen": 1, "orbits": 17, "anchored": 4, "classes": 4, "best": 0, "best7": 0, "pairs": 28, "single": 0, "both": 0}
+{"kind": "curve", "f": "7/10", "rank": [1, 1], "ngen": 1, "orbits": 16, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 25, "single": 0, "both": 0}
+{"kind": "curve", "f": "9/10", "rank": [2, 2], "ngen": 2, "orbits": 72, "anchored": 17, "classes": 4, "best": 0, "best7": 0, "pairs": 613, "single": 0, "both": 0}
+{"kind": "curve", "f": "1/11", "rank": [1, 1], "ngen": 1, "orbits": 16, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 25, "single": 0, "both": 0}
+{"kind": "curve", "f": "2/11", "rank": [1, 1], "ngen": 1, "orbits": 16, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 25, "single": 0, "both": 0}
+{"kind": "curve", "f": "3/11", "rank": [2, 2], "ngen": 2, "orbits": 260, "anchored": 31, "classes": 8, "best": 0, "best7": 0, "pairs": 4099, "single": 0, "both": 0}
+{"kind": "curve", "f": "4/11", "rank": [1, 1], "ngen": 1, "orbits": 16, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 25, "single": 0, "both": 0}
+{"kind": "curve", "f": "5/11", "rank": [2, 2], "ngen": 2, "orbits": 95, "anchored": 23, "classes": 4, "best": 0, "best7": 0, "pairs": 1081, "single": 12, "both": 0}
+{"kind": "curve", "f": "6/11", "rank": [2, 2], "ngen": 2, "orbits": 173, "anchored": 21, "classes": 8, "best": 0, "best7": 0, "pairs": 1785, "single": 0, "both": 0}
+{"kind": "curve", "f": "7/11", "rank": [1, 1], "ngen": 1, "orbits": 16, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 25, "single": 0, "both": 0}
+{"kind": "curve", "f": "8/11", "rank": [2, 2], "ngen": 2, "orbits": 161, "anchored": 42, "classes": 4, "best": 0, "best7": 0, "pairs": 3163, "single": 0, "both": 0}
+{"kind": "curve", "f": "9/11", "rank": [1, 1], "ngen": 1, "orbits": 16, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 25, "single": 0, "both": 0}
+{"kind": "curve", "f": "10/11", "rank": [1, 1], "ngen": 1, "orbits": 16, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 25, "single": 0, "both": 0}
+{"kind": "curve", "f": "1/12", "rank": [2, 2], "ngen": 2, "orbits": 150, "anchored": 37, "classes": 4, "best": 0, "best7": 0, "pairs": 2738, "single": 0, "both": 0}
+{"kind": "edge", "f": "5/12", "d": "49/169", "values": ["120/119", "-7/17", "17/7", "-46979078520/123085260599", "712886160/315453121"], "regular": false}
+{"kind": "edge", "f": "5/12", "d": "49/169", "values": ["120/119", "-7/17", "17/7", "-86235875881174549482652560/249096057624664598024228161", "40153596144819523151343033960/19294125751594141226964843959"], "regular": false}
+{"kind": "edge", "f": "5/12", "d": "49/169", "values": ["120/119", "-7/17", "17/7", "929873982890170824278539641720184291787684674316812440/6818004209066824639593688972307616135127438874015748599", "24771734222334254005885524292294107541492181248492320/32314252961232892091490975270859859076877118690728321"], "regular": false}
+{"kind": "curve", "f": "5/12", "rank": [1, 1], "ngen": 1, "orbits": 32, "anchored": 8, "classes": 4, "best": 5, "best7": 0, "pairs": 112, "single": 0, "both": 3, "anchor_edges": 3}
+{"kind": "curve", "f": "7/12", "rank": [2, 2], "ngen": 2, "orbits": 123, "anchored": 30, "classes": 4, "best": 0, "best7": 0, "pairs": 1830, "single": 14, "both": 0}
+{"kind": "curve", "f": "11/12", "rank": [1, 1], "ngen": 1, "orbits": 16, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 25, "single": 0, "both": 0}
+{"kind": "curve", "f": "1/13", "rank": [1, 1], "ngen": 1, "orbits": 16, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 25, "single": 0, "both": 0}
+{"kind": "curve", "f": "2/13", "rank": [2, 2], "ngen": 2, "orbits": 70, "anchored": 17, "classes": 4, "best": 0, "best7": 0, "pairs": 578, "single": 0, "both": 0}
+{"kind": "curve", "f": "3/13", "rank": [2, 2], "ngen": 2, "orbits": 87, "anchored": 21, "classes": 4, "best": 0, "best7": 0, "pairs": 904, "single": 10, "both": 0}
+{"kind": "curve", "f": "4/13", "rank": [2, 2], "ngen": 2, "orbits": 153, "anchored": 37, "classes": 4, "best": 0, "best7": 0, "pairs": 2853, "single": 0, "both": 0}
+{"kind": "curve", "f": "5/13", "rank": [1, 1], "ngen": 1, "orbits": 16, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 25, "single": 0, "both": 0}
+{"kind": "curve", "f": "6/13", "rank": [1, 1], "ngen": 1, "orbits": 16, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 25, "single": 0, "both": 0}
+{"kind": "curve", "f": "7/13", "rank": [2, 2], "ngen": 2, "orbits": 96, "anchored": 23, "classes": 4, "best": 0, "best7": 0, "pairs": 1105, "single": 0, "both": 0}
+{"kind": "curve", "f": "8/13", "rank": [2, 2], "ngen": 2, "orbits": 95, "anchored": 23, "classes": 4, "best": 0, "best7": 0, "pairs": 1081, "single": 12, "both": 0}
+{"kind": "curve", "f": "9/13", "rank": [2, 2], "ngen": 2, "orbits": 258, "anchored": 64, "classes": 4, "best": 0, "best7": 0, "pairs": 8192, "single": 0, "both": 0}
+{"kind": "curve", "f": "10/13", "rank": [2, 2], "ngen": 2, "orbits": 123, "anchored": 30, "classes": 4, "best": 0, "best7": 0, "pairs": 1831, "single": 0, "both": 0}
+{"kind": "curve", "f": "11/13", "rank": [2, 2], "ngen": 2, "orbits": 158, "anchored": 38, "classes": 4, "best": 0, "best7": 0, "pairs": 3046, "single": 0, "both": 0}
+{"kind": "curve", "f": "12/13", "rank": [1, 1], "ngen": 0, "orbits": 2, "anchored": 0, "classes": 2, "best": 0, "best7": 0}
+{"kind": "curve", "f": "1/14", "rank": [1, 1], "ngen": 1, "orbits": 16, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 25, "single": 0, "both": 0}
+{"kind": "curve", "f": "3/14", "rank": [2, 2], "ngen": 2, "orbits": 187, "anchored": 23, "classes": 8, "best": 0, "best7": 0, "pairs": 2094, "single": 0, "both": 0}
+{"kind": "curve", "f": "5/14", "rank": [2, 2], "ngen": 2, "orbits": 140, "anchored": 34, "classes": 4, "best": 0, "best7": 0, "pairs": 2381, "single": 0, "both": 0}
+{"kind": "curve", "f": "9/14", "rank": [2, 2], "ngen": 2, "orbits": 97, "anchored": 10, "classes": 8, "best": 0, "best7": 0, "pairs": 546, "single": 0, "both": 0}
+{"kind": "curve", "f": "11/14", "rank": [1, 1], "ngen": 1, "orbits": 16, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 25, "single": 0, "both": 0}
+{"kind": "curve", "f": "13/14", "rank": [2, 2], "ngen": 2, "orbits": 50, "anchored": 13, "classes": 4, "best": 0, "best7": 0, "pairs": 290, "single": 0, "both": 0}
+{"kind": "curve", "f": "1/15", "rank": [1, 1], "ngen": 1, "orbits": 16, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 25, "single": 0, "both": 0}
+{"kind": "curve", "f": "2/15", "rank": [1, 1], "ngen": 1, "orbits": 16, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 25, "single": 0, "both": 0}
+{"kind": "curve", "f": "4/15", "rank": [1, 1], "ngen": 1, "orbits": 16, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 25, "single": 0, "both": 0}
+{"kind": "curve", "f": "7/15", "rank": [2, 2], "ngen": 2, "orbits": 91, "anchored": 22, "classes": 4, "best": 0, "best7": 0, "pairs": 991, "single": 12, "both": 0}
+{"kind": "edge", "f": "8/15", "d": "49/289", "values": ["240/161", "-7/23", "23/7", "-469821081840/1543752080801", "5341670880/1625783041"], "regular": false}
+{"kind": "edge", "f": "8/15", "d": "49/289", "values": ["240/161", "-7/23", "23/7", "698027210235105150919602720/73959718267510617688898008321", "17637950003354696316037465959120/12075041171525634684133283992481"], "regular": false}
+{"kind": "edge", "f": "8/15", "d": "49/289", "values": ["240/161", "-7/23", "23/7", "-51477599562450006209904237222489968028168820217651250240/5569434567999964892141984167652680693509820622662015280641", "1344952189849546025113870782429464251294892129493925518642480/884324341553006346144482434058683999328320603396348160125601"], "regular": false}
+{"kind": "curve", "f": "8/15", "rank": [1, 1], "ngen": 1, "orbits": 32, "anchored": 8, "classes": 4, "best": 5, "best7": 0, "pairs": 112, "single": 0, "both": 3, "anchor_edges": 3}
+{"kind": "curve", "f": "11/15", "rank": [2, 2], "ngen": 2, "orbits": 84, "anchored": 20, "classes": 4, "best": 0, "best7": 0, "pairs": 841, "single": 0, "both": 0}
+{"kind": "curve", "f": "13/15", "rank": [2, 2], "ngen": 2, "orbits": 114, "anchored": 28, "classes": 4, "best": 0, "best7": 0, "pairs": 1568, "single": 0, "both": 0}
+{"kind": "curve", "f": "14/15", "rank": [2, 2], "ngen": 2, "orbits": 66, "anchored": 15, "classes": 4, "best": 0, "best7": 0, "pairs": 514, "single": 0, "both": 0}
+{"kind": "curve", "f": "1/16", "rank": [1, 1], "ngen": 0, "orbits": 2, "anchored": 0, "classes": 2, "best": 0, "best7": 0}
+{"kind": "curve", "f": "3/16", "rank": [2, 2], "ngen": 2, "orbits": 93, "anchored": 22, "classes": 4, "best": 0, "best7": 0, "pairs": 1036, "single": 0, "both": 0}
+{"kind": "curve", "f": "5/16", "rank": [2, 2], "ngen": 2, "orbits": 68, "anchored": 17, "classes": 4, "best": 0, "best7": 0, "pairs": 545, "single": 7, "both": 0}
+{"kind": "curve", "f": "7/16", "rank": [1, 1], "ngen": 1, "orbits": 16, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 25, "single": 0, "both": 0}
+{"kind": "curve", "f": "9/16", "rank": [3, 3], "ngen": 3, "orbits": 554, "anchored": 68, "classes": 8, "best": 0, "best7": 0, "pairs": 18911, "single": 28, "both": 0}
+{"kind": "curve", "f": "11/16", "rank": [2, 2], "ngen": 2, "orbits": 87, "anchored": 21, "classes": 4, "best": 0, "best7": 0, "pairs": 903, "single": 0, "both": 0}
+{"kind": "curve", "f": "13/16", "rank": [1, 1], "ngen": 1, "orbits": 15, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 21, "single": 0, "both": 0}
+{"kind": "curve", "f": "15/16", "rank": [2, 2], "ngen": 2, "orbits": 142, "anchored": 35, "classes": 4, "best": 0, "best7": 0, "pairs": 2450, "single": 0, "both": 0}
+{"kind": "curve", "f": "1/17", "rank": [2, 2], "ngen": 2, "orbits": 97, "anchored": 23, "classes": 4, "best": 0, "best7": 0, "pairs": 1131, "single": 0, "both": 0}
+{"kind": "curve", "f": "2/17", "rank": [2, 2], "ngen": 2, "orbits": 44, "anchored": 10, "classes": 4, "best": 0, "best7": 0, "pairs": 221, "single": 0, "both": 0}
+{"kind": "curve", "f": "3/17", "rank": [1, 1], "ngen": 1, "orbits": 16, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 25, "single": 0, "both": 0}
+{"kind": "curve", "f": "4/17", "rank": [2, 2], "ngen": 2, "orbits": 148, "anchored": 36, "classes": 4, "best": 0, "best7": 0, "pairs": 2665, "single": 0, "both": 0}
+{"kind": "curve", "f": "5/17", "rank": [1, 3], "ngen": 1, "orbits": 16, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 25, "single": 0, "both": 0}
+{"kind": "curve", "f": "6/17", "rank": [1, 1], "ngen": 1, "orbits": 16, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 25, "single": 0, "both": 0}
+{"kind": "curve", "f": "7/17", "rank": [2, 2], "ngen": 2, "orbits": 297, "anchored": 72, "classes": 4, "best": 0, "best7": 0, "pairs": 10884, "single": 38, "both": 0}
+{"kind": "curve", "f": "8/17", "rank": [1, 3], "ngen": 0, "orbits": 2, "anchored": 0, "classes": 2, "best": 0, "best7": 0}
+{"kind": "curve", "f": "9/17", "rank": [2, 2], "ngen": 2, "orbits": 42, "anchored": 11, "classes": 4, "best": 0, "best7": 0, "pairs": 202, "single": 0, "both": 0}
+{"kind": "curve", "f": "10/17", "rank": [2, 2], "ngen": 2, "orbits": 67, "anchored": 16, "classes": 4, "best": 0, "best7": 0, "pairs": 528, "single": 0, "both": 0}
+{"kind": "curve", "f": "11/17", "rank": [1, 1], "ngen": 1, "orbits": 15, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 21, "single": 0, "both": 0}
+{"kind": "curve", "f": "12/17", "rank": [3, 3], "ngen": 3, "orbits": 477, "anchored": 120, "classes": 4, "best": 0, "best7": 0, "pairs": 28210, "single": 33, "both": 0}
+{"kind": "curve", "f": "13/17", "rank": [1, 1], "ngen": 1, "orbits": 15, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 21, "single": 0, "both": 0}
+{"kind": "curve", "f": "14/17", "rank": [1, 1], "ngen": 1, "orbits": 15, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 21, "single": 0, "both": 0}
+{"kind": "curve", "f": "15/17", "rank": [1, 3], "ngen": 1, "orbits": 15, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 21, "single": 0, "both": 0}
+{"kind": "curve", "f": "16/17", "rank": [1, 1], "ngen": 1, "orbits": 15, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 21, "single": 0, "both": 0}
+{"kind": "curve", "f": "1/18", "rank": [2, 2], "ngen": 2, "orbits": 161, "anchored": 20, "classes": 8, "best": 0, "best7": 0, "pairs": 1540, "single": 0, "both": 0}
+{"kind": "curve", "f": "5/18", "rank": [1, 1], "ngen": 1, "orbits": 15, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 21, "single": 0, "both": 0}
+{"kind": "curve", "f": "7/18", "rank": [1, 1], "ngen": 1, "orbits": 15, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 21, "single": 0, "both": 0}
+{"kind": "curve", "f": "11/18", "rank": [2, 2], "ngen": 2, "orbits": 164, "anchored": 21, "classes": 8, "best": 0, "best7": 0, "pairs": 1601, "single": 0, "both": 0}
+{"kind": "curve", "f": "13/18", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "17/18", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "1/19", "rank": [1, 1], "ngen": 1, "orbits": 15, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 21, "single": 0, "both": 0}
+{"kind": "curve", "f": "2/19", "rank": [3, 3], "ngen": 3, "orbits": 715, "anchored": 48, "classes": 16, "best": 0, "best7": 0, "pairs": 16142, "single": 0, "both": 0}
+{"kind": "curve", "f": "3/19", "rank": [1, 1], "ngen": 1, "orbits": 15, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 21, "single": 0, "both": 0}
+{"kind": "curve", "f": "4/19", "rank": [3, 3], "ngen": 3, "orbits": 690, "anchored": 86, "classes": 8, "best": 0, "best7": 0, "pairs": 29993, "single": 1, "both": 0}
+{"kind": "curve", "f": "5/19", "rank": [1, 1], "ngen": 1, "orbits": 15, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 21, "single": 0, "both": 0}
+{"kind": "curve", "f": "6/19", "rank": [1, 1], "ngen": 1, "orbits": 15, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 21, "single": 0, "both": 0}
+{"kind": "curve", "f": "7/19", "rank": [3, 3], "ngen": 3, "orbits": 722, "anchored": 81, "classes": 8, "best": 0, "best7": 0, "pairs": 32600, "single": 1, "both": 0}
+{"kind": "curve", "f": "8/19", "rank": [2, 2], "ngen": 2, "orbits": 105, "anchored": 27, "classes": 4, "best": 0, "best7": 0, "pairs": 1327, "single": 13, "both": 0}
+{"kind": "curve", "f": "9/19", "rank": [2, 2], "ngen": 2, "orbits": 168, "anchored": 20, "classes": 8, "best": 0, "best7": 0, "pairs": 1684, "single": 0, "both": 0}
+{"kind": "curve", "f": "10/19", "rank": [2, 2], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "11/19", "rank": [1, 1], "ngen": 0, "orbits": 2, "anchored": 0, "classes": 2, "best": 0, "best7": 0}
+{"kind": "curve", "f": "12/19", "rank": [2, 2], "ngen": 2, "orbits": 134, "anchored": 17, "classes": 8, "best": 0, "best7": 0, "pairs": 1058, "single": 0, "both": 0}
+{"kind": "curve", "f": "13/19", "rank": [2, 2], "ngen": 2, "orbits": 140, "anchored": 34, "classes": 4, "best": 0, "best7": 0, "pairs": 2382, "single": 0, "both": 0}
+{"kind": "curve", "f": "14/19", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "15/19", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "16/19", "rank": [1, 1], "ngen": 0, "orbits": 2, "anchored": 0, "classes": 2, "best": 0, "best7": 0}
+{"kind": "curve", "f": "17/19", "rank": [2, 2], "ngen": 2, "orbits": 163, "anchored": 41, "classes": 4, "best": 0, "best7": 0, "pairs": 3240, "single": 0, "both": 0}
+{"kind": "curve", "f": "18/19", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "1/20", "rank": [2, 2], "ngen": 2, "orbits": 61, "anchored": 15, "classes": 4, "best": 0, "best7": 0, "pairs": 435, "single": 7, "both": 0}
+{"kind": "curve", "f": "3/20", "rank": [1, 1], "ngen": 0, "orbits": 2, "anchored": 0, "classes": 2, "best": 0, "best7": 0}
+{"kind": "curve", "f": "7/20", "rank": [1, 3], "ngen": 0, "orbits": 2, "anchored": 0, "classes": 2, "best": 0, "best7": 0}
+{"kind": "curve", "f": "9/20", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "11/20", "rank": [2, 2], "ngen": 1, "orbits": 8, "anchored": 0, "classes": 3, "best": 0, "best7": 0, "pairs": 9, "single": 0, "both": 0}
+{"kind": "curve", "f": "13/20", "rank": [1, 1], "ngen": 0, "orbits": 2, "anchored": 0, "classes": 2, "best": 0, "best7": 0}
+{"kind": "curve", "f": "17/20", "rank": [2, 2], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "19/20", "rank": [3, 3], "ngen": 3, "orbits": 342, "anchored": 87, "classes": 4, "best": 0, "best7": 0, "pairs": 14464, "single": 18, "both": 0}
+{"kind": "curve", "f": "1/21", "rank": [3, 3], "ngen": 3, "orbits": 680, "anchored": 84, "classes": 8, "best": 0, "best7": 0, "pairs": 29074, "single": 0, "both": 0}
+{"kind": "curve", "f": "2/21", "rank": [2, 2], "ngen": 2, "orbits": 109, "anchored": 13, "classes": 8, "best": 0, "best7": 0, "pairs": 689, "single": 0, "both": 0}
+{"kind": "curve", "f": "4/21", "rank": [1, 1], "ngen": 0, "orbits": 2, "anchored": 0, "classes": 2, "best": 0, "best7": 0}
+{"kind": "curve", "f": "5/21", "rank": [2, 2], "ngen": 2, "orbits": 66, "anchored": 17, "classes": 4, "best": 0, "best7": 0, "pairs": 514, "single": 7, "both": 0}
+{"kind": "curve", "f": "8/21", "rank": [2, 2], "ngen": 2, "orbits": 113, "anchored": 28, "classes": 4, "best": 0, "best7": 0, "pairs": 1540, "single": 0, "both": 0}
+{"kind": "curve", "f": "10/21", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "11/21", "rank": [3, 3], "ngen": 3, "orbits": 236, "anchored": 27, "classes": 8, "best": 0, "best7": 0, "pairs": 3378, "single": 15, "both": 0}
+{"kind": "curve", "f": "13/21", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "16/21", "rank": [2, 2], "ngen": 2, "orbits": 80, "anchored": 20, "classes": 4, "best": 0, "best7": 0, "pairs": 761, "single": 10, "both": 0}
+{"kind": "curve", "f": "17/21", "rank": [2, 2], "ngen": 2, "orbits": 115, "anchored": 30, "classes": 4, "best": 0, "best7": 0, "pairs": 1599, "single": 0, "both": 0}
+{"kind": "curve", "f": "19/21", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "edge", "f": "20/21", "d": "1/841", "values": ["840/41", "-1/41", "41", "25139537336760/32016576500201", "36567083280/31712842561"], "regular": false}
+{"kind": "edge", "f": "20/21", "d": "1/841", "values": ["840/41", "-1/41", "41", "-11178314119660369156537912886531880/1051953197683021014633455266734242921", "1249996814466447886239727178427120/47704232468409516880108215986881"], "regular": false}
+{"kind": "edge", "f": "20/21", "d": "1/841", "values": ["840/41", "-1/41", "41", "17261945177555444187541848582503295198913864791040226717456427146280/1091606902917557006107683532763961894277500637567640939990408522674601", "1295442771258478754439557900933073779855453585067866576787058390560/83779879522801277523290145858046809729746978308122329006816453761"], "regular": false}
+{"kind": "curve", "f": "20/21", "rank": [2, 2], "ngen": 2, "orbits": 390, "anchored": 98, "classes": 4, "best": 5, "best7": 0, "pairs": 18818, "single": 0, "both": 24, "anchor_edges": 24}
+{"kind": "curve", "f": "1/22", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "3/22", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "5/22", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "7/22", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "9/22", "rank": [2, 2], "ngen": 2, "orbits": 116, "anchored": 14, "classes": 8, "best": 0, "best7": 0, "pairs": 787, "single": 0, "both": 0}
+{"kind": "curve", "f": "13/22", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "15/22", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "17/22", "rank": [2, 2], "ngen": 2, "orbits": 42, "anchored": 10, "classes": 4, "best": 0, "best7": 0, "pairs": 200, "single": 0, "both": 0}
+{"kind": "curve", "f": "19/22", "rank": [2, 2], "ngen": 2, "orbits": 322, "anchored": 38, "classes": 8, "best": 0, "best7": 0, "pairs": 6332, "single": 0, "both": 0}
+{"kind": "curve", "f": "21/22", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "1/23", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "2/23", "rank": [2, 2], "ngen": 2, "orbits": 104, "anchored": 13, "classes": 8, "best": 0, "best7": 0, "pairs": 626, "single": 0, "both": 0}
+{"kind": "curve", "f": "3/23", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "4/23", "rank": [2, 2], "ngen": 2, "orbits": 112, "anchored": 28, "classes": 4, "best": 0, "best7": 0, "pairs": 1513, "single": 0, "both": 0}
+{"kind": "curve", "f": "5/23", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "6/23", "rank": [2, 2], "ngen": 2, "orbits": 109, "anchored": 14, "classes": 8, "best": 0, "best7": 0, "pairs": 689, "single": 0, "both": 0}
+{"kind": "curve", "f": "7/23", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 3, "both": 0}
+{"kind": "curve", "f": "8/23", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "9/23", "rank": [2, 2], "ngen": 2, "orbits": 138, "anchored": 16, "classes": 8, "best": 0, "best7": 0, "pairs": 1127, "single": 0, "both": 0}
+{"kind": "curve", "f": "10/23", "rank": [2, 2], "ngen": 2, "orbits": 124, "anchored": 31, "classes": 4, "best": 0, "best7": 0, "pairs": 1861, "single": 0, "both": 0}
+{"kind": "curve", "f": "11/23", "rank": [2, 2], "ngen": 2, "orbits": 231, "anchored": 29, "classes": 8, "best": 0, "best7": 0, "pairs": 3223, "single": 0, "both": 0}
+{"kind": "curve", "f": "12/23", "rank": [1, 1], "ngen": 0, "orbits": 2, "anchored": 0, "classes": 2, "best": 0, "best7": 0}
+{"kind": "curve", "f": "13/23", "rank": [2, 2], "ngen": 2, "orbits": 87, "anchored": 21, "classes": 4, "best": 0, "best7": 0, "pairs": 903, "single": 0, "both": 0}
+{"kind": "curve", "f": "14/23", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "15/23", "rank": [2, 2], "ngen": 2, "orbits": 143, "anchored": 35, "classes": 4, "best": 0, "best7": 0, "pairs": 2486, "single": 0, "both": 0}
+{"kind": "curve", "f": "16/23", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "17/23", "rank": [2, 2], "ngen": 1, "orbits": 8, "anchored": 2, "classes": 4, "best": 0, "best7": 0, "pairs": 5, "single": 0, "both": 0}
+{"kind": "curve", "f": "18/23", "rank": [2, 2], "ngen": 2, "orbits": 54, "anchored": 6, "classes": 8, "best": 0, "best7": 0, "pairs": 156, "single": 0, "both": 0}
+{"kind": "curve", "f": "19/23", "rank": [2, 2], "ngen": 2, "orbits": 159, "anchored": 21, "classes": 8, "best": 0, "best7": 0, "pairs": 1505, "single": 0, "both": 0}
+{"kind": "curve", "f": "20/23", "rank": [3, 3], "ngen": 3, "orbits": 239, "anchored": 54, "classes": 4, "best": 0, "best7": 0, "pairs": 7077, "single": 16, "both": 0}
+{"kind": "curve", "f": "21/23", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "22/23", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "1/24", "rank": [3, 3], "ngen": 3, "orbits": 367, "anchored": 40, "classes": 8, "best": 0, "best7": 0, "pairs": 8324, "single": 26, "both": 0}
+{"kind": "curve", "f": "5/24", "rank": [1, 1], "ngen": 0, "orbits": 2, "anchored": 0, "classes": 2, "best": 0, "best7": 0}
+{"kind": "edge", "f": "7/24", "d": "289/625", "values": ["336/527", "-17/31", "31/17", "-36184275606864/92453973490127", "128342139744/93607238209"], "regular": false}
+{"kind": "edge", "f": "7/24", "d": "289/625", "values": ["336/527", "-17/31", "31/17", "-1434728333753572684044404298953568/2638385283283865540296270604985025", "1642599287071511626030947988823498736/908360324149396717897214764378709327"], "regular": false}
+{"kind": "edge", "f": "7/24", "d": "289/625", "values": ["336/527", "-17/31", "31/17", "-1687722280691100781086620162103998649771210619505519106823990722042864/3499079004570251175978282404165525885618737339910537505794901892138127", "5286707679897125137309060385864765404153148781284733878382925174464/3268966269686560018676353158472418804218746393546237044892294181249"], "regular": false}
+{"kind": "curve", "f": "7/24", "rank": [2, 2], "ngen": 2, "orbits": 400, "anchored": 50, "classes": 8, "best": 5, "best7": 0, "pairs": 9802, "single": 0, "both": 24, "anchor_edges": 24}
+{"kind": "curve", "f": "11/24", "rank": [3, 3], "ngen": 3, "orbits": 663, "anchored": 90, "classes": 8, "best": 0, "best7": 0, "pairs": 27376, "single": 39, "both": 0}
+{"kind": "curve", "f": "13/24", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "17/24", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "19/24", "rank": [2, 2], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "23/24", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "1/25", "rank": [2, 2], "ngen": 2, "orbits": 42, "anchored": 11, "classes": 4, "best": 0, "best7": 0, "pairs": 200, "single": 6, "both": 0}
+{"kind": "curve", "f": "2/25", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "3/25", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "4/25", "rank": [2, 2], "ngen": 2, "orbits": 88, "anchored": 21, "classes": 4, "best": 0, "best7": 0, "pairs": 925, "single": 12, "both": 0}
+{"kind": "curve", "f": "6/25", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "7/25", "rank": [2, 2], "ngen": 2, "orbits": 40, "anchored": 9, "classes": 4, "best": 0, "best7": 0, "pairs": 181, "single": 7, "both": 0}
+{"kind": "curve", "f": "8/25", "rank": [2, 2], "ngen": 2, "orbits": 113, "anchored": 29, "classes": 4, "best": 0, "best7": 0, "pairs": 1541, "single": 0, "both": 0}
+{"kind": "curve", "f": "9/25", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "11/25", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "12/25", "rank": [1, 1], "ngen": 0, "orbits": 2, "anchored": 0, "classes": 2, "best": 0, "best7": 0}
+{"kind": "curve", "f": "13/25", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "14/25", "rank": [2, 2], "ngen": 2, "orbits": 59, "anchored": 15, "classes": 4, "best": 0, "best7": 0, "pairs": 406, "single": 0, "both": 0}
+{"kind": "curve", "f": "16/25", "rank": [2, 2], "ngen": 1, "orbits": 10, "anchored": 0, "classes": 5, "best": 0, "best7": 0, "pairs": 6, "single": 0, "both": 0}
+{"kind": "curve", "f": "17/25", "rank": [2, 2], "ngen": 2, "orbits": 86, "anchored": 21, "classes": 4, "best": 0, "best7": 0, "pairs": 882, "single": 12, "both": 0}
+{"kind": "curve", "f": "18/25", "rank": [3, 3], "ngen": 3, "orbits": 636, "anchored": 85, "classes": 8, "best": 0, "best7": 0, "pairs": 25108, "single": 0, "both": 0}
+{"kind": "curve", "f": "19/25", "rank": [2, 2], "ngen": 2, "orbits": 125, "anchored": 32, "classes": 4, "best": 0, "best7": 0, "pairs": 1894, "single": 0, "both": 0}
+{"kind": "curve", "f": "21/25", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "22/25", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "23/25", "rank": [2, 2], "ngen": 2, "orbits": 84, "anchored": 21, "classes": 4, "best": 0, "best7": 0, "pairs": 841, "single": 11, "both": 0}
+{"kind": "curve", "f": "24/25", "rank": [2, 2], "ngen": 2, "orbits": 77, "anchored": 19, "classes": 4, "best": 0, "best7": 0, "pairs": 703, "single": 9, "both": 0}
+{"kind": "curve", "f": "1/26", "rank": [2, 2], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "3/26", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "5/26", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "7/26", "rank": [2, 2], "ngen": 2, "orbits": 131, "anchored": 32, "classes": 4, "best": 0, "best7": 0, "pairs": 2081, "single": 0, "both": 0}
+{"kind": "curve", "f": "9/26", "rank": [2, 2], "ngen": 2, "orbits": 89, "anchored": 9, "classes": 8, "best": 0, "best7": 0, "pairs": 457, "single": 0, "both": 0}
+{"kind": "curve", "f": "11/26", "rank": [2, 2], "ngen": 2, "orbits": 42, "anchored": 10, "classes": 4, "best": 0, "best7": 0, "pairs": 200, "single": 0, "both": 0}
+{"kind": "curve", "f": "15/26", "rank": [2, 2], "ngen": 2, "orbits": 86, "anchored": 22, "classes": 4, "best": 0, "best7": 0, "pairs": 882, "single": 0, "both": 0}
+{"kind": "curve", "f": "17/26", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "19/26", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "21/26", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "23/26", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "25/26", "rank": [2, 2], "ngen": 2, "orbits": 53, "anchored": 13, "classes": 4, "best": 0, "best7": 0, "pairs": 325, "single": 0, "both": 0}
+{"kind": "curve", "f": "1/27", "rank": [2, 2], "ngen": 2, "orbits": 94, "anchored": 10, "classes": 8, "best": 0, "best7": 0, "pairs": 509, "single": 0, "both": 0}
+{"kind": "curve", "f": "2/27", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "4/27", "rank": [2, 2], "ngen": 2, "orbits": 110, "anchored": 14, "classes": 8, "best": 0, "best7": 0, "pairs": 704, "single": 0, "both": 0}
+{"kind": "curve", "f": "5/27", "rank": [2, 2], "ngen": 2, "orbits": 58, "anchored": 14, "classes": 4, "best": 0, "best7": 0, "pairs": 392, "single": 0, "both": 0}
+{"kind": "curve", "f": "7/27", "rank": [2, 2], "ngen": 2, "orbits": 62, "anchored": 8, "classes": 8, "best": 0, "best7": 0, "pairs": 212, "single": 0, "both": 0}
+{"kind": "curve", "f": "8/27", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "10/27", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "11/27", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "13/27", "rank": [3, 3], "ngen": 3, "orbits": 556, "anchored": 74, "classes": 8, "best": 0, "best7": 0, "pairs": 19166, "single": 36, "both": 0}
+{"kind": "curve", "f": "14/27", "rank": [2, 2], "ngen": 2, "orbits": 107, "anchored": 13, "classes": 8, "best": 0, "best7": 0, "pairs": 665, "single": 0, "both": 0}
+{"kind": "curve", "f": "16/27", "rank": [2, 2], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "17/27", "rank": [2, 2], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "19/27", "rank": [2, 2], "ngen": 2, "orbits": 97, "anchored": 12, "classes": 8, "best": 0, "best7": 0, "pairs": 540, "single": 0, "both": 0}
+{"kind": "curve", "f": "20/27", "rank": [1, 1], "ngen": 0, "orbits": 2, "anchored": 0, "classes": 2, "best": 0, "best7": 0}
+{"kind": "curve", "f": "22/27", "rank": [2, 2], "ngen": 2, "orbits": 57, "anchored": 7, "classes": 8, "best": 0, "best7": 0, "pairs": 176, "single": 0, "both": 0}
+{"kind": "curve", "f": "23/27", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "25/27", "rank": [2, 2], "ngen": 2, "orbits": 75, "anchored": 19, "classes": 4, "best": 0, "best7": 0, "pairs": 667, "single": 0, "both": 0}
+{"kind": "curve", "f": "26/27", "rank": [2, 2], "ngen": 2, "orbits": 98, "anchored": 25, "classes": 4, "best": 0, "best7": 0, "pairs": 1154, "single": 0, "both": 0}
+{"kind": "curve", "f": "1/28", "rank": [2, 2], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "3/28", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "5/28", "rank": [0, 2], "ngen": 0, "orbits": 2, "anchored": 0, "classes": 2, "best": 0, "best7": 0}
+{"kind": "curve", "f": "9/28", "rank": [2, 2], "ngen": 2, "orbits": 80, "anchored": 20, "classes": 4, "best": 0, "best7": 0, "pairs": 761, "single": 0, "both": 0}
+{"kind": "curve", "f": "11/28", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "13/28", "rank": [2, 2], "ngen": 2, "orbits": 62, "anchored": 15, "classes": 4, "best": 0, "best7": 0, "pairs": 450, "single": 7, "both": 0}
+{"kind": "curve", "f": "15/28", "rank": [1, 1], "ngen": 0, "orbits": 2, "anchored": 0, "classes": 2, "best": 0, "best7": 0}
+{"kind": "curve", "f": "17/28", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "19/28", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "23/28", "rank": [3, 3], "ngen": 3, "orbits": 669, "anchored": 75, "classes": 8, "best": 0, "best7": 0, "pairs": 27921, "single": 0, "both": 0}
+{"kind": "curve", "f": "25/28", "rank": [1, 1], "ngen": 0, "orbits": 2, "anchored": 0, "classes": 2, "best": 0, "best7": 0}
+{"kind": "curve", "f": "27/28", "rank": [0, 2], "ngen": 0, "orbits": 2, "anchored": 0, "classes": 2, "best": 0, "best7": 0}
+{"kind": "curve", "f": "1/29", "rank": [3, 3], "ngen": 3, "orbits": 476, "anchored": 56, "classes": 8, "best": 0, "best7": 0, "pairs": 14040, "single": 0, "both": 0}
+{"kind": "curve", "f": "2/29", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "3/29", "rank": [2, 2], "ngen": 2, "orbits": 129, "anchored": 31, "classes": 4, "best": 0, "best7": 0, "pairs": 2017, "single": 17, "both": 0}
+{"kind": "curve", "f": "4/29", "rank": [1, 1], "ngen": 0, "orbits": 2, "anchored": 0, "classes": 2, "best": 0, "best7": 0}
+{"kind": "curve", "f": "5/29", "rank": [2, 2], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "6/29", "rank": [2, 2], "ngen": 2, "orbits": 80, "anchored": 21, "classes": 4, "best": 0, "best7": 0, "pairs": 761, "single": 0, "both": 0}
+{"kind": "curve", "f": "7/29", "rank": [2, 2], "ngen": 2, "orbits": 112, "anchored": 28, "classes": 4, "best": 0, "best7": 0, "pairs": 1513, "single": 0, "both": 0}
+{"kind": "curve", "f": "8/29", "rank": [2, 2], "ngen": 2, "orbits": 72, "anchored": 18, "classes": 4, "best": 0, "best7": 0, "pairs": 612, "single": 0, "both": 0}
+{"kind": "curve", "f": "9/29", "rank": [2, 2], "ngen": 2, "orbits": 59, "anchored": 15, "classes": 4, "best": 0, "best7": 0, "pairs": 406, "single": 0, "both": 0}
+{"kind": "curve", "f": "10/29", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "11/29", "rank": [2, 2], "ngen": 2, "orbits": 63, "anchored": 16, "classes": 4, "best": 0, "best7": 0, "pairs": 465, "single": 0, "both": 0}
+{"kind": "curve", "f": "12/29", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "13/29", "rank": [2, 2], "ngen": 2, "orbits": 102, "anchored": 26, "classes": 4, "best": 0, "best7": 0, "pairs": 1252, "single": 0, "both": 0}
+{"kind": "curve", "f": "14/29", "rank": [2, 2], "ngen": 2, "orbits": 61, "anchored": 15, "classes": 4, "best": 0, "best7": 0, "pairs": 435, "single": 0, "both": 0}
+{"kind": "curve", "f": "15/29", "rank": [2, 2], "ngen": 2, "orbits": 137, "anchored": 36, "classes": 4, "best": 0, "best7": 0, "pairs": 2280, "single": 0, "both": 0}
+{"kind": "curve", "f": "16/29", "rank": [1, 1], "ngen": 0, "orbits": 2, "anchored": 0, "classes": 2, "best": 0, "best7": 0}
+{"kind": "curve", "f": "17/29", "rank": [2, 2], "ngen": 2, "orbits": 106, "anchored": 25, "classes": 4, "best": 0, "best7": 0, "pairs": 1354, "single": 0, "both": 0}
+{"kind": "curve", "f": "18/29", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "19/29", "rank": [2, 2], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "20/29", "rank": [3, 3], "ngen": 3, "orbits": 643, "anchored": 161, "classes": 4, "best": 0, "best7": 0, "pairs": 51362, "single": 36, "both": 0}
+{"kind": "curve", "f": "21/29", "rank": [2, 2], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "22/29", "rank": [2, 2], "ngen": 2, "orbits": 146, "anchored": 19, "classes": 8, "best": 0, "best7": 0, "pairs": 1262, "single": 0, "both": 0}
+{"kind": "curve", "f": "23/29", "rank": [2, 2], "ngen": 2, "orbits": 104, "anchored": 26, "classes": 4, "best": 0, "best7": 0, "pairs": 1301, "single": 0, "both": 0}
+{"kind": "curve", "f": "24/29", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "25/29", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "26/29", "rank": [3, 3], "ngen": 3, "orbits": 598, "anchored": 151, "classes": 4, "best": 0, "best7": 0, "pairs": 44404, "single": 0, "both": 0}
+{"kind": "curve", "f": "27/29", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "28/29", "rank": [3, 3], "ngen": 3, "orbits": 706, "anchored": 175, "classes": 4, "best": 0, "best7": 0, "pairs": 61954, "single": 1, "both": 0}
+{"kind": "curve", "f": "1/30", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "7/30", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "11/30", "rank": [3, 3], "ngen": 3, "orbits": 311, "anchored": 32, "classes": 8, "best": 0, "best7": 0, "pairs": 5981, "single": 0, "both": 0}
+{"kind": "curve", "f": "13/30", "rank": [2, 2], "ngen": 2, "orbits": 74, "anchored": 19, "classes": 4, "best": 0, "best7": 0, "pairs": 648, "single": 0, "both": 0}
+{"kind": "curve", "f": "17/30", "rank": [2, 2], "ngen": 2, "orbits": 134, "anchored": 34, "classes": 4, "best": 0, "best7": 0, "pairs": 2178, "single": 0, "both": 0}
+{"kind": "curve", "f": "19/30", "rank": [3, 3], "ngen": 3, "orbits": 651, "anchored": 80, "classes": 8, "best": 0, "best7": 0, "pairs": 26165, "single": 0, "both": 0}
+{"kind": "curve", "f": "23/30", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "29/30", "rank": [1, 3], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "1/31", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "2/31", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "3/31", "rank": [3, 3], "ngen": 3, "orbits": 665, "anchored": 44, "classes": 16, "best": 0, "best7": 0, "pairs": 13763, "single": 0, "both": 0}
+{"kind": "curve", "f": "4/31", "rank": [1, 1], "ngen": 0, "orbits": 2, "anchored": 0, "classes": 2, "best": 0, "best7": 0}
+{"kind": "curve", "f": "5/31", "rank": [2, 2], "ngen": 2, "orbits": 82, "anchored": 21, "classes": 4, "best": 0, "best7": 0, "pairs": 802, "single": 0, "both": 0}
+{"kind": "curve", "f": "6/31", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "7/31", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "8/31", "rank": [3, 3], "ngen": 3, "orbits": 682, "anchored": 83, "classes": 8, "best": 0, "best7": 0, "pairs": 29200, "single": 49, "both": 0}
+{"kind": "curve", "f": "9/31", "rank": [1, 1], "ngen": 0, "orbits": 2, "anchored": 0, "classes": 2, "best": 0, "best7": 0}
+{"kind": "curve", "f": "10/31", "rank": [2, 2], "ngen": 2, "orbits": 63, "anchored": 8, "classes": 8, "best": 0, "best7": 0, "pairs": 220, "single": 0, "both": 0}
+{"kind": "curve", "f": "11/31", "rank": [2, 2], "ngen": 2, "orbits": 103, "anchored": 14, "classes": 8, "best": 0, "best7": 0, "pairs": 614, "single": 0, "both": 0}
+{"kind": "curve", "f": "12/31", "rank": [2, 2], "ngen": 2, "orbits": 90, "anchored": 22, "classes": 4, "best": 0, "best7": 0, "pairs": 968, "single": 0, "both": 0}
+{"kind": "curve", "f": "13/31", "rank": [2, 2], "ngen": 2, "orbits": 58, "anchored": 14, "classes": 4, "best": 0, "best7": 0, "pairs": 392, "single": 0, "both": 0}
+{"kind": "curve", "f": "14/31", "rank": [2, 2], "ngen": 2, "orbits": 95, "anchored": 11, "classes": 8, "best": 0, "best7": 0, "pairs": 518, "single": 0, "both": 0}
+{"kind": "curve", "f": "15/31", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "16/31", "rank": [3, 3], "ngen": 3, "orbits": 297, "anchored": 36, "classes": 8, "best": 0, "best7": 0, "pairs": 5411, "single": 21, "both": 0}
+{"kind": "curve", "f": "17/31", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 3, "both": 0}
+{"kind": "curve", "f": "18/31", "rank": [2, 2], "ngen": 2, "orbits": 101, "anchored": 12, "classes": 8, "best": 0, "best7": 0, "pairs": 589, "single": 0, "both": 0}
+{"kind": "curve", "f": "19/31", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "20/31", "rank": [0, 2], "ngen": 0, "orbits": 2, "anchored": 0, "classes": 2, "best": 0, "best7": 0}
+{"kind": "curve", "f": "21/31", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "22/31", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "23/31", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "24/31", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "25/31", "rank": [3, 3], "ngen": 3, "orbits": 681, "anchored": 76, "classes": 8, "best": 0, "best7": 0, "pairs": 28894, "single": 0, "both": 0}
+{"kind": "curve", "f": "26/31", "rank": [2, 2], "ngen": 2, "orbits": 62, "anchored": 15, "classes": 4, "best": 0, "best7": 0, "pairs": 450, "single": 0, "both": 0}
+{"kind": "curve", "f": "27/31", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "28/31", "rank": [2, 2], "ngen": 2, "orbits": 56, "anchored": 13, "classes": 4, "best": 0, "best7": 0, "pairs": 365, "single": 0, "both": 0}
+{"kind": "curve", "f": "29/31", "rank": [2, 2], "ngen": 2, "orbits": 83, "anchored": 20, "classes": 4, "best": 0, "best7": 0, "pairs": 820, "single": 0, "both": 0}
+{"kind": "curve", "f": "30/31", "rank": [2, 2], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "1/32", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "3/32", "rank": [1, 3], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "5/32", "rank": [1, 1], "ngen": 0, "orbits": 2, "anchored": 0, "classes": 2, "best": 0, "best7": 0}
+{"kind": "curve", "f": "7/32", "rank": [2, 2], "ngen": 2, "orbits": 62, "anchored": 15, "classes": 4, "best": 0, "best7": 0, "pairs": 450, "single": 0, "both": 0}
+{"kind": "curve", "f": "9/32", "rank": [2, 2], "ngen": 2, "orbits": 170, "anchored": 21, "classes": 8, "best": 0, "best7": 0, "pairs": 1723, "single": 0, "both": 0}
+{"kind": "curve", "f": "11/32", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "13/32", "rank": [1, 1], "ngen": 0, "orbits": 2, "anchored": 0, "classes": 2, "best": 0, "best7": 0}
+{"kind": "curve", "f": "15/32", "rank": [3, 3], "ngen": 3, "orbits": 377, "anchored": 46, "classes": 8, "best": 0, "best7": 0, "pairs": 8714, "single": 19, "both": 0}
+{"kind": "curve", "f": "17/32", "rank": [2, 2], "ngen": 2, "orbits": 95, "anchored": 23, "classes": 4, "best": 0, "best7": 0, "pairs": 1081, "single": 0, "both": 0}
+{"kind": "curve", "f": "19/32", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "21/32", "rank": [2, 2], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "23/32", "rank": [2, 2], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "25/32", "rank": [2, 2], "ngen": 2, "orbits": 149, "anchored": 19, "classes": 8, "best": 0, "best7": 0, "pairs": 1315, "single": 0, "both": 0}
+{"kind": "curve", "f": "27/32", "rank": [2, 2], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "29/32", "rank": [1, 3], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "31/32", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "1/33", "rank": [2, 2], "ngen": 2, "orbits": 62, "anchored": 8, "classes": 8, "best": 0, "best7": 0, "pairs": 212, "single": 0, "both": 0}
+{"kind": "curve", "f": "2/33", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "4/33", "rank": [2, 2], "ngen": 2, "orbits": 105, "anchored": 25, "classes": 4, "best": 0, "best7": 0, "pairs": 1327, "single": 0, "both": 0}
+{"kind": "curve", "f": "5/33", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "7/33", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "8/33", "rank": [3, 3], "ngen": 3, "orbits": 266, "anchored": 29, "classes": 8, "best": 0, "best7": 0, "pairs": 4330, "single": 17, "both": 0}
+{"kind": "curve", "f": "10/33", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "13/33", "rank": [3, 3], "ngen": 3, "orbits": 635, "anchored": 81, "classes": 8, "best": 0, "best7": 0, "pairs": 24892, "single": 0, "both": 0}
+{"kind": "curve", "f": "14/33", "rank": [2, 2], "ngen": 2, "orbits": 127, "anchored": 15, "classes": 8, "best": 0, "best7": 0, "pairs": 947, "single": 0, "both": 0}
+{"kind": "curve", "f": "16/33", "rank": [2, 2], "ngen": 2, "orbits": 100, "anchored": 13, "classes": 8, "best": 0, "best7": 0, "pairs": 577, "single": 0, "both": 0}
+{"kind": "curve", "f": "17/33", "rank": [2, 2], "ngen": 2, "orbits": 72, "anchored": 18, "classes": 4, "best": 0, "best7": 0, "pairs": 613, "single": 0, "both": 0}
+{"kind": "curve", "f": "19/33", "rank": [2, 2], "ngen": 2, "orbits": 142, "anchored": 18, "classes": 8, "best": 0, "best7": 0, "pairs": 1192, "single": 0, "both": 0}
+{"kind": "curve", "f": "20/33", "rank": [1, 3], "ngen": 0, "orbits": 2, "anchored": 0, "classes": 2, "best": 0, "best7": 0}
+{"kind": "curve", "f": "23/33", "rank": [2, 2], "ngen": 2, "orbits": 54, "anchored": 14, "classes": 4, "best": 0, "best7": 0, "pairs": 340, "single": 6, "both": 0}
+{"kind": "curve", "f": "25/33", "rank": [2, 2], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "26/33", "rank": [1, 1], "ngen": 0, "orbits": 2, "anchored": 0, "classes": 2, "best": 0, "best7": 0}
+{"kind": "curve", "f": "28/33", "rank": [2, 2], "ngen": 2, "orbits": 53, "anchored": 12, "classes": 4, "best": 0, "best7": 0, "pairs": 326, "single": 6, "both": 0}
+{"kind": "curve", "f": "29/33", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "31/33", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "32/33", "rank": [2, 2], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "1/34", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "3/34", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "5/34", "rank": [3, 3], "ngen": 3, "orbits": 201, "anchored": 47, "classes": 4, "best": 0, "best7": 0, "pairs": 4978, "single": 0, "both": 0}
+{"kind": "curve", "f": "7/34", "rank": [3, 3], "ngen": 3, "orbits": 472, "anchored": 56, "classes": 8, "best": 0, "best7": 0, "pairs": 13810, "single": 0, "both": 0}
+{"kind": "curve", "f": "9/34", "rank": [2, 2], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "11/34", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "13/34", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "15/34", "rank": [2, 2], "ngen": 2, "orbits": 68, "anchored": 17, "classes": 4, "best": 0, "best7": 0, "pairs": 545, "single": 0, "both": 0}
+{"kind": "curve", "f": "19/34", "rank": [2, 2], "ngen": 2, "orbits": 57, "anchored": 14, "classes": 4, "best": 0, "best7": 0, "pairs": 378, "single": 0, "both": 0}
+{"kind": "curve", "f": "21/34", "rank": [2, 2], "ngen": 2, "orbits": 69, "anchored": 17, "classes": 4, "best": 0, "best7": 0, "pairs": 561, "single": 0, "both": 0}
+{"kind": "curve", "f": "23/34", "rank": [2, 2], "ngen": 2, "orbits": 38, "anchored": 9, "classes": 4, "best": 0, "best7": 0, "pairs": 162, "single": 0, "both": 0}
+{"kind": "curve", "f": "25/34", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "27/34", "rank": [3, 3], "ngen": 3, "orbits": 600, "anchored": 77, "classes": 8, "best": 0, "best7": 0, "pairs": 22204, "single": 0, "both": 0}
+{"kind": "curve", "f": "29/34", "rank": [2, 2], "ngen": 2, "orbits": 90, "anchored": 22, "classes": 4, "best": 0, "best7": 0, "pairs": 968, "single": 0, "both": 0}
+{"kind": "curve", "f": "31/34", "rank": [2, 2], "ngen": 2, "orbits": 59, "anchored": 15, "classes": 4, "best": 0, "best7": 0, "pairs": 407, "single": 0, "both": 0}
+{"kind": "curve", "f": "33/34", "rank": [2, 2], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "1/35", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "2/35", "rank": [2, 2], "ngen": 2, "orbits": 80, "anchored": 19, "classes": 4, "best": 0, "best7": 0, "pairs": 761, "single": 0, "both": 0}
+{"kind": "curve", "f": "3/35", "rank": [2, 2], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "4/35", "rank": [2, 2], "ngen": 2, "orbits": 63, "anchored": 15, "classes": 4, "best": 0, "best7": 0, "pairs": 465, "single": 7, "both": 0}
+{"kind": "curve", "f": "6/35", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "8/35", "rank": [1, 1], "ngen": 0, "orbits": 2, "anchored": 0, "classes": 2, "best": 0, "best7": 0}
+{"kind": "curve", "f": "9/35", "rank": [2, 2], "ngen": 2, "orbits": 38, "anchored": 9, "classes": 4, "best": 0, "best7": 0, "pairs": 162, "single": 0, "both": 0}
+{"kind": "curve", "f": "11/35", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "edge", "f": "12/35", "d": "529/1369", "values": ["840/1081", "-23/47", "47/23", "-1813521773549640/4545389248313401", "3083269796880/1808920091521"], "regular": false}
+{"kind": "edge", "f": "12/35", "d": "529/1369", "values": ["840/1081", "-23/47", "47/23", "-13265211284397915293313080682361432080/27380723157012084958844377916361356161", "37339500850324297797500717667376247253720/18455784253835814994127784754403023062841"], "regular": false}
+{"kind": "edge", "f": "12/35", "d": "529/1369", "values": ["840/1081", "-23/47", "47/23", "-219072475640165424190666926522682531711842745708614520173628125765134062888920/758787875856077041829353491937595300407778049411667619050667711024405855052601", "466448273059851068657798279229265718965998956128535966926135418041785545760/339473937544682834557634539671611560107621578412301023897052691830995371521"], "regular": false}
+{"kind": "curve", "f": "12/35", "rank": [1, 1], "ngen": 1, "orbits": 28, "anchored": 7, "classes": 4, "best": 5, "best7": 0, "pairs": 84, "single": 0, "both": 3, "anchor_edges": 3}
+{"kind": "curve", "f": "13/35", "rank": [1, 1], "ngen": 0, "orbits": 2, "anchored": 0, "classes": 2, "best": 0, "best7": 0}
+{"kind": "curve", "f": "16/35", "rank": [0, 2], "ngen": 0, "orbits": 2, "anchored": 0, "classes": 2, "best": 0, "best7": 0}
+{"kind": "curve", "f": "17/35", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "18/35", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "19/35", "rank": [2, 2], "ngen": 2, "orbits": 56, "anchored": 13, "classes": 4, "best": 0, "best7": 0, "pairs": 365, "single": 0, "both": 0}
+{"kind": "curve", "f": "22/35", "rank": [2, 2], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "23/35", "rank": [2, 2], "ngen": 2, "orbits": 38, "anchored": 9, "classes": 4, "best": 0, "best7": 0, "pairs": 162, "single": 0, "both": 0}
+{"kind": "curve", "f": "24/35", "rank": [1, 1], "ngen": 0, "orbits": 2, "anchored": 0, "classes": 2, "best": 0, "best7": 0}
+{"kind": "curve", "f": "26/35", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "27/35", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "29/35", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "31/35", "rank": [2, 2], "ngen": 2, "orbits": 55, "anchored": 14, "classes": 4, "best": 0, "best7": 0, "pairs": 352, "single": 0, "both": 0}
+{"kind": "curve", "f": "32/35", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "33/35", "rank": [1, 1], "ngen": 1, "orbits": 14, "anchored": 3, "classes": 4, "best": 0, "best7": 0, "pairs": 18, "single": 0, "both": 0}
+{"kind": "curve", "f": "34/35", "rank": [2, 2], "ngen": 2, "orbits": 46, "anchored": 12, "classes": 4, "best": 0, "best7": 0, "pairs": 242, "single": 0, "both": 0}

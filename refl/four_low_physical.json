@@ -1,0 +1,55 @@
+{
+ "0,565,574,602": {
+  "509edd797d784c06": [
+   {
+    "sample": 2,
+    "sample_gcd_degree": 1,
+    "guard": [
+     "entries 2,5 equal"
+    ]
+   }
+  ]
+ },
+ "0,565,576,606": {
+  "9db593c7866e869c": [
+   {
+    "sample": 2,
+    "sample_gcd_degree": 1,
+    "guard": [
+     "entries 2,5 equal"
+    ]
+   }
+  ],
+  "6f89a274c2c3a59e": [
+   {
+    "sample": 2,
+    "sample_gcd_degree": 1,
+    "guard": [
+     "spare denominator"
+    ]
+   }
+  ]
+ },
+ "0,565,576,607": {
+  "6f89a274c2c3a59e": [
+   {
+    "sample": 2,
+    "sample_gcd_degree": 1,
+    "guard": [
+     "spare denominator"
+    ]
+   }
+  ]
+ },
+ "0,565,574,576": {
+  "6f89a274c2c3a59e": [
+   {
+    "sample": 2,
+    "sample_gcd_degree": 2,
+    "guard": [
+     "spare denominator"
+    ]
+   }
+  ]
+ }
+}

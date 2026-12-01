@@ -1,0 +1,446 @@
+{
+  "455,560,586,603,608": {
+    "triple": [
+      560,
+      586,
+      603
+    ],
+    "duplicate": [
+      603,
+      608
+    ],
+    "all_place_witnesses": {
+      "1": {
+        "large": [
+          2,
+          4,
+          5
+        ],
+        "offsets": [
+          0,
+          -1,
+          0,
+          -1
+        ],
+        "prime": 101,
+        "precision": 6
+      }
+    },
+    "components": [
+      {
+        "component": "1",
+        "bidegree": "28\u00d752",
+        "multiplicity": "1",
+        "genus": "36",
+        "physical_genus": "",
+        "strong_genus": "",
+        "archived_status": "open"
+      }
+    ]
+  },
+  "455,560,603,608,610": {
+    "triple": [
+      560,
+      603,
+      610
+    ],
+    "duplicate": [
+      603,
+      608
+    ],
+    "all_place_witnesses": {
+      "3": {
+        "large": [
+          2,
+          4,
+          6
+        ],
+        "offsets": [
+          0,
+          -1,
+          -2,
+          -1
+        ],
+        "prime": 101,
+        "precision": 16
+      },
+      "4": {
+        "large": [
+          2,
+          4,
+          6
+        ],
+        "offsets": [
+          0,
+          -1,
+          0,
+          -1
+        ],
+        "prime": 101,
+        "precision": 11
+      }
+    },
+    "components": [
+      {
+        "component": "1",
+        "bidegree": "1\u00d72",
+        "multiplicity": "8",
+        "genus": "0",
+        "physical_genus": "",
+        "strong_genus": "",
+        "archived_status": "excluded by elliptic rank 0"
+      },
+      {
+        "component": "2",
+        "bidegree": "10\u00d716",
+        "multiplicity": "1",
+        "genus": "9",
+        "physical_genus": "",
+        "strong_genus": "",
+        "archived_status": "open"
+      },
+      {
+        "component": "3",
+        "bidegree": "10\u00d720",
+        "multiplicity": "1",
+        "genus": "3",
+        "physical_genus": "15",
+        "strong_genus": "29",
+        "archived_status": "open"
+      },
+      {
+        "component": "4",
+        "bidegree": "12\u00d720",
+        "multiplicity": "1",
+        "genus": "11",
+        "physical_genus": "23",
+        "strong_genus": "45",
+        "archived_status": "open"
+      }
+    ]
+  },
+  "455,581,601,606,613": {
+    "triple": [
+      581,
+      601,
+      613
+    ],
+    "duplicate": [
+      601,
+      606
+    ],
+    "all_place_witnesses": {
+      "2": {
+        "large": [
+          2,
+          3,
+          6
+        ],
+        "offsets": [
+          0,
+          0,
+          -1,
+          -1
+        ],
+        "prime": 101,
+        "precision": 51
+      },
+      "4": {
+        "large": [
+          2,
+          3,
+          6
+        ],
+        "offsets": [
+          0,
+          0,
+          -1,
+          1
+        ],
+        "prime": 101,
+        "precision": 51
+      }
+    },
+    "components": [
+      {
+        "component": "1",
+        "bidegree": "1\u00d72",
+        "multiplicity": "16",
+        "genus": "0",
+        "physical_genus": "",
+        "strong_genus": "",
+        "archived_status": "zero edge (exact rational parametrization)"
+      },
+      {
+        "component": "2",
+        "bidegree": "20\u00d732",
+        "multiplicity": "1",
+        "genus": "5",
+        "physical_genus": "",
+        "strong_genus": "",
+        "archived_status": "open"
+      },
+      {
+        "component": "3",
+        "bidegree": "20\u00d732",
+        "multiplicity": "1",
+        "genus": "2+2 over Q(sqrt(-2))",
+        "physical_genus": "",
+        "strong_genus": "",
+        "archived_status": "excluded by imaginary norm and monic spoke eliminant"
+      },
+      {
+        "component": "4",
+        "bidegree": "24\u00d740",
+        "multiplicity": "1",
+        "genus": "7",
+        "physical_genus": "",
+        "strong_genus": "",
+        "archived_status": "open"
+      }
+    ]
+  },
+  "455,560,588,601,606": {
+    "triple": [
+      560,
+      588,
+      601
+    ],
+    "duplicate": [
+      601,
+      606
+    ],
+    "all_place_witnesses": {
+      "1": {
+        "large": [
+          1,
+          4,
+          5
+        ],
+        "offsets": [
+          0,
+          -1,
+          -1,
+          -2
+        ],
+        "prime": 101,
+        "precision": 11
+      },
+      "2": {
+        "large": [
+          1,
+          4,
+          5
+        ],
+        "offsets": [
+          0,
+          -1,
+          1,
+          -2
+        ],
+        "prime": 101,
+        "precision": 11
+      }
+    },
+    "components": [
+      {
+        "component": "1",
+        "bidegree": "14\u00d724",
+        "multiplicity": "1",
+        "genus": "15",
+        "physical_genus": "35",
+        "strong_genus": "69",
+        "archived_status": "open"
+      },
+      {
+        "component": "2",
+        "bidegree": "14\u00d724",
+        "multiplicity": "1",
+        "genus": "16",
+        "physical_genus": "37",
+        "strong_genus": "73",
+        "archived_status": "open"
+      }
+    ]
+  },
+  "455,560,601,606,614": {
+    "triple": [
+      560,
+      601,
+      614
+    ],
+    "duplicate": [
+      601,
+      606
+    ],
+    "all_place_witnesses": {
+      "4": {
+        "large": [
+          2,
+          4,
+          6
+        ],
+        "offsets": [
+          0,
+          -1,
+          -1,
+          -2
+        ],
+        "prime": 101,
+        "precision": 16
+      },
+      "3": {
+        "large": [
+          2,
+          4,
+          6
+        ],
+        "offsets": [
+          0,
+          -1,
+          1,
+          2
+        ],
+        "prime": 101,
+        "precision": 16
+      }
+    },
+    "components": [
+      {
+        "component": "1",
+        "bidegree": "1\u00d72",
+        "multiplicity": "1",
+        "genus": "0",
+        "physical_genus": "1",
+        "strong_genus": "",
+        "archived_status": "excluded by real sign"
+      },
+      {
+        "component": "2",
+        "bidegree": "2\u00d74",
+        "multiplicity": "1",
+        "genus": "0",
+        "physical_genus": "1",
+        "strong_genus": "3",
+        "archived_status": "excluded by Fermat"
+      },
+      {
+        "component": "3",
+        "bidegree": "12\u00d724",
+        "multiplicity": "1",
+        "genus": "5",
+        "physical_genus": "23",
+        "strong_genus": "47",
+        "archived_status": "open"
+      },
+      {
+        "component": "4",
+        "bidegree": "12\u00d724",
+        "multiplicity": "1",
+        "genus": "5",
+        "physical_genus": "23",
+        "strong_genus": "47",
+        "archived_status": "open"
+      }
+    ]
+  },
+  "455,581,601,606,615": {
+    "triple": [
+      581,
+      601,
+      615
+    ],
+    "duplicate": [
+      601,
+      606
+    ],
+    "all_place_witnesses": {
+      "5": {
+        "large": [
+          1,
+          4,
+          5
+        ],
+        "offsets": [
+          0,
+          -1,
+          -1,
+          -2
+        ],
+        "prime": 101,
+        "precision": 66
+      },
+      "6": {
+        "large": [
+          1,
+          4,
+          5
+        ],
+        "offsets": [
+          0,
+          3,
+          1,
+          2
+        ],
+        "prime": 101,
+        "precision": 51
+      }
+    },
+    "components": [
+      {
+        "component": "1",
+        "bidegree": "1\u00d72",
+        "multiplicity": "16",
+        "genus": "0",
+        "physical_genus": "",
+        "strong_genus": "",
+        "archived_status": "zero edge (exact rational parametrization)"
+      },
+      {
+        "component": "2",
+        "bidegree": "2\u00d74",
+        "multiplicity": "1",
+        "genus": "0",
+        "physical_genus": "",
+        "strong_genus": "",
+        "archived_status": "excluded by real sign"
+      },
+      {
+        "component": "3",
+        "bidegree": "2\u00d74",
+        "multiplicity": "1",
+        "genus": "0",
+        "physical_genus": "",
+        "strong_genus": "",
+        "archived_status": "excluded by rank-zero elliptic curve"
+      },
+      {
+        "component": "4",
+        "bidegree": "4\u00d76",
+        "multiplicity": "1",
+        "genus": "0",
+        "physical_genus": "",
+        "strong_genus": "",
+        "archived_status": "excluded by Fermat"
+      },
+      {
+        "component": "5",
+        "bidegree": "24\u00d746",
+        "multiplicity": "1",
+        "genus": "6",
+        "physical_genus": "",
+        "strong_genus": "",
+        "archived_status": "open"
+      },
+      {
+        "component": "6",
+        "bidegree": "32\u00d762",
+        "multiplicity": "1",
+        "genus": "8",
+        "physical_genus": "",
+        "strong_genus": "",
+        "archived_status": "open"
+      }
+    ]
+  }
+}

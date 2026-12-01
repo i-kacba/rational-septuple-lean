@@ -1,0 +1,16 @@
+r = -2, primitive boundary quintic -324*a**5 + 2691*a**4 - 8280*a**3 + 11504*a**2 - 6912*a + 1296
+real bracket 826378983609544077927/2500000000000000000000 3305515934438176311709/10000000000000000000000 ranks (5, 6, 7)
+2 r -2 scaled centre 174469950579 scale 1/4 Hensel (v,d) (38, 0) ranks (5, 6, 7)
+3 r -2 scaled centre 84672201606778579 scale 9 Hensel (v,d) (36, 0) ranks (5, 6, 7)
+5 r -3/2 scaled centre 58896278789108 scale 25 Hensel (v,d) (20, 0) ranks (5, 6, 7)
+7 r -3 scaled centre 1048090412427861 scale 1 Hensel (v,d) (20, 0) ranks (5, 6, 7)
+11 r 2 scaled centre 28681195042592457938 scale 1 Hensel (v,d) (24, 0) ranks (5, 6, 7)
+13 r -3/2 scaled centre 981262009799865984724 scale 1 Hensel (v,d) (20, 0) ranks (5, 6, 7)
+17 r -1/3 scaled centre 2387782766129059677525407 scale 1 Hensel (v,d) (20, 0) ranks (5, 6, 7)
+19 r -1/2 scaled centre 3705336840943952656398275 scale 1 Hensel (v,d) (20, 0) ranks (5, 6, 7)
+23 r -2 scaled centre 873353004204653244366051036 scale 1 Hensel (v,d) (20, 0) ranks (5, 6, 7)
+29 r -3 scaled centre 151515031801334656942566756259 scale 1 Hensel (v,d) (20, 0) ranks (5, 6, 7)
+31 r -2 scaled centre 69422679350591421637763237459 scale 1 Hensel (v,d) (20, 0) ranks (5, 6, 7)
+37 r -2 scaled centre 10903236090495242155493664992411 scale 1 Hensel (v,d) (20, 0) ranks (5, 6, 7)
+41 r -2 scaled centre 45618499604514568962209776322573 scale 1 Hensel (v,d) (20, 0) ranks (5, 6, 7)
+strict quotient bidegree 20 12

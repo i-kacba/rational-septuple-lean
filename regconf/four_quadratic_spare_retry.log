@@ -1,0 +1,11 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /regconf/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /regconf/../venv
+ROWS ["0,565,568,596", "0,565,574,596"]
+START 0,565,568,596
+START 0,565,574,596
+COMPLETE 0,565,568,596
+STATUS 0,565,568,596 partial(H(r)≤100000 degree 27; H(r)≤1000000 degree 0; H(r)≤1000000 degree 1; H(r)≤1000000 degree 2; 21 plane pairs; 1 unresolved fibres; 0 septuples)
+INCOMPLETE 0,565,574,596 model 124
+STATUS 0,565,574,596 model_timeout
+{"0": {"searched": 205, "model_timeout": 10, "partial": 2}, "315": {"searched": 69, "model_timeout": 56}}
+PASS_COMPLETE {"partial": 1, "model_timeout": 1}

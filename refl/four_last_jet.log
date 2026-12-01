@@ -1,0 +1,3 @@
+0,565,586,606 w [4, -1, -3, -1, -1, 4, -3] precision 6 residual 6 inverse bound 1
+0,564,601,606 w [-2, 4, 5, -4, -4, 4, 0] precision 24 residual 24 inverse bound 8
+replayed 2 seven-coordinate characteristic-zero Hensel jets

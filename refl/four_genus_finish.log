@@ -1,0 +1,4 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /refl/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /refl/../venv
+0576dd6ad24b188f (0, 14, 38) 19 19 coprime degrees of rational divisors
+9b840d147f2328c6 (0, 15, 40) 19 19 rational smooth point

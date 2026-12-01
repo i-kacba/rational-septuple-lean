@@ -1,0 +1,100 @@
+{
+ "315,579,595,610": {
+  "map_degree": 1,
+  "signed_degrees": [
+   7,
+   7
+  ]
+ },
+ "315,579,595,612": {
+  "map_degree": 1,
+  "signed_degrees": [
+   10,
+   10
+  ]
+ },
+ "315,567,606,612": {
+  "map_degree": 1,
+  "signed_degrees": [
+   14,
+   14
+  ]
+ },
+ "0,560,562,568": {
+  "map_degree": 1,
+  "signed_degrees": [
+   16,
+   16
+  ]
+ },
+ "315,316,562,602": {
+  "map_degree": 1,
+  "signed_degrees": [
+   28,
+   28
+  ]
+ },
+ "315,316,565,599": {
+  "map_degree": 1,
+  "signed_degrees": [
+   28,
+   28
+  ]
+ },
+ "315,316,565,606": {
+  "map_degree": 1,
+  "signed_degrees": [
+   28,
+   28
+  ]
+ },
+ "315,316,569,595": {
+  "map_degree": 1,
+  "signed_degrees": [
+   22,
+   22
+  ]
+ },
+ "315,316,569,605": {
+  "map_degree": 1,
+  "signed_degrees": [
+   15,
+   15
+  ]
+ },
+ "315,316,578,595": {
+  "map_degree": 1,
+  "signed_degrees": [
+   22,
+   22
+  ]
+ },
+ "315,316,578,598": {
+  "map_degree": 1,
+  "signed_degrees": [
+   15,
+   15
+  ]
+ },
+ "315,561,603,610": {
+  "map_degree": 1,
+  "signed_degrees": [
+   28,
+   28
+  ]
+ },
+ "315,567,597,610": {
+  "map_degree": 1,
+  "signed_degrees": [
+   22,
+   22
+  ]
+ },
+ "315,567,606,610": {
+  "map_degree": 1,
+  "signed_degrees": [
+   15,
+   15
+  ]
+ }
+}

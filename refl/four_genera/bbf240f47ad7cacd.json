@@ -1,0 +1,1 @@
+{"low": 6, "high": 6, "exact": true, "abs_certificate": "coprime degrees of rational divisors", "fibres": [["deg 3", 3, 2, 1], ["deg 4", 4, 2, 1], ["deg 4", 4, 2, 1], ["deg 8", 8, 2, 1], ["1/2", 1, 13, 6], ["1", 1, 19, 9], ["-1", 1, 24, 12], ["0", 1, 48, 24], ["infinity", 1, 10, 4]]}

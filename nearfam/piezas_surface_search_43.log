@@ -1,0 +1,7 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /nearfam/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /nearfam/../venv
+case 43 p,q 112/9 57/64 ratio grid 12 14
+sextuples 145
+FOUND 20 edges -29896/7905,-104321672/29540985,-36890/11211,-71003/63240,-23715/29896,411840/1969399,19961343/78775960 misses [(5, 6)]
+regular trials 7247
+searched grids 12 14 signed four-entry overlap unions 0 total near or complete 1

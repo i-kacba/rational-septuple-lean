@@ -1,0 +1,2 @@
+Counter({(('P', 'D', '4', '5'), 1, 1): 18, (('P', 'D', '4', '4'), 1, 1): 14, (('P', 'D', '5', '5'), 1, 1): 12, (('D', 'D', '4', '4'), 1, 1): 12, (('D', 'D', '4', '5'), 0, 1): 8, (('D', 'D', '4', '5'), 1, 1): 7, (('P', 'D', '4', '5'), 0, 1): 5, (('P', 'D', '5', '5'), 0, 1): 5, (('D', 'D', '4', '4'), 0, 1): 4, (('D', 'D', '5', '5'), 1, 1): 3, (('P', 'D', '4', '4'), 0, 1): 2})
+ordinary filters Counter({'R5 omission triangle': 1232, 'two Piezas marks on same board': 498, 'three regular fourths for one triple': 144, 'DKMS orbit contains zero': 8})

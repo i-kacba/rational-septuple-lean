@@ -1,0 +1,8 @@
+0,560,576,579 primitive PRS 0.013 degrees (4, 6, 12) (4, 8, 16)
+0,560,576,579 exact specializations passed, factors 2
+0,564,575,596 primitive PRS 0.576 degrees (12, 18, 40) (2, 3, 10)
+0,564,575,596 exact specializations passed, factors 4
+0,576,578,596 primitive PRS 1.425 degrees (12, 18, 40) (8, 10, 24)
+0,576,578,596 exact specializations passed, factors 5
+0,560,576,578 primitive PRS 0.118 degrees (8, 12, 24) (8, 12, 23)
+0,560,576,578 exact specializations passed, factors 1

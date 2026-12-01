@@ -1,0 +1,14 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /piezsurf/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /piezsurf/../venv
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+  *** _+_: Warning: increasing stack size to 2000003072.
+Traceback (most recent call last):
+  File "/piezsurf/run_Z0.py", line 8, in <module>
+    gp('L=bnd(a*one,k*one,mu*one,-1,1); N1=numerator(L[1]); N2=numerator(L[2]);')
+    ~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "cypari2/pari_instance.pyx", line 837, in cypari2.pari_instance.Pari.__call__
+  File "cypari2/gen.pyx", line 4790, in cypari2.gen.objtogen
+  File "cypari2/convert.pyx", line 545, in cypari2.convert.PyObject_AsGEN
+  File "cypari2/handle_error.pyx", line 218, in cypari2.handle_error._pari_err_handle
+cypari2.handle_error.PariError: _+_: the PARI stack overflows (current size: 2000003072; maximum size: 2000003072)
+You can use pari.allocatemem() to change the stack size and try again

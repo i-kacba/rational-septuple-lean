@@ -1,0 +1,28 @@
+record 23 missing [[5, 6]] marked sextuple (1, 2, 3, 4, 5, 7) outside 6
+   product R5 (1, 3, 4, 5) gap endpoints and branch counts [(7, ('quadratic', 24, False)), (2, ('quadratic', 24, False))] products [('quadratic', 48, False)]
+    two source quadratics 11337408/5359375*zz^2 + 1 zz^2 + 6035789375/1377495072
+    gate 7 function ((90865473074635727241216*zz^4 + 825733092245397416640000*zz^2 + 261216194753865047265625)/(90865473074635727241216*zz^4 - 19473534270299592000000*zz^2 + 1043351572783447265625)) num [100479667968*zz^2 - 10766984375, -2; 90865473074635727241216*zz^4 + 825733092245397416640000*zz^2 + 261216194753865047265625, 1] den matrix(0,2)
+    gate 2 function ((219573425059337370542211072*zz^4 + 44526438459605132815680000*zz^2 + 507184792325286865234375)/(44170716077947922964480000*zz^4 - 9466301381395635000000000*zz^2 + 507184792325286865234375)) num [100479667968*zz^2 - 10766984375, -2; 219573425059337370542211072*zz^4 + 44526438459605132815680000*zz^2 + 507184792325286865234375, 1] den matrix(0,2)
+   ratio R5 (1, 3, 4, 5) gap endpoints and branch counts [(7, ('rational', 16, False)), (2, ('rational', 16, False))] products [('rational', 32, False)]
+record 43 missing [[5, 6]] marked sextuple (1, 2, 3, 4, 5, 6) outside 7
+   product R4 (1, 2, 5) gap endpoints and branch counts [(3, ('quartic', 12)), (4, ('quartic', 12)), (6, ('quartic', 16))] products [('quartic', 24), ('quartic', 28), ('quartic', 28), ('quartic', 40)]
+   ratio R4 (1, 2, 5) gap endpoints and branch counts [(3, ('quadratic', 8, False)), (4, ('quadratic', 8, False)), (6, ('quadratic', 16, False))] products [('quadratic', 16, False), ('quadratic', 24, False), ('quadratic', 24, False), ('quadratic', 32, False)]
+   product R4 (1, 3, 4) gap endpoints and branch counts [(5, ('quadratic', 8, False)), (6, ('quartic', 16)), (2, ('quartic', 16))] products [('quartic', 16), ('quartic', 16), ('quadratic', 32, False), ('quadratic', 40, False)]
+   ratio R4 (1, 3, 4) gap endpoints and branch counts [(5, ('quadratic', 8, False)), (6, ('quartic', 16)), (2, ('quartic', 16))] products [('quartic', 16), ('quartic', 16), ('quadratic', 32, False), ('quadratic', 40, False)]
+   product R4 (3, 4, 5) gap endpoints and branch counts [(1, ('quadratic', 8, False)), (6, ('quartic', 16)), (2, ('quartic', 16))] products [('quartic', 16), ('quartic', 16), ('quadratic', 32, False), ('quadratic', 40, False)]
+   ratio R4 (3, 4, 5) gap endpoints and branch counts [(1, ('quadratic', 8, False)), (6, ('quartic', 16)), (2, ('quartic', 16))] products [('quartic', 16), ('quartic', 16), ('quadratic', 32, False), ('quadratic', 40, False)]
+record 60 missing [[5, 6]] marked sextuple (1, 2, 3, 4, 5, 6) outside 7
+   product R5 (1, 2, 3, 4) gap endpoints and branch counts [(6, ('rational', 16, False)), (5, ('rational', 16, False))] products [('rational', 32, False)]
+   ratio R5 (1, 2, 3, 4) gap endpoints and branch counts [(6, ('quadratic', 24, False)), (5, ('quadratic', 24, False))] products [('quadratic', 48, False)]
+record 67 missing [[5, 6]] marked sextuple (1, 2, 3, 4, 5, 7) outside 6
+record 76 missing [[5, 6]] marked sextuple (1, 2, 3, 4, 5, 6) outside 7
+   product R4 (1, 3, 5) gap endpoints and branch counts [(2, ('quartic', 12)), (6, ('quartic', 12)), (4, ('quartic', 16))] products [('quartic', 24), ('quartic', 28), ('quartic', 28), ('quartic', 40)]
+    two source quadratics 421875/2425888*zz^2 + 1 zz^2 + 20489050048/221484375
+    gate 2 function (75/328*zz^2 + 645847/39375) num Mat([2953125*zz^2 + 211837816, 1]) den matrix(0,2)
+    gate 6 function ((573266531250*zz^2 + 37884253538752)/(10852734375*zz^2)) num [zz, -2; 286633265625*zz^2 + 18942126769376, 1] den matrix(0,2)
+   ratio R4 (1, 3, 5) gap endpoints and branch counts [(2, ('rational', 8, False)), (6, ('rational', 8, False)), (4, ('quadratic', 0, True))] products [('rational', 16, False), ('quadratic', 8, False), ('quadratic', 8, False), ('quadratic', 16, False)]
+   product R4 (3, 4, 5) gap endpoints and branch counts [(2, ('quartic', 12)), (6, ('quartic', 12)), (1, ('quartic', 16))] products [('quartic', 24), ('quartic', 28), ('quartic', 28), ('quartic', 40)]
+    two source quadratics 421875/2425888*zz^2 + 1 zz^2 + 20489050048/221484375
+    gate 2 function (75/328*zz^2 + 645847/39375) num Mat([2953125*zz^2 + 211837816, 1]) den matrix(0,2)
+    gate 6 function ((573266531250*zz^2 + 37884253538752)/(10852734375*zz^2)) num [zz, -2; 286633265625*zz^2 + 18942126769376, 1] den matrix(0,2)
+   ratio R4 (3, 4, 5) gap endpoints and branch counts [(2, ('rational', 8, False)), (6, ('rational', 8, False)), (1, ('quadratic', 0, True))] products [('rational', 16, False), ('quadratic', 8, False), ('quadratic', 8, False), ('quadratic', 16, False)]

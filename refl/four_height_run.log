@@ -1,0 +1,77 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /refl/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /refl/../venv
+6f89a274c2c3a59e (0, 2, 10) {'height': 100000, 'prime_bound': 251, 'degree': [2, 10], 'interior': 7, 'stats': {'projective survivors': 2}, 'pairs': [], 'vertical': []}
+05430a07716dd210 (0, 3, 6) {'height': 100000, 'prime_bound': 251, 'degree': [3, 6], 'interior': 10, 'stats': {'projective survivors': 6, 'affine pairs': 2}, 'pairs': [], 'vertical': []}
+9db593c7866e869c (0, 3, 9) {'height': 100000, 'prime_bound': 251, 'degree': [3, 9], 'interior': 15, 'stats': {'projective survivors': 5, 'affine pairs': 1}, 'pairs': [], 'vertical': []}
+e51b15a343c67941 (0, 3, 11) {'height': 100000, 'prime_bound': 251, 'degree': [3, 11], 'interior': 17, 'stats': {'projective survivors': 5, 'affine pairs': 1}, 'pairs': [], 'vertical': []}
+509edd797d784c06 (0, 4, 11) {'height': 100000, 'prime_bound': 251, 'degree': [4, 11], 'interior': 26, 'stats': {'projective survivors': 5}, 'pairs': [], 'vertical': []}
+ab94c62e27baeebc (0, 4, 16) {'height': 100000, 'prime_bound': 251, 'degree': [4, 16], 'interior': 37, 'stats': {'projective survivors': 6, 'affine pairs': 1}, 'pairs': [], 'vertical': []}
+d584edec4f04c046 (0, 5, 13) {'height': 100000, 'prime_bound': 251, 'degree': [5, 13], 'interior': 42, 'stats': {'projective survivors': 5, 'affine pairs': 2}, 'pairs': [], 'vertical': []}
+d35c3171c83fa446 (0, 5, 14) {'height': 100000, 'prime_bound': 251, 'degree': [5, 14], 'interior': 45, 'stats': {'projective survivors': 4}, 'pairs': [], 'vertical': []}
+b611a1ddb6992c9a (0, 5, 14) {'height': 100000, 'prime_bound': 251, 'degree': [5, 14], 'interior': 39, 'stats': {'projective survivors': 7, 'affine pairs': 3}, 'pairs': [], 'vertical': []}
+7000ddf090b5d666 (0, 5, 18) {'height': 100000, 'prime_bound': 251, 'degree': [5, 18], 'interior': 55, 'stats': {'projective survivors': 4, 'affine pairs': 2}, 'pairs': [], 'vertical': []}
+f639defd5381ccb8 (0, 5, 18) {'height': 100000, 'prime_bound': 251, 'degree': [5, 18], 'interior': 61, 'stats': {'projective survivors': 4}, 'pairs': [], 'vertical': []}
+016f48f9e0e1aeab (0, 5, 18) {'height': 100000, 'prime_bound': 251, 'degree': [5, 18], 'interior': 58, 'stats': {'projective survivors': 6, 'affine pairs': 2}, 'pairs': [], 'vertical': []}
+0d9432296fd710ef (0, 5, 20) {'height': 100000, 'prime_bound': 251, 'degree': [5, 20], 'interior': 69, 'stats': {'projective survivors': 5, 'affine pairs': 2}, 'pairs': [], 'vertical': []}
+a22b008ed5f9bfbb (0, 5, 20) {'height': 100000, 'prime_bound': 251, 'degree': [5, 20], 'interior': 63, 'stats': {'projective survivors': 6, 'affine pairs': 2}, 'pairs': [], 'vertical': []}
+bbf240f47ad7cacd (0, 5, 21) {'height': 100000, 'prime_bound': 251, 'degree': [5, 21], 'interior': 76, 'stats': {'projective survivors': 6, 'affine pairs': 2}, 'pairs': [], 'vertical': []}
+e85548686507a7a0 (0, 5, 21) {'height': 100000, 'prime_bound': 251, 'degree': [5, 21], 'interior': 74, 'stats': {'projective survivors': 6, 'affine pairs': 1}, 'pairs': [], 'vertical': []}
+b9a01899b4e65a90 (0, 5, 22) {'height': 100000, 'prime_bound': 251, 'degree': [5, 22], 'interior': 71, 'stats': {'projective survivors': 4, 'affine pairs': 1}, 'pairs': [], 'vertical': []}
+c464a3e04661f446 (0, 5, 22) {'height': 100000, 'prime_bound': 251, 'degree': [5, 22], 'interior': 71, 'stats': {'projective survivors': 4}, 'pairs': [], 'vertical': []}
+c910d5716e40b38f (0, 5, 23) {'height': 100000, 'prime_bound': 251, 'degree': [5, 23], 'interior': 85, 'stats': {'projective survivors': 5, 'affine pairs': 1}, 'pairs': [], 'vertical': []}
+2ad6bc833bb82520 (0, 5, 23) {'height': 100000, 'prime_bound': 251, 'degree': [5, 23], 'interior': 75, 'stats': {'projective survivors': 5, 'affine pairs': 1}, 'pairs': [], 'vertical': []}
+a14f69d834d85649 (0, 6, 16) {'height': 100000, 'prime_bound': 251, 'degree': [6, 16], 'interior': 62, 'stats': {'projective survivors': 7, 'affine pairs': 3}, 'pairs': [], 'vertical': []}
+f0f8b32beef1f14d (0, 6, 22) {'height': 100000, 'prime_bound': 251, 'degree': [6, 22], 'interior': 95, 'stats': {'projective survivors': 5, 'affine pairs': 1}, 'pairs': [], 'vertical': []}
+47281ed9e3f2414a (0, 6, 25) {'height': 100000, 'prime_bound': 251, 'degree': [6, 25], 'interior': 100, 'stats': {'projective survivors': 5, 'affine pairs': 1}, 'pairs': [], 'vertical': []}
+d0f169646e77442c (0, 6, 26) {'height': 100000, 'prime_bound': 251, 'degree': [6, 26], 'interior': 112, 'stats': {'projective survivors': 5, 'affine pairs': 1}, 'pairs': [], 'vertical': []}
+a7d6d00d42197803 (0, 7, 18) {'height': 100000, 'prime_bound': 251, 'degree': [7, 18], 'interior': 86, 'stats': {'projective survivors': 5, 'affine pairs': 1}, 'pairs': [], 'vertical': []}
+5f28a83cada8d967 (0, 7, 20) {'height': 100000, 'prime_bound': 251, 'degree': [7, 20], 'interior': 104, 'stats': {'projective survivors': 5, 'affine pairs': 1}, 'pairs': [], 'vertical': []}
+c1a385f0fb23beaf (0, 7, 20) {'height': 100000, 'prime_bound': 251, 'degree': [7, 20], 'interior': 92, 'stats': {'projective survivors': 5, 'affine pairs': 1}, 'pairs': [], 'vertical': []}
+4304196d06aca65a (0, 7, 20) {'height': 100000, 'prime_bound': 251, 'degree': [7, 20], 'interior': 104, 'stats': {'projective survivors': 7, 'affine pairs': 3}, 'pairs': [], 'vertical': []}
+e154c6fa12730e7c (0, 7, 23) {'height': 100000, 'prime_bound': 251, 'degree': [7, 23], 'interior': 119, 'stats': {'projective survivors': 4}, 'pairs': [], 'vertical': []}
+83763bda8b1ed72a (0, 7, 23) {'height': 100000, 'prime_bound': 251, 'degree': [7, 23], 'interior': 119, 'stats': {'projective survivors': 7, 'affine pairs': 3}, 'pairs': [], 'vertical': []}
+f171287e02099178 (0, 8, 20) {'height': 100000, 'prime_bound': 251, 'degree': [8, 20], 'interior': 104, 'stats': {'projective survivors': 6, 'affine pairs': 2}, 'pairs': [], 'vertical': []}
+65a608ad556cdbb3 (0, 8, 20) {'height': 100000, 'prime_bound': 251, 'degree': [8, 20], 'interior': 118, 'stats': {'projective survivors': 6, 'affine pairs': 3}, 'pairs': [], 'vertical': []}
+ecd317662722449c (0, 8, 24) {'height': 100000, 'prime_bound': 251, 'degree': [8, 24], 'interior': 153, 'stats': {'projective survivors': 6, 'affine pairs': 2}, 'pairs': [], 'vertical': []}
+54c3bd7f041bd7ab (0, 8, 25) {'height': 100000, 'prime_bound': 251, 'degree': [8, 25], 'interior': 147, 'stats': {'projective survivors': 5, 'affine pairs': 1}, 'pairs': [], 'vertical': []}
+e5214fba5802551d (0, 8, 31) {'height': 100000, 'prime_bound': 251, 'degree': [8, 31], 'interior': 187, 'stats': {'projective survivors': 5}, 'pairs': [], 'vertical': []}
+0d1d263770e3a829 (0, 9, 26) {'height': 100000, 'prime_bound': 251, 'degree': [9, 26], 'interior': 169, 'stats': {'projective survivors': 5, 'affine pairs': 1}, 'pairs': [], 'vertical': []}
+ec85af9782d49bb2 (0, 9, 26) {'height': 100000, 'prime_bound': 251, 'degree': [9, 26], 'interior': 166, 'stats': {'projective survivors': 5, 'affine pairs': 1}, 'pairs': [], 'vertical': []}
+dbc50eea957a9f86 (0, 9, 26) {'height': 100000, 'prime_bound': 251, 'degree': [9, 26], 'interior': 173, 'stats': {'projective survivors': 6, 'affine pairs': 2}, 'pairs': [], 'vertical': []}
+18304421dea383fb (0, 9, 28) {'height': 100000, 'prime_bound': 251, 'degree': [9, 28], 'interior': 193, 'stats': {'projective survivors': 9, 'affine pairs': 6}, 'pairs': [['-3/2', '441/500'], ['1/6', '128/125']], 'vertical': []}
+3168223ef926dcec (0, 9, 28) {'height': 100000, 'prime_bound': 251, 'degree': [9, 28], 'interior': 178, 'stats': {'projective survivors': 4}, 'pairs': [], 'vertical': []}
+cf591132d26f5cc0 (0, 9, 29) {'height': 100000, 'prime_bound': 251, 'degree': [9, 29], 'interior': 179, 'stats': {'projective survivors': 5, 'affine pairs': 1}, 'pairs': [], 'vertical': []}
+1b40975be3664050 (0, 9, 29) {'height': 100000, 'prime_bound': 251, 'degree': [9, 29], 'interior': 179, 'stats': {'projective survivors': 6, 'affine pairs': 2}, 'pairs': [], 'vertical': []}
+d44cbc343f585192 (0, 9, 30) {'height': 100000, 'prime_bound': 251, 'degree': [9, 30], 'interior': 216, 'stats': {'projective survivors': 8, 'affine pairs': 3}, 'pairs': [['11/10', '128/7']], 'vertical': []}
+6a298965b7d05c40 (0, 9, 30) {'height': 100000, 'prime_bound': 251, 'degree': [9, 30], 'interior': 203, 'stats': {'projective survivors': 6, 'affine pairs': 2}, 'pairs': [], 'vertical': []}
+ed7fed46dea49436 (0, 10, 20) {'height': 100000, 'prime_bound': 251, 'degree': [10, 20], 'interior': 133, 'stats': {'projective survivors': 7, 'affine pairs': 2}, 'pairs': [], 'vertical': []}
+d69e816eb5f03490 (0, 10, 20) {'height': 100000, 'prime_bound': 251, 'degree': [10, 20], 'interior': 131, 'stats': {'projective survivors': 5, 'affine pairs': 3}, 'pairs': [], 'vertical': []}
+203c012a8eb71794 (0, 10, 24) {'height': 100000, 'prime_bound': 251, 'degree': [10, 24], 'interior': 156, 'stats': {'projective survivors': 7, 'affine pairs': 3}, 'pairs': [], 'vertical': []}
+6367142fba559595 (0, 10, 26) {'height': 100000, 'prime_bound': 251, 'degree': [10, 26], 'interior': 164, 'stats': {'projective survivors': 4}, 'pairs': [], 'vertical': []}
+c5c00dd2d2aa0e5d (0, 10, 29) {'height': 100000, 'prime_bound': 251, 'degree': [10, 29], 'interior': 234, 'stats': {'projective survivors': 6, 'affine pairs': 2}, 'pairs': [], 'vertical': []}
+14755a33e6f4a8a7 (0, 10, 30) {'height': 100000, 'prime_bound': 251, 'degree': [10, 30], 'interior': 231, 'stats': {'projective survivors': 6}, 'pairs': [], 'vertical': []}
+e2d7edee409f952b (0, 10, 30) {'height': 100000, 'prime_bound': 251, 'degree': [10, 30], 'interior': 234, 'stats': {'projective survivors': 6, 'affine pairs': 1}, 'pairs': [], 'vertical': []}
+c3249e79461916cc (0, 10, 30) {'height': 100000, 'prime_bound': 251, 'degree': [10, 30], 'interior': 212, 'stats': {'projective survivors': 4}, 'pairs': [], 'vertical': []}
+d7663016006af268 (0, 10, 32) {'height': 100000, 'prime_bound': 251, 'degree': [10, 32], 'interior': 230, 'stats': {'projective survivors': 6, 'affine pairs': 2}, 'pairs': [], 'vertical': []}
+47e1f1fff9b02e28 (0, 10, 32) {'height': 100000, 'prime_bound': 251, 'degree': [10, 32], 'interior': 230, 'stats': {'projective survivors': 6, 'affine pairs': 2}, 'pairs': [], 'vertical': []}
+e885cf111a3b651f (0, 10, 33) {'height': 100000, 'prime_bound': 251, 'degree': [10, 33], 'interior': 260, 'stats': {'projective survivors': 5, 'affine pairs': 1}, 'pairs': [], 'vertical': []}
+8e5e2da42a8caba5 (0, 10, 33) {'height': 100000, 'prime_bound': 251, 'degree': [10, 33], 'interior': 260, 'stats': {'projective survivors': 5, 'affine pairs': 2}, 'pairs': [], 'vertical': []}
+787b575d50fde290 (0, 10, 35) {'height': 100000, 'prime_bound': 251, 'degree': [10, 35], 'interior': 249, 'stats': {'projective survivors': 5}, 'pairs': [], 'vertical': []}
+7651f8d4fb106403 (0, 10, 35) {'height': 100000, 'prime_bound': 251, 'degree': [10, 35], 'interior': 278, 'stats': {'projective survivors': 5}, 'pairs': [], 'vertical': []}
+b5a769d2305d90b2 (0, 11, 24) {'height': 100000, 'prime_bound': 251, 'degree': [11, 24], 'interior': 176, 'stats': {'projective survivors': 7, 'affine pairs': 3}, 'pairs': [], 'vertical': []}
+2dfa2cfcb480e203 (0, 11, 24) {'height': 100000, 'prime_bound': 251, 'degree': [11, 24], 'interior': 166, 'stats': {'projective survivors': 8, 'affine pairs': 7}, 'pairs': [], 'vertical': []}
+63be8335827f2e13 (0, 11, 37) {'height': 100000, 'prime_bound': 251, 'degree': [11, 37], 'interior': 315, 'stats': {'projective survivors': 5, 'affine pairs': 1}, 'pairs': [], 'vertical': []}
+308598e0c7f2dcb1 (0, 11, 38) {'height': 100000, 'prime_bound': 251, 'degree': [11, 38], 'interior': 330, 'stats': {'projective survivors': 5, 'affine pairs': 2}, 'pairs': [], 'vertical': []}
+048b6a12bf888bb8 (0, 11, 40) {'height': 100000, 'prime_bound': 251, 'degree': [11, 40], 'interior': 363, 'stats': {'projective survivors': 5, 'affine pairs': 1}, 'pairs': [], 'vertical': []}
+97c6b2d6060dfecd (0, 11, 40) {'height': 100000, 'prime_bound': 251, 'degree': [11, 40], 'interior': 341, 'stats': {'projective survivors': 5, 'affine pairs': 1}, 'pairs': [], 'vertical': []}
+74b3c64b546eaed7 (0, 12, 24) {'height': 100000, 'prime_bound': 251, 'degree': [12, 24], 'interior': 205, 'stats': {'projective survivors': 3}, 'pairs': [], 'vertical': []}
+03a445912c5e404d (0, 12, 30) {'height': 100000, 'prime_bound': 251, 'degree': [12, 30], 'interior': 255, 'stats': {'projective survivors': 5, 'affine pairs': 1}, 'pairs': [], 'vertical': []}
+ceccab605ad6071d (0, 12, 38) {'height': 100000, 'prime_bound': 251, 'degree': [12, 38], 'interior': 346, 'stats': {'projective survivors': 5, 'affine pairs': 1}, 'pairs': [], 'vertical': []}
+93c785f9eba62314 (0, 12, 40) {'height': 100000, 'prime_bound': 251, 'degree': [12, 40], 'interior': 379, 'stats': {'projective survivors': 5, 'affine pairs': 2}, 'pairs': [], 'vertical': []}
+cc72c85e724112e6 (0, 13, 42) {'height': 100000, 'prime_bound': 251, 'degree': [13, 42], 'interior': 435, 'stats': {'projective survivors': 7, 'affine pairs': 3}, 'pairs': [], 'vertical': []}
+fb0f5a836c40ce91 (0, 14, 34) {'height': 100000, 'prime_bound': 251, 'degree': [14, 34], 'interior': 335, 'stats': {'projective survivors': 5}, 'pairs': [], 'vertical': []}
+efb77d95283e33c9 (0, 14, 34) {'height': 100000, 'prime_bound': 251, 'degree': [14, 34], 'interior': 384, 'stats': {'projective survivors': 4}, 'pairs': [], 'vertical': []}
+4f47e441703f8070 (0, 14, 34) {'height': 100000, 'prime_bound': 251, 'degree': [14, 34], 'interior': 369, 'stats': {'projective survivors': 5, 'affine pairs': 1}, 'pairs': [], 'vertical': []}
+fc3b728851940d7a (0, 14, 38) {'height': 100000, 'prime_bound': 251, 'degree': [14, 38], 'interior': 398, 'stats': {'projective survivors': 5}, 'pairs': [], 'vertical': []}
+0576dd6ad24b188f (0, 14, 38) {'height': 100000, 'prime_bound': 251, 'degree': [14, 38], 'interior': 380, 'stats': {'projective survivors': 5}, 'pairs': [], 'vertical': []}
+9b840d147f2328c6 (0, 15, 40) {'height': 100000, 'prime_bound': 251, 'degree': [15, 40], 'interior': 464, 'stats': {'projective survivors': 8, 'affine pairs': 2}, 'pairs': [], 'vertical': []}

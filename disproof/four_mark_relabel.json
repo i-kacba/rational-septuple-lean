@@ -1,0 +1,494 @@
+{
+  "315,561,596,597": {
+    "89d0d653e426b53a": {
+      "candidate_r": [
+        "-1",
+        "-1/2",
+        "-2",
+        "0",
+        "1"
+      ],
+      "exceptional_pairs": [],
+      "target": "315,561,596,597",
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        5
+      ]
+    },
+    "159f15f232132267": {
+      "candidate_r": [
+        "-1",
+        "-1/2",
+        "-2",
+        "-3",
+        "0",
+        "1"
+      ],
+      "exceptional_pairs": [
+        [
+          "-3",
+          "4/9",
+          "zero or coincident base entries"
+        ]
+      ],
+      "target": "315,561,596,597",
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        5
+      ]
+    },
+    "9e254df91a8142dd": {
+      "candidate_r": [
+        "-1",
+        "-1/2",
+        "-1/3",
+        "-1/5",
+        "-2",
+        "-3",
+        "-4/3",
+        "-4/5",
+        "0",
+        "1",
+        "1/3"
+      ],
+      "exceptional_pairs": [
+        [
+          "-1/5",
+          "1",
+          "zero or coincident base entries"
+        ],
+        [
+          "-3",
+          "4/9",
+          "zero or coincident base entries"
+        ],
+        [
+          "-4/3",
+          "1/16",
+          "zero or coincident base entries"
+        ],
+        [
+          "-4/5",
+          "1/16",
+          "zero or coincident base entries"
+        ],
+        [
+          "1/3",
+          "1",
+          "zero or coincident base entries"
+        ]
+      ],
+      "target": "315,561,596,597",
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        5
+      ]
+    }
+  },
+  "315,579,595,596": {
+    "335018c920249338": {
+      "candidate_r": [
+        "-1",
+        "-1/2",
+        "-2",
+        "0",
+        "1"
+      ],
+      "exceptional_pairs": [],
+      "target": "315,579,595,596",
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    },
+    "46bf4ff4c53b83af": {
+      "candidate_r": [
+        "-1",
+        "-1/2",
+        "-2",
+        "0",
+        "1"
+      ],
+      "exceptional_pairs": [],
+      "target": "315,579,595,596",
+      "perm": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        4,
+        6
+      ]
+    }
+  },
+  "315,567,599,603": {
+    "ac704bd0f870773b": {
+      "candidate_r": [
+        "-1",
+        "-1/2",
+        "-2",
+        "-3/4",
+        "0",
+        "1",
+        "1/2"
+      ],
+      "exceptional_pairs": [
+        [
+          "1/2",
+          "1",
+          "zero or coincident base entries"
+        ]
+      ],
+      "target": "315,567,599,603",
+      "perm": [
+        0,
+        1,
+        3,
+        2,
+        5,
+        4,
+        6
+      ]
+    },
+    "ca4ed091f26bc7a9": {
+      "candidate_r": [
+        "-1",
+        "-1/2",
+        "-2",
+        "-2/3",
+        "-3/2",
+        "0",
+        "1",
+        "1/2"
+      ],
+      "exceptional_pairs": [
+        [
+          "-2/3",
+          "3/8",
+          "first bond is zero or nonsquare"
+        ],
+        [
+          "-3/2",
+          "4/9",
+          "zero or coincident base entries"
+        ],
+        [
+          "1/2",
+          "1",
+          "zero or coincident base entries"
+        ],
+        [
+          "1/2",
+          "4",
+          "zero or coincident base entries"
+        ]
+      ],
+      "target": "315,567,599,603",
+      "perm": [
+        0,
+        1,
+        3,
+        2,
+        5,
+        4,
+        6
+      ]
+    },
+    "ef6c4ea0099a72e1": {
+      "candidate_r": [
+        "-1",
+        "-1/2",
+        "-1/4",
+        "-2",
+        "-3",
+        "0",
+        "1",
+        "2"
+      ],
+      "exceptional_pairs": [
+        [
+          "-3",
+          "1/6",
+          "first bond is zero or nonsquare"
+        ],
+        [
+          "2",
+          "3/8",
+          "first bond is zero or nonsquare"
+        ]
+      ],
+      "target": "315,567,599,603",
+      "perm": [
+        0,
+        1,
+        3,
+        2,
+        5,
+        4,
+        6
+      ]
+    },
+    "c0c3fc2cdf46461c": {
+      "candidate_r": [
+        "-1",
+        "-1/2",
+        "-1/3",
+        "-2",
+        "-3",
+        "-3/2",
+        "0",
+        "1"
+      ],
+      "exceptional_pairs": [
+        [
+          "-1/3",
+          "1",
+          "zero or coincident base entries"
+        ],
+        [
+          "-3/2",
+          "1/9",
+          "zero or coincident base entries"
+        ]
+      ],
+      "target": "315,567,599,603",
+      "perm": [
+        0,
+        1,
+        3,
+        2,
+        5,
+        4,
+        6
+      ]
+    },
+    "9bf4959bf289ef8a": {
+      "candidate_r": [
+        "-1",
+        "-1/2",
+        "-2",
+        "-3/2",
+        "0",
+        "1",
+        "1/2"
+      ],
+      "exceptional_pairs": [
+        [
+          "-3/2",
+          "4/9",
+          "zero or coincident base entries"
+        ],
+        [
+          "1/2",
+          "4",
+          "zero or coincident base entries"
+        ]
+      ],
+      "target": "315,567,599,603",
+      "perm": [
+        0,
+        1,
+        3,
+        2,
+        5,
+        4,
+        6
+      ]
+    },
+    "3a02dc76cd7a619d": {
+      "candidate_r": [
+        "-1",
+        "-1/2",
+        "-2",
+        "-2/3",
+        "-3",
+        "-3/2",
+        "-8/5",
+        "0",
+        "1",
+        "3/5"
+      ],
+      "exceptional_pairs": [
+        [
+          "-2/3",
+          "1",
+          "zero or coincident base entries"
+        ],
+        [
+          "-3/2",
+          "1/9",
+          "zero or coincident base entries"
+        ],
+        [
+          "-8/5",
+          "-1/64",
+          "first bond is zero or nonsquare"
+        ],
+        [
+          "3/5",
+          "-1/9",
+          "first bond is zero or nonsquare"
+        ]
+      ],
+      "target": "315,567,599,603",
+      "perm": [
+        0,
+        1,
+        3,
+        2,
+        5,
+        4,
+        6
+      ]
+    }
+  },
+  "315,561,601,606": {
+    "2d973e570b34b0a8": {
+      "candidate_r": [
+        "-1",
+        "-1/2",
+        "-1/3",
+        "-2",
+        "0",
+        "1",
+        "2"
+      ],
+      "exceptional_pairs": [
+        [
+          "-1/3",
+          "1",
+          "zero or coincident base entries"
+        ],
+        [
+          "2",
+          "1/4",
+          "zero or coincident base entries"
+        ]
+      ],
+      "target": "315,561,601,606",
+      "perm": [
+        0,
+        2,
+        1,
+        3,
+        4,
+        6,
+        5
+      ]
+    },
+    "22e8295e0a2f9309": {
+      "candidate_r": [
+        "-1",
+        "-1/2",
+        "-2",
+        "-3/4",
+        "0",
+        "1",
+        "2"
+      ],
+      "exceptional_pairs": [
+        [
+          "-3/4",
+          "1/9",
+          "zero or coincident base entries"
+        ],
+        [
+          "2",
+          "1/4",
+          "zero or coincident base entries"
+        ]
+      ],
+      "target": "315,561,601,606",
+      "perm": [
+        0,
+        2,
+        1,
+        3,
+        4,
+        6,
+        5
+      ]
+    },
+    "30b51bfa611d8a32": {
+      "candidate_r": [
+        "-1",
+        "-1/2",
+        "-2",
+        "-4",
+        "0",
+        "1"
+      ],
+      "exceptional_pairs": [
+        [
+          "-4",
+          "1/16",
+          "zero or coincident base entries"
+        ]
+      ],
+      "target": "315,561,601,606",
+      "perm": [
+        0,
+        2,
+        1,
+        3,
+        4,
+        6,
+        5
+      ]
+    },
+    "a713410a7afd499c": {
+      "candidate_r": [
+        "-1",
+        "-1/2",
+        "-2",
+        "-3/4",
+        "-4",
+        "0",
+        "1"
+      ],
+      "exceptional_pairs": [
+        [
+          "-3/4",
+          "1/9",
+          "zero or coincident base entries"
+        ],
+        [
+          "-4",
+          "1/16",
+          "zero or coincident base entries"
+        ]
+      ],
+      "target": "315,561,601,606",
+      "perm": [
+        0,
+        2,
+        1,
+        3,
+        4,
+        6,
+        5
+      ]
+    }
+  }
+}

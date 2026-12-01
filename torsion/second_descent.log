@@ -1,0 +1,17 @@
+roots [-249816363671875, -92388336844375, 0, 9595230932648361, 19345753867300861] S [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 53, 71, 83, 89, 137, 193, 233, 241, 271, 281, 467, 617]
+ambient 108 independent constraints 101 Selmer dimension bound 7 rank bound 3
+original 0 kernel dimension 1
+model 0 S [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 53, 71, 83, 89, 103, 137, 193, 233, 241, 271, 281, 313, 467, 617, 2371, 9901, 12653]
+projected bound 8 kernel bound 14 rank <= 19
+neighbor 0 full projected dimension 8 dual image dimension 1
+dual image in original? True kernel 2 image size 2 intersection 2
+original 11 kernel dimension 1
+model 11 S [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 71, 83, 89, 137, 157, 193, 233, 241, 271, 281, 467, 617]
+projected bound 8 kernel bound 6 rank <= 11
+neighbor 11 full projected dimension 8 dual image dimension 1
+dual image in original? True kernel 2 image size 2 intersection 2
+original 14 kernel dimension 1
+model 14 S [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 53, 61, 71, 83, 89, 137, 193, 233, 241, 271, 281, 307, 467, 617, 2207, 10853]
+projected bound 8 kernel bound 10 rank <= 15
+neighbor 14 full projected dimension 8 dual image dimension 1
+dual image in original? True kernel 2 image size 2 intersection 2

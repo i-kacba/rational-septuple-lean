@@ -1,0 +1,23 @@
+{"key": [0, 560, 562, 568, 617], "D": 0, "C": 0, "kinds": "P444Z", "excluded": null, "status": "complete", "dimension": -1, "degree": 0, "distinct": 0, "rational": [], "chart": "piezas-rational", "spare_eliminated": true, "seconds": 3.546}
+{"key": [0, 560, 565, 574, 619], "D": 0, "C": 0, "kinds": "P444Z", "excluded": null, "status": "partial", "rational": [], "chart": "piezas-rational", "spare_eliminated": true, "seconds": 10.548}
+{"key": [0, 560, 565, 574, 620], "D": 0, "C": 0, "kinds": "P444Z", "excluded": null, "status": "partial", "rational": [], "chart": "piezas-rational", "spare_eliminated": true, "seconds": 10.573}
+{"key": [0, 560, 565, 574, 621], "D": 0, "C": 0, "kinds": "P444Z", "excluded": null, "status": "partial", "rational": [], "chart": "piezas-rational", "spare_eliminated": true, "seconds": 10.562}
+{"key": [0, 560, 565, 575, 619], "D": 0, "C": 0, "kinds": "P444Z", "excluded": null, "status": "partial", "rational": [], "chart": "piezas-rational", "spare_eliminated": true, "seconds": 10.577}
+{"key": [0, 560, 565, 576, 621], "D": 0, "C": 0, "kinds": "P444Z", "excluded": null, "status": "partial", "rational": [], "chart": "piezas-rational", "spare_eliminated": true, "seconds": 10.932}
+{"key": [0, 560, 565, 578, 619], "D": 0, "C": 0, "kinds": "P444Z", "excluded": null, "status": "partial", "rational": [], "chart": "piezas-rational", "spare_eliminated": true, "seconds": 10.56}
+{"key": [0, 560, 565, 579, 616], "D": 0, "C": 0, "kinds": "P444Z", "excluded": null, "status": "timeout", "seconds": 12}
+{"key": [0, 560, 565, 579, 617], "D": 0, "C": 0, "kinds": "P444Z", "excluded": null, "status": "timeout", "seconds": 12}
+{"key": [0, 560, 565, 579, 618], "D": 0, "C": 0, "kinds": "P444Z", "excluded": null, "status": "partial", "rational": [], "chart": "piezas-rational", "spare_eliminated": true, "seconds": 10.568}
+{"key": [0, 560, 565, 579, 619], "D": 0, "C": 0, "kinds": "P444Z", "excluded": null, "status": "partial", "rational": [], "chart": "piezas-rational", "spare_eliminated": true, "seconds": 10.544}
+{"key": [0, 560, 565, 579, 620], "D": 0, "C": 0, "kinds": "P444Z", "excluded": null, "status": "partial", "rational": [], "chart": "piezas-rational", "spare_eliminated": true, "seconds": 10.577}
+{"key": [0, 560, 565, 579, 621], "D": 0, "C": 0, "kinds": "P444Z", "excluded": null, "status": "partial", "rational": [], "chart": "piezas-rational", "spare_eliminated": true, "seconds": 10.55}
+{"key": [0, 560, 567, 568, 617], "D": 0, "C": 0, "kinds": "P444Z", "excluded": null, "status": "timeout", "seconds": 12}
+{"key": [0, 560, 567, 568, 618], "D": 0, "C": 0, "kinds": "P444Z", "excluded": null, "status": "timeout", "seconds": 12}
+{"key": [0, 560, 567, 568, 619], "D": 0, "C": 0, "kinds": "P444Z", "excluded": null, "status": "partial", "rational": [], "chart": "piezas-rational", "spare_eliminated": true, "seconds": 10.583}
+{"key": [0, 560, 567, 568, 620], "D": 0, "C": 0, "kinds": "P444Z", "excluded": null, "status": "partial", "rational": [], "chart": "piezas-rational", "spare_eliminated": true, "seconds": 10.565}
+{"key": [0, 560, 567, 569, 617], "D": 0, "C": 0, "kinds": "P444Z", "excluded": null, "status": "partial", "rational": [], "chart": "piezas-rational", "spare_eliminated": true, "seconds": 10.542}
+{"key": [0, 560, 567, 569, 618], "D": 0, "C": 0, "kinds": "P444Z", "excluded": null, "status": "partial", "rational": [], "chart": "piezas-rational", "spare_eliminated": true, "seconds": 10.597}
+{"key": [0, 560, 567, 569, 620], "D": 0, "C": 0, "kinds": "P444Z", "excluded": null, "status": "complete", "dimension": -1, "degree": 0, "distinct": 0, "rational": [], "chart": "piezas-rational", "spare_eliminated": true, "seconds": 1.341}
+{"key": [0, 560, 567, 569, 619], "D": 0, "C": 0, "kinds": "P444Z", "excluded": null, "status": "partial", "rational": [], "chart": "piezas-rational", "spare_eliminated": true, "seconds": 10.599}
+{"key": [0, 560, 567, 569, 621], "D": 0, "C": 0, "kinds": "P444Z", "excluded": null, "status": "timeout", "seconds": 12}
+{"key": [0, 560, 567, 574, 616], "D": 0, "C": 0, "kinds": "P444Z", "excluded": null, "status": "timeout", "seconds": 12}

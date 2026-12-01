@@ -1,0 +1,44 @@
+(562, 2, 1) discard U=r^2-1, which makes x4=x6
+(562, 8, 3) discard entry zeros [] collisions [(0, 6)]
+(562, 18, 5) ordinary factor
+(562, 18, 5) smooth rational quotient point 1 0
+(562, 18, 5) base 2*r_product + 1 indices [2, 1, 1, 1] slopes [(Fraction(1, 1), 3), (Fraction(0, 1), 2)] possible odd [1]
+(562, 18, 5) base degree 6 indices [1, 1, 1, 1, 1] slopes [(Fraction(1, 1), 1), (Fraction(0, 1), 4)] possible odd [1]
+(562, 18, 5) base degree 7 indices [1, 1, 1, 1, 1] slopes [(Fraction(1, 1), 1), (Fraction(0, 1), 4)] possible odd [1]
+(562, 18, 5) base None indices [2, 2, 1] slopes [(Fraction(5, 2), 4), (Fraction(-2, 1), 1)] possible odd [2]
+(562, 18, 5) scale branch bounds [16, 16] rooted genus bounds [Fraction(19, 1), Fraction(19, 1)]
+(562, 18, 5) rational full-root boundary places above smooth quotient points [('-1', '0', -2, '1')]
+(567, 10, 5) ordinary factor
+(567, 10, 5) smooth rational quotient point 0 0
+(567, 10, 5) base degree 6 indices [1, 1, 1, 1, 1] slopes [(Fraction(1, 1), 1), (Fraction(0, 1), 4)] possible odd [1]
+(567, 10, 5) base degree 6 indices [1, 1, 1, 1, 1] slopes [(Fraction(1, 1), 1), (Fraction(0, 1), 4)] possible odd [1]
+(567, 10, 5) base None indices [3, 1, 1] slopes [(Fraction(3, 1), 2), (Fraction(-2, 3), 3)] possible odd [2]
+(567, 10, 5) scale branch bounds [14, 14] rooted genus bounds [Fraction(14, 1), Fraction(14, 1)]
+(567, 10, 5) rational full-root boundary places above smooth quotient points [('-1', '-3/4', -4, '9/64'), ('0', '0', 4, '4'), ('1/2', '-3/4', -2, '1/16')]
+(567, 10, 5) symmetric companion under r -> -r
+(596, 2, 1) discard U=r^2-1, which makes x4=x6
+(596, 16, 8) ordinary factor
+(596, 16, 8) smooth rational quotient point 1 3
+(596, 16, 8) scale rational by square-class identities, full genus 11
+(596, 16, 8) rational full-root boundary places above smooth quotient points [('1', '3', -4, '36'), ('-1', '3', -4, '36'), ('1/2', '-8/9', 2, '9'), ('2', '3', -2, '16'), ('-2', '3', -2, '16')]
+(596, 20, 10) ordinary factor
+(596, 20, 10) smooth rational quotient point 1/2 -8/9
+(596, 20, 10) scale rational by square-class identities, full genus 14
+(596, 20, 10) rational full-root boundary places above smooth quotient points [('1/2', '-8/9', 2, '9')]
+(598, 2, 1) discard U=r^2-1, which makes x4=x6
+(598, 8, 3) discard entry zeros [] collisions [(1, 6)]
+(598, 14, 5) ordinary factor
+(598, 14, 5) smooth rational quotient point 1 0
+(598, 14, 5) base degree 6 indices [1, 1, 1, 1, 1] slopes [(Fraction(1, 1), 1), (Fraction(0, 1), 4)] possible odd [1]
+(598, 14, 5) base degree 6 indices [1, 1, 1, 1, 1] slopes [(Fraction(1, 1), 1), (Fraction(0, 1), 4)] possible odd [1]
+(598, 14, 5) base None indices [3, 1, 1] slopes [(Fraction(3, 1), 2), (Fraction(-2, 3), 3)] possible odd [2]
+(598, 14, 5) scale branch bounds [14, 14] rooted genus bounds [Fraction(14, 1), Fraction(14, 1)]
+(598, 14, 5) rational full-root boundary places above smooth quotient points [('1', '0', -2, '1'), ('-1', '0', -2, '1')]
+(598, 18, 7) ordinary factor
+(598, 18, 7) smooth rational quotient point 1 0
+(598, 18, 7) base 2*r_product + 1 indices [2, 1, 1, 1, 1, 1] slopes [(Fraction(1, 1), 3), (Fraction(0, 1), 3), (Fraction(-2, 1), 1)] possible odd [1]
+(598, 18, 7) base degree 6 indices [1, 1, 1, 1, 1, 1, 1] slopes [(Fraction(1, 1), 1), (Fraction(0, 1), 6)] possible odd [1]
+(598, 18, 7) base degree 7 indices [1, 1, 1, 1, 1, 1, 1] slopes [(Fraction(1, 1), 1), (Fraction(0, 1), 6)] possible odd [1]
+(598, 18, 7) base None indices [3, 2, 2] slopes [(Fraction(5, 2), 4), (Fraction(-2, 3), 3)] possible odd [2]
+(598, 18, 7) scale branch bounds [16, 16] rooted genus bounds [Fraction(23, 1), Fraction(23, 1)]
+(598, 18, 7) rational full-root boundary places above smooth quotient points [('-1', '0', -2, '1')]

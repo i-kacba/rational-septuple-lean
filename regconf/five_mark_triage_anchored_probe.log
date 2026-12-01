@@ -1,0 +1,6 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /regconf/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /regconf/../venv
+(455, 560, 586, 603, 611) [((2, 6, 10), 53), ((4, 8, 12), 195), ((2, 12, 16), 288)]
+resultant seconds 22.422281180974096 eliminant (0, 0, 187)
+rational candidates []
+geometric counts None

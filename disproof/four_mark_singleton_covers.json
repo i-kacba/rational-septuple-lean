@@ -1,0 +1,472 @@
+{
+ "0,315,562,577": {
+  "chart": "P",
+  "tag": "64f7ed578923d01f",
+  "dimension": 1,
+  "local_pairs": [
+   [
+    13,
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     5
+    ],
+    2,
+    0
+   ]
+  ]
+ },
+ "0,315,567,607": {
+  "chart": "P",
+  "tag": "e317f09cf666d76f",
+  "dimension": 0,
+  "local_pairs": []
+ },
+ "0,315,569,605": {
+  "chart": "P",
+  "tag": "686f1089a7964038",
+  "dimension": 1,
+  "local_pairs": [
+   [
+    17,
+    [
+     13,
+     10
+    ],
+    [
+     14,
+     11
+    ],
+    0,
+    2
+   ]
+  ]
+ },
+ "0,560,562,568": {
+  "chart": "P",
+  "tag": "1875c7ff8cd184e2",
+  "dimension": 1,
+  "local_pairs": [
+   [
+    23,
+    [
+     5,
+     2
+    ],
+    [
+     11,
+     4
+    ],
+    0,
+    3
+   ]
+  ]
+ },
+ "0,560,562,577": {
+  "chart": "P",
+  "tag": "3e98778b6e35069b",
+  "dimension": 0,
+  "local_pairs": []
+ },
+ "0,560,565,568": {
+  "chart": "P",
+  "tag": "0576dd6ad24b188f",
+  "dimension": 1,
+  "local_pairs": [
+   [
+    17,
+    [
+     8,
+     5
+    ],
+    [
+     7,
+     12
+    ],
+    1,
+    0
+   ]
+  ]
+ },
+ "0,560,567,568": {
+  "chart": "P",
+  "tag": "a3869a1abb1d20fe",
+  "dimension": 0,
+  "local_pairs": []
+ },
+ "0,560,567,569": {
+  "chart": "P",
+  "tag": "7c2d5d40130b9015",
+  "dimension": 0,
+  "local_pairs": []
+ },
+ "0,560,576,577": {
+  "chart": "P",
+  "tag": "053dac9107a232a1",
+  "dimension": 1,
+  "local_pairs": [
+   [
+    11,
+    [
+     5,
+     2
+    ],
+    [
+     8,
+     9
+    ],
+    0,
+    1
+   ]
+  ]
+ },
+ "0,560,576,578": {
+  "chart": "P",
+  "tag": "867642f50b39502b",
+  "dimension": 0,
+  "local_pairs": []
+ },
+ "0,560,579,583": {
+  "chart": "P",
+  "tag": "16138192b15e9759",
+  "dimension": 1,
+  "local_pairs": [
+   [
+    11,
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     6
+    ],
+    2,
+    0
+   ]
+  ]
+ },
+ "0,560,579,586": {
+  "chart": "P",
+  "tag": "9c3230d9d6908319",
+  "dimension": 1,
+  "local_pairs": [
+   [
+    13,
+    [
+     5,
+     2
+    ],
+    [
+     9,
+     2
+    ],
+    0,
+    1
+   ]
+  ]
+ },
+ "0,560,579,610": {
+  "chart": "P",
+  "tag": "203c012a8eb71794",
+  "dimension": 1,
+  "local_pairs": [
+   [
+    11,
+    [
+     4,
+     6
+    ],
+    [
+     8,
+     6
+    ],
+    0,
+    2
+   ]
+  ]
+ },
+ "0,564,565,572": {
+  "chart": "P",
+  "tag": "8b0327acb56b4990",
+  "dimension": 0,
+  "local_pairs": []
+ },
+ "0,564,565,600": {
+  "chart": "P",
+  "tag": "bb34e22ee17840b8",
+  "dimension": 0,
+  "local_pairs": []
+ },
+ "0,564,581,607": {
+  "chart": "P",
+  "tag": "2f2aacca8f0aa819",
+  "dimension": 1,
+  "local_pairs": [
+   [
+    13,
+    [
+     5,
+     2
+    ],
+    [
+     10,
+     12
+    ],
+    0,
+    1
+   ]
+  ]
+ },
+ "0,564,581,608": {
+  "chart": "P",
+  "tag": "6102ec177bcaa951",
+  "dimension": 1,
+  "local_pairs": [
+   [
+    13,
+    [
+     10,
+     3
+    ],
+    [
+     6,
+     6
+    ],
+    2,
+    0
+   ]
+  ]
+ },
+ "0,564,590,607": {
+  "chart": "P",
+  "tag": "d8ee234cbf5a7b34",
+  "dimension": 1,
+  "local_pairs": [
+   [
+    11,
+    [
+     4,
+     3
+    ],
+    [
+     3,
+     6
+    ],
+    1,
+    0
+   ]
+  ]
+ },
+ "0,564,601,606": {
+  "chart": "P",
+  "tag": "a7fb61bc2d31458a",
+  "dimension": 0,
+  "local_pairs": []
+ },
+ "0,564,607,610": {
+  "chart": "P",
+  "tag": "91c10bfab7647f7d",
+  "dimension": 0,
+  "local_pairs": []
+ },
+ "0,565,574,582": {
+  "chart": "P",
+  "tag": "703cc2a3700a25cd",
+  "dimension": 0,
+  "local_pairs": []
+ },
+ "0,565,582,606": {
+  "chart": "P",
+  "tag": "99b2cce1efd8efdb",
+  "dimension": 0,
+  "local_pairs": []
+ },
+ "0,565,582,608": {
+  "chart": "P",
+  "tag": "f20c4360e64495e0",
+  "dimension": 0,
+  "local_pairs": []
+ },
+ "0,565,587,606": {
+  "chart": "P",
+  "tag": "067959d87d501c97",
+  "dimension": 0,
+  "local_pairs": []
+ },
+ "0,576,577,595": {
+  "chart": "P",
+  "tag": "92a49641a7344deb",
+  "dimension": 0,
+  "local_pairs": []
+ },
+ "0,576,581,600": {
+  "chart": "P",
+  "tag": "c6d28138954c0999",
+  "dimension": 0,
+  "local_pairs": []
+ },
+ "0,576,582,600": {
+  "chart": "P",
+  "tag": "769a81bb1364812c",
+  "dimension": 1,
+  "local_pairs": [
+   [
+    13,
+    [
+     8,
+     4
+    ],
+    [
+     5,
+     5
+    ],
+    1,
+    0
+   ]
+  ]
+ },
+ "0,576,588,600": {
+  "chart": "P",
+  "tag": "3574362805772b6d",
+  "dimension": 0,
+  "local_pairs": []
+ },
+ "0,581,601,606": {
+  "chart": "P",
+  "tag": "1502cbb678f9addb",
+  "dimension": 0,
+  "local_pairs": []
+ },
+ "0,581,601,607": {
+  "chart": "P",
+  "tag": "1bd86387c98e3576",
+  "dimension": 0,
+  "local_pairs": []
+ },
+ "0,581,602,608": {
+  "chart": "P",
+  "tag": "40b9a97c895273da",
+  "dimension": 0,
+  "local_pairs": []
+ },
+ "0,586,602,605": {
+  "chart": "P",
+  "tag": "8c38021b16f3b1ac",
+  "dimension": 0,
+  "local_pairs": []
+ },
+ "0,595,601,606": {
+  "chart": "P",
+  "tag": "45cf033080c1a180",
+  "dimension": 0,
+  "local_pairs": []
+ },
+ "315,316,560,579": {
+  "chart": "V",
+  "tag": "438aaba6218bdeca",
+  "dimension": 0,
+  "local_pairs": []
+ },
+ "315,316,562,602": {
+  "chart": "S",
+  "tag": "0da5e657a6d09f27",
+  "dimension": 0,
+  "local_pairs": []
+ },
+ "315,316,565,599": {
+  "chart": "S",
+  "tag": "0da5e657a6d09f27",
+  "dimension": 0,
+  "local_pairs": []
+ },
+ "315,316,565,606": {
+  "chart": "S",
+  "tag": "0da5e657a6d09f27",
+  "dimension": 0,
+  "local_pairs": []
+ },
+ "315,316,569,595": {
+  "chart": "S",
+  "tag": "c11f66212da2da41",
+  "dimension": 0,
+  "local_pairs": []
+ },
+ "315,316,569,605": {
+  "chart": "S",
+  "tag": "43924ab5cb3fde5f",
+  "dimension": 0,
+  "local_pairs": []
+ },
+ "315,316,578,595": {
+  "chart": "S",
+  "tag": "c11f66212da2da41",
+  "dimension": 0,
+  "local_pairs": []
+ },
+ "315,316,578,598": {
+  "chart": "S",
+  "tag": "43924ab5cb3fde5f",
+  "dimension": 0,
+  "local_pairs": []
+ },
+ "315,560,579,610": {
+  "chart": "V",
+  "tag": "26251a0e4c48cdac",
+  "dimension": 0,
+  "local_pairs": []
+ },
+ "315,561,603,610": {
+  "chart": "S",
+  "tag": "2f529bcad8138378",
+  "dimension": 0,
+  "local_pairs": []
+ },
+ "315,567,597,610": {
+  "chart": "S",
+  "tag": "e3a378e6385f3c8f",
+  "dimension": 0,
+  "local_pairs": []
+ },
+ "315,567,606,610": {
+  "chart": "S",
+  "tag": "4dd5c4085c99fd5e",
+  "dimension": 0,
+  "local_pairs": []
+ },
+ "315,567,606,612": {
+  "chart": "S",
+  "tag": "b021a21cb85529b1",
+  "dimension": 1,
+  "local_pairs": [
+   [
+    17,
+    [
+     10,
+     4
+    ],
+    [
+     14,
+     5
+    ],
+    0,
+    1
+   ]
+  ]
+ },
+ "315,579,595,610": {
+  "chart": "S",
+  "tag": "63072dafea51406c",
+  "dimension": 0,
+  "local_pairs": []
+ },
+ "315,579,595,612": {
+  "chart": "S",
+  "tag": "b3fe87ffd17ccf2c",
+  "dimension": 0,
+  "local_pairs": []
+ }
+}

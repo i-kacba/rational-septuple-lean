@@ -1,0 +1,10 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /regconf/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /regconf/../venv
+The signed 560 chart and its inverse equation agree exactly
+(455, 560, 586, 603, 608) reduces to archived curve (560, 586, 603)
+(455, 560, 586, 603, 611) signed eliminant degree 187 rational lifts 0
+(455, 560, 603, 608, 610) reduces to archived curve (560, 603, 610)
+(455, 581, 601, 606, 613) reduces to archived curve (581, 601, 613)
+(455, 560, 588, 601, 606) reduces to archived curve (560, 588, 601)
+(455, 560, 601, 606, 614) reduces to archived curve (560, 601, 614)
+(455, 581, 601, 606, 615) reduces to archived curve (581, 601, 615)

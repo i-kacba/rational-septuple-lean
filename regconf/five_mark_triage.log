@@ -1,0 +1,22 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /regconf/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /regconf/../venv
+Queued 12583 rows
+19 positive 6
+17 positive 7
+23 positive 22
+29 positive 22
+31 positive 20
+37 positive 20
+41 positive 22
+43 positive 20
+47 positive 23
+53 positive 22
+59 positive 242
+61 positive 183
+67 positive 4761
+71 positive 4290
+73 positive 4534
+79 positive 5297
+83 positive 6498
+89 positive 6772
+Classes {'triage_empty': 12570, 'mixed': 8, 'all_primes_positive': 5}

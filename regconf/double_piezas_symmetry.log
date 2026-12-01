@@ -1,0 +1,123 @@
+MODEL closure_shared_596_16x8 explicit stabilizer [(0, 1, 2, 3, 4, 5, 6), (1, 0, 3, 2, 4, 5, 6)]
+PIEZAS closure_shared_596_16x8 6 samples [('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 4), (5, 6))), ('P', 4, (5, 6), ((0, 3), (1, 2)))] stabilizer of supports [(0, 1, 2, 3, 4, 5, 6), (0, 1, 2, 3, 4, 6, 5), (1, 0, 3, 2, 4, 5, 6), (1, 0, 3, 2, 4, 6, 5)] component candidates [(0, 1, 2, 3, 4, 5, 6), (0, 1, 2, 3, 4, 6, 5), (1, 0, 3, 2, 4, 5, 6), (1, 0, 3, 2, 4, 6, 5)]
+QUOTIENT closure_shared_596_16x8 5
+rational 1 [(2, 2, True, ('3', '1/2', 'x**2 - 3')), (1, 1, True, ('0', '1', '1', '1', '2*x - 1')), (1, 1, True, ('0', '1', '1', '1', '6*x - 1')), (1, 1, True, ('pole', '2', '1/4', '1', '8*x + 1')), (1, 1, True, ('pole', '2', '1/4', '1', '24*x + 7')), (2, 2, True, ('pole', '1', '3/4', '1/2', '16*x**2 - 3'))]
+rational 0 [(1, 2, True, ('0', '2', '4', '1/2', 'x - 8')), (1, 2, True, ('0', '2', '4', '1/2', 'x + 8')), (1, 2, True, ('-1', '1', '1', '1/2', 'x - 2')), (1, 2, True, ('-1', '1', '1', '1/2', 'x + 2')), (4, 1, True, ('-1', '1', '16*x**4 - 120*x**3 + 361*x**2 - 514*x + 289'))]
+rational -1/2 [(4, 1, True, ('9*x**2 + 28*x + 24', '1', 'over residue field')), (4, 1, True, ('729*x**4 + 1584*x**3 + 664*x**2 - 576*x + 144',))]
+rational 5/4 [(2, 1, True, ('4', '1', 'x**2 + 12*x - 164')), (6, 1, True, ('121*x**6 - 19496*x**5 + 909936*x**4 - 10553856*x**3 + 37942016*x**2 - 18995200*x + 2560000',))]
+rational 1/4 [(3, 3, True, ('0', '2/3', 'x**3 - 6')), (3, 3, True, ('-8/9', '1/3', '2187*x**3 - 256')), (2, 1, True, ('225*x**2 - 136*x - 192',))]
+algebraic discr degree 3 exponent 2 gcd 1 contribution 0
+algebraic discr degree 3 exponent 2 gcd 2 contribution 6
+simple 4 contribution 4
+algebraic discr degree 4 exponent 2 gcd 1 contribution 0
+algebraic discr degree 6 exponent 2 gcd 1 contribution 0
+infty [(8, 4, True, ('x**2 + 8', '1/4', 'over residue field'))]
+ramification 24 24 genus bounds 5 5
+TRACE closure_shared_596_16x8 43 (46, 38, 46) (-2, 6, -2) genera (11, 5, 11)
+TRACE closure_shared_596_16x8 47 (60, 54, 60) (-12, -6, -12) genera (11, 5, 11)
+TRACE closure_shared_596_16x8 53 (58, 76, 58) (-4, -22, -4) genera (11, 5, 11)
+TRACE closure_shared_596_16x8 59 (80, 78, 80) (-20, -18, -20) genera (11, 5, 11)
+MODEL closure_H27_568_5x5 explicit stabilizer [(0, 1, 2, 3, 4, 5, 6)]
+PIEZAS closure_H27_568_5x5 5 samples [('P', 4, (2, 6), ((0, 5), (1, 3))), ('P', 5, (3, 6), ((0, 4), (1, 2))), ('P', 6, (4, 5), ((0, 2), (1, 3)))] stabilizer of supports [(0, 1, 2, 3, 4, 5, 6)] component candidates [(0, 1, 2, 3, 4, 5, 6)]
+TRACE closure_H27_568_5x5 43 (38, 45) (6, -1) genera (4, 14)
+TRACE closure_H27_568_5x5 47 (48, 77) (0, -29) genera (4, 14)
+TRACE closure_H27_568_5x5 53 (72, 70) (-18, -16) genera (4, 14)
+TRACE closure_H27_568_5x5 59 (50, 57) (10, 3) genera (4, 14)
+MODEL closure_shared_567_10x5 explicit stabilizer [(0, 1, 2, 3, 4, 5, 6), (1, 0, 3, 2, 4, 5, 6)]
+PIEZAS closure_shared_567_10x5 6 samples [('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 4), (5, 6))), ('P', 2, (0, 5), ((1, 4), (3, 6)))] stabilizer of supports [(0, 1, 2, 3, 4, 5, 6)] component candidates [(0, 1, 2, 3, 4, 5, 6)]
+TRACE closure_shared_567_10x5 43 (38, 45) (6, -1) genera (4, 14)
+TRACE closure_shared_567_10x5 47 (48, 77) (0, -29) genera (4, 14)
+TRACE closure_shared_567_10x5 53 (72, 70) (-18, -16) genera (4, 14)
+TRACE closure_shared_567_10x5 59 (50, 57) (10, 3) genera (4, 14)
+MODEL closure_shared_598_14x5 explicit stabilizer [(0, 1, 2, 3, 4, 5, 6)]
+PIEZAS closure_shared_598_14x5 6 samples [('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 4), (5, 6))), ('P', 3, (1, 6), ((0, 4), (2, 5)))] stabilizer of supports [(0, 1, 2, 3, 4, 5, 6)] component candidates [(0, 1, 2, 3, 4, 5, 6)]
+TRACE closure_shared_598_14x5 43 (38, 45) (6, -1) genera (4, 14)
+TRACE closure_shared_598_14x5 47 (48, 77) (0, -29) genera (4, 14)
+TRACE closure_shared_598_14x5 53 (72, 70) (-18, -16) genera (4, 14)
+TRACE closure_shared_598_14x5 59 (50, 57) (10, 3) genera (4, 14)
+MODEL closure_shared_596_20x10 explicit stabilizer [(0, 1, 2, 3, 4, 5, 6), (1, 0, 3, 2, 4, 5, 6)]
+PIEZAS closure_shared_596_20x10 3 samples [('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 4), (5, 6)))] stabilizer of supports [(0, 1, 2, 3, 4, 5, 6), (0, 1, 2, 3, 4, 6, 5), (1, 0, 3, 2, 4, 5, 6), (1, 0, 3, 2, 4, 6, 5)] component candidates [(0, 1, 2, 3, 4, 5, 6), (1, 0, 3, 2, 4, 5, 6)]
+QUOTIENT closure_shared_596_20x10 7
+rational 1 [(2, 1, True, ('0', '3', '-3/16', '1', '1024*x**2 - 928*x + 217')), (2, 2, True, ('-1', '2', '1/256', '1/2', '262144*x**2 + 1')), (1, 1, True, ('pole', '2', '1/4', '1', '8*x + 5')), (1, 1, True, ('pole', '2', '1/4', '1', '24*x + 11')), (2, 2, True, ('pole', '1', '-1/4', '1', '23/64', '1/2', '4096*x**2 + 1')), (2, 2, True, ('pole', '1', '-3/16', '1/2', '1024*x**2 + 3'))]
+rational 0 [(1, 2, True, ('0', '1', '4', '1/2', 'x - 8')), (1, 2, True, ('0', '1', '4', '1/2', 'x + 8')), (2, 2, True, ('-4/3', '1/2', '27*x**2 + 64')), (1, 2, True, ('-1', '1', '1', '1/2', 'x - 2')), (1, 2, True, ('-1', '1', '1', '1/2', 'x + 2')), (2, 4, True, ('-1', '1', '1', '1/4', 'x**2 - 4*x + 8')), (2, 4, True, ('-1', '1', '1', '1/4', 'x**2 + 4*x + 8'))]
+rational 1/4 [(2, 2, True, ('0', '1', '27/4', '1/2', '2048*x**2 - 6561')), (3, 3, True, ('-8/9', '1/3', '2187*x**3 + 256')), (2, 1, True, ('36*x**2 + 3*x - 32',)), (3, 1, True, ('36*x**3 - 37*x**2 - 56*x - 64',))]
+algebraic discr degree 2 exponent 2 gcd 1 contribution 0
+algebraic discr degree 4 exponent 2 gcd 1 contribution 0
+algebraic discr degree 5 exponent 2 gcd 1 contribution 0
+algebraic discr degree 9 exponent 2 gcd 1 contribution 0
+algebraic discr degree 10 exponent 2 gcd 1 contribution 0
+simple 14 contribution 14
+infty [(8, 4, True, ('x**2 + 8*x + 8', '1/4', 'over residue field')), (1, 1, True, ('pole', '1', 'x - 9')), (1, 1, True, ('pole', '1', 'x - 1'))]
+ramification 32 32 genus bounds 7 7
+TRACE closure_shared_596_20x10 47 (42, 48, 42) (6, 0, 6) genera (14, 7, 14)
+TRACE closure_shared_596_20x10 53 (74, 71, 74) (-20, -17, -20) genera (14, 7, 14)
+TRACE closure_shared_596_20x10 61 (70, 66, 70) (-8, -4, -8) genera (14, 7, 14)
+TRACE closure_shared_596_20x10 67 (68, 66, 68) (0, 2, 0) genera (14, 7, 14)
+MODEL closure_H27_598_8x8 explicit stabilizer [(0, 1, 2, 3, 4, 5, 6)]
+PIEZAS closure_H27_598_8x8 7 samples [('P', 2, (3, 4), ((0, 6), (1, 5))), ('P', 5, (3, 6), ((0, 4), (1, 2))), ('P', 6, (4, 5), ((0, 2), (1, 3)))] stabilizer of supports [(0, 1, 2, 3, 4, 5, 6), (1, 0, 2, 4, 3, 6, 5)] component candidates [(0, 1, 2, 3, 4, 5, 6), (1, 0, 2, 4, 3, 6, 5)]
+QUOTIENT closure_H27_598_8x8 3
+rational 0 [(1, 1, True, ('x - 7',)), (2, 2, True, ('-1', '1/2', 'x**2 + 4')), (4, 1, True, ('0', '2', '7*x**4 + 22*x**3 + 10*x**2 - 12*x + 2'))]
+rational -2 [(2, 1, True, ('1', '1', '-1', '1', '343*x**2 - 194*x + 27')), (5, 1, True, ('x**5 + 11*x**4 - 72*x**3 - 288*x**2 - 512*x - 512',))]
+rational 3/2 [(2, 2, True, ('9/2', '1', '15', '1/2', 'x**2 - 18144')), (5, 1, True, ('32*x**5 - 208*x**4 + 328*x**3 - 284*x**2 + 234*x - 81',))]
+algebraic discr degree 3 exponent 2 gcd 1 contribution 0
+simple 13 contribution 13
+infty [(2, 2, True, ('pole', '3/2', '2*x**2 + 1')), (1, 1, True, ('pole', '1', 'x - 1')), (4, 2, True, ('pole', '1', 'x**2 + 1', '1/2', 'over residue field'))]
+ramification 18 18 genus bounds 3 3
+TRACE closure_H27_598_8x8 43 (60, 44, 84) (-16, 0, -40) genera (5, 3, 17)
+TRACE closure_H27_598_8x8 53 (72, 60, 68) (-18, -6, -14) genera (5, 3, 17)
+TRACE closure_H27_598_8x8 59 (42, 50, 52) (18, 10, 8) genera (5, 3, 17)
+TRACE closure_H27_598_8x8 61 (52, 60, 56) (10, 2, 6) genera (5, 3, 17)
+MODEL closure_H27_568_6x5 explicit stabilizer [(0, 1, 2, 3, 4, 5, 6)]
+PIEZAS closure_H27_568_6x5 5 samples [('P', 5, (3, 6), ((0, 4), (1, 2))), ('P', 6, (4, 5), ((0, 2), (1, 3)))] stabilizer of supports [(0, 1, 2, 3, 4, 5, 6), (1, 0, 2, 4, 3, 6, 5)] component candidates [(0, 1, 2, 3, 4, 5, 6)]
+TRACE closure_H27_568_6x5 43 (45, 49) (-1, -5) genera (6, 19)
+TRACE closure_H27_568_6x5 47 (43, 60) (5, -12) genera (6, 19)
+TRACE closure_H27_568_6x5 53 (71, 85) (-17, -31) genera (6, 19)
+TRACE closure_H27_568_6x5 59 (70, 73) (-10, -13) genera (6, 19)
+MODEL closure_shared_562_18x5 explicit stabilizer [(0, 1, 2, 3, 4, 5, 6)]
+PIEZAS closure_shared_562_18x5 6 samples [('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 4), (5, 6)))] stabilizer of supports [(0, 1, 2, 3, 4, 5, 6), (0, 1, 2, 3, 4, 6, 5), (1, 0, 3, 2, 4, 5, 6), (1, 0, 3, 2, 4, 6, 5)] component candidates [(0, 1, 2, 3, 4, 5, 6)]
+TRACE closure_shared_562_18x5 53 (65, 85) (-11, -31) genera (6, 19)
+TRACE closure_shared_562_18x5 71 (73, 92) (-1, -20) genera (6, 19)
+TRACE closure_shared_562_18x5 83 (77, 92) (7, -8) genera (6, 19)
+TRACE closure_shared_562_18x5 97 (108, 131) (-10, -33) genera (6, 19)
+MODEL closure_H27_563_13x11 explicit stabilizer [(0, 1, 2, 3, 4, 5, 6)]
+PIEZAS closure_H27_563_13x11 5 samples [('P', 5, (3, 6), ((0, 4), (1, 2))), ('P', 6, (4, 5), ((0, 2), (1, 3)))] stabilizer of supports [(0, 1, 2, 3, 4, 5, 6), (1, 0, 2, 4, 3, 6, 5)] component candidates [(0, 1, 2, 3, 4, 5, 6)]
+TRACE closure_H27_563_13x11 43 (45, 45) (-1, -1) genera (19, 19)
+TRACE closure_H27_563_13x11 47 (56, 56) (-8, -8) genera (19, 19)
+TRACE closure_H27_563_13x11 53 (75, 75) (-21, -21) genera (19, 19)
+TRACE closure_H27_563_13x11 59 (62, 62) (-2, -2) genera (19, 19)
+MODEL closure_H27_595_13 explicit stabilizer [(0, 1, 2, 3, 4, 5, 6)]
+PIEZAS closure_H27_595_13 4 samples [('P', 5, (3, 6), ((0, 4), (1, 2))), ('P', 6, (4, 5), ((0, 2), (1, 3)))] stabilizer of supports [(0, 1, 2, 3, 4, 5, 6), (1, 0, 2, 4, 3, 6, 5)] component candidates [(0, 1, 2, 3, 4, 5, 6)]
+TRACE closure_H27_595_13 43 (51, 51) (-7, -7) genera (19, 19)
+TRACE closure_H27_595_13 47 (53, 53) (-5, -5) genera (19, 19)
+TRACE closure_H27_595_13 53 (61, 61) (-7, -7) genera (19, 19)
+TRACE closure_H27_595_13 61 (73, 73) (-11, -11) genera (19, 19)
+MODEL closure_H27_595_14 explicit stabilizer [(0, 1, 2, 3, 4, 5, 6)]
+PIEZAS closure_H27_595_14 4 samples [('P', 5, (3, 6), ((0, 4), (1, 2))), ('P', 6, (4, 5), ((0, 2), (1, 3)))] stabilizer of supports [(0, 1, 2, 3, 4, 5, 6), (1, 0, 2, 4, 3, 6, 5)] component candidates [(0, 1, 2, 3, 4, 5, 6)]
+TRACE closure_H27_595_14 59 (62, 62) (-2, -2) genera (20, 20)
+TRACE closure_H27_595_14 71 (88, 88) (-16, -16) genera (20, 20)
+TRACE closure_H27_595_14 73 (69, 69) (5, 5) genera (20, 20)
+TRACE closure_H27_595_14 83 (82, 82) (2, 2) genera (20, 20)
+MODEL closure_H27_562_5x8 explicit stabilizer [(0, 1, 2, 3, 4, 5, 6)]
+PIEZAS closure_H27_562_5x8 5 samples [('P', 5, (3, 6), ((0, 4), (1, 2))), ('P', 6, (4, 5), ((0, 2), (1, 3)))] stabilizer of supports [(0, 1, 2, 3, 4, 5, 6), (1, 0, 2, 4, 3, 6, 5)] component candidates [(0, 1, 2, 3, 4, 5, 6)]
+TRACE closure_H27_562_5x8 43 (56, 68) (-12, -24) genera (7, 22)
+TRACE closure_H27_562_5x8 47 (65, 88) (-17, -40) genera (7, 22)
+TRACE closure_H27_562_5x8 53 (62, 96) (-8, -42) genera (7, 22)
+TRACE closure_H27_562_5x8 59 (58, 81) (2, -21) genera (7, 22)
+MODEL closure_shared_598_18x7 explicit stabilizer [(0, 1, 2, 3, 4, 5, 6)]
+PIEZAS closure_shared_598_18x7 5 samples [('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 4), (5, 6)))] stabilizer of supports [(0, 1, 2, 3, 4, 5, 6), (0, 1, 2, 3, 4, 6, 5), (1, 0, 3, 2, 4, 5, 6), (1, 0, 3, 2, 4, 6, 5)] component candidates [(0, 1, 2, 3, 4, 5, 6)]
+TRACE closure_shared_598_18x7 53 (62, 79) (-8, -25) genera (8, 23)
+TRACE closure_shared_598_18x7 59 (61, 75) (-1, -15) genera (8, 23)
+TRACE closure_shared_598_18x7 61 (64, 83) (-2, -21) genera (8, 23)
+TRACE closure_shared_598_18x7 67 (68, 72) (0, -4) genera (8, 23)
+MODEL closure_H27_598_9x9 explicit stabilizer [(0, 1, 2, 3, 4, 5, 6)]
+PIEZAS closure_H27_598_9x9 7 samples [('P', 5, (3, 6), ((0, 4), (1, 2))), ('P', 6, (4, 5), ((0, 2), (1, 3)))] stabilizer of supports [(0, 1, 2, 3, 4, 5, 6), (1, 0, 2, 4, 3, 6, 5)] component candidates [(0, 1, 2, 3, 4, 5, 6)]
+TRACE closure_H27_598_9x9 43 (48, 56) (-4, -12) genera (8, 24)
+TRACE closure_H27_598_9x9 47 (50, 63) (-2, -15) genera (8, 24)
+TRACE closure_H27_598_9x9 53 (62, 82) (-8, -28) genera (8, 24)
+TRACE closure_H27_598_9x9 59 (63, 70) (-3, -10) genera (8, 24)
+MODEL closure_H27_600_16 explicit stabilizer [(0, 1, 2, 3, 4, 5, 6)]
+PIEZAS closure_H27_600_16 4 samples [('P', 5, (3, 6), ((0, 4), (1, 2))), ('P', 6, (4, 5), ((0, 2), (1, 3)))] stabilizer of supports [(0, 1, 2, 3, 4, 5, 6), (1, 0, 2, 4, 3, 6, 5)] component candidates [(0, 1, 2, 3, 4, 5, 6)]
+TRACE closure_H27_600_16 43 (56, 56) (-12, -12) genera (26, 26)
+TRACE closure_H27_600_16 47 (59, 59) (-11, -11) genera (26, 26)
+TRACE closure_H27_600_16 53 (77, 77) (-23, -23) genera (26, 26)
+TRACE closure_H27_600_16 59 (65, 65) (-5, -5) genera (26, 26)

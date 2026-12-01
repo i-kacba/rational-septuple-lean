@@ -1,0 +1,9 @@
+I factors by s-degree: [(0, 1, 1), (1, 2, 1), (4, 12, 1)]
+I check regular body: (s + 2)*(3*s**3 - 98*s**2 + 1236*s - 2232)
+II resultant companion factors: [q - 1, q, p, p*q - 2*q - 3, p*q + 2*p + 1, p + 1, p*q - 1, p**2*q**2 + 4*q + 3]
+II exceptional projection: 2*(q + u)**2*(u - 1)**3*(2*q - u + 3)*(q*u + q + 2*u)/q**2
+Exceptional finite eliminant: -(q + 1)**7*(q**7 + 7*q**6 + 21*q**5 + 45*q**4 + 107*q**3 + 217*q**2 + 240*q + 96)
+Exceptional finite eliminant: -q*(q - 15)*(q - 3)**2*(q + 1)**10
+Exceptional (p,q) 1 -3 n,d: 0 16*s*(s + 2)
+Exceptional (p,q) -1 -3 n,d: 0 4*(s - 2)**2
+II degree 32 bidegree (16, 16)

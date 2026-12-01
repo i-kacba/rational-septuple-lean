@@ -1,0 +1,6 @@
+r = -2, primitive boundary quintic -324*a**5 + 2691*a**4 - 8280*a**3 + 11504*a**2 - 6912*a + 1296
+real bracket 826378983609544077927/2500000000000000000000 3305515934438176311709/10000000000000000000000 ranks (5, 6, 7)
+2 scaled centre 174469950579 scale 1/4 Hensel (v,d) (38, 0) ranks (5, 6, 7)
+3 scaled centre 84672201606778579 scale 9 Hensel (v,d) (36, 0) ranks (5, 6, 7)
+strict quotient bidegree 20 12
+{'fibres': 4866350, 'sieve rejects': 4866345, 'quotient points': 3}

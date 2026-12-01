@@ -1,0 +1,2 @@
+complete local parity in characteristic 101 case (Fraction(15, 14), Fraction(-16, 21), Fraction(7, 6)) Counter({3: 38, 'degenerate': 16, 2: 16}) unresolved []
+complete local parity in characteristic 101 case (Fraction(30464, 2223), Fraction(22815, 5168), Fraction(361, 7956)) Counter({3: 40, 'degenerate': 15, 2: 15}) unresolved []

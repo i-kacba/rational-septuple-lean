@@ -1,0 +1,2 @@
+'ExceptionalNear43.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+CHECK: OK

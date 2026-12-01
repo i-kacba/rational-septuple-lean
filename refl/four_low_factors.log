@@ -1,0 +1,7 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /refl/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /refl/../venv
+0,564,571,602 {'common': [['h*r - h + 4*r^4 - r^2', 0]], 'direct_guard': None}
+0,564,571,607 {'common': [['h*r - h + 4*r^4 - r^2', 0]], 'direct_guard': None}
+0,564,605,607 {'common': [['h*r - h + 4*r^4 - r^2', 0]], 'direct_guard': None}
+0,564,571,603 {'common': [['h*r - h + 4*r^4 - r^2', 0]], 'direct_guard': None}
+0,564,603,605 {'common': [['h*r - h + 4*r^4 - r^2', 0]], 'direct_guard': None}

@@ -1,0 +1,12 @@
+'RegularGeometry.product_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegularGeometry.product_discriminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegularGeometry.sine_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegularGeometry.sine_reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegularGeometry.sine_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegularGeometry.h_first_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegularGeometry.s_first_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegularGeometry.irregular_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegularGeometry.rebased_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegularGeometry.matching_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegularGeometry.edge_rescaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+CHECK: OK

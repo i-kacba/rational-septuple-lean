@@ -1,0 +1,30 @@
+{
+ "plane_projections": [
+  {
+   "low": 63,
+   "high": 585,
+   "exact": false,
+   "abs_certificate": null,
+   "simple_branch_residue": [
+    65521,
+    156
+   ],
+   "ordinate_degree": 16
+  },
+  {
+   "low": 0,
+   "high": 585,
+   "exact": false,
+   "abs_certificate": null,
+   "simple_branch_residue": [
+    65521,
+    0
+   ],
+   "ordinate_degree": 40
+  }
+ ],
+ "plane_genus_lower": 63,
+ "prime": 65521,
+ "simple_B_branch": 144,
+ "full_genus_lower": 197
+}

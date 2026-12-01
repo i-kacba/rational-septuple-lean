@@ -1,0 +1,10 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /refl/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /refl/../venv
+[560, 586, 613] True
+[560, 586, 614] True
+[560, 610, 613] True
+[565, 582, 614] True
+[565, 611, 613] True
+[581, 601, 603] True
+[581, 601, 608] True
+[581, 602, 604] True

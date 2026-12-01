@@ -1,0 +1,4 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /regconf/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /regconf/../venv
+(455, 560, 586, 589, 611) signed eliminant degree 174 rational lifts 0
+(455, 560, 586, 589, 611) {'status': 'partial', 'rational': [], 'eliminant_degree': 174}

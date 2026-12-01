@@ -1,0 +1,29 @@
+guarded factor 1 2 exceptional Y ['-1/2', '0', '1']
+guarded factor 2 4 exceptional Y ['0', '1']
+guarded factor 4 8 exceptional Y ['0', '1']
+prime 991 allowed 280 survivors 80374
+prime 983 allowed 322 survivors 52777
+prime 971 allowed 322 survivors 35069
+prime 967 allowed 294 survivors 21497
+prime 947 allowed 300 survivors 13664
+prime 919 allowed 296 survivors 8775
+prime 911 allowed 276 survivors 5320
+prime 907 allowed 288 survivors 3391
+prime 887 allowed 274 survivors 2125
+prime 883 allowed 294 survivors 1406
+prime 863 allowed 262 survivors 841
+prime 859 allowed 294 survivors 563
+prime 839 allowed 238 survivors 324
+prime 827 allowed 242 survivors 190
+prime 823 allowed 240 survivors 118
+prime 811 allowed 270 survivors 70
+prime 787 allowed 248 survivors 46
+prime 751 allowed 228 survivors 28
+prime 743 allowed 224 survivors 17
+prime 739 allowed 208 survivors 11
+prime 727 allowed 218 survivors 5
+prime 719 allowed 232 survivors 3
+prime 691 allowed 202 survivors 3
+prime 683 allowed 210 survivors 1
+prime 659 allowed 206 survivors 0
+complete exact fibres 0 unresolved 0 septuples 0

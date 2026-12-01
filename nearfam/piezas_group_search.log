@@ -1,0 +1,11 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /nearfam/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /nearfam/../venv
+return 23 ((0, 3, 4), 'triple-sum', 1, -1) known True failures [(1, 6)] 15925/229392 1578368/22113 37908/258125 55637/4368 2041984/57525 2973861/2147600 14342900/3686781
+case 23 surfaces sampled 11 trials Counter({'candidates': 9718, 'found': 1})
+return 43 ((0, 1, 2), 'sum-P0', 3, 4, 1, 1) known True failures [(5, 6)] 29896/7905 36890/11211 71003/63240 23715/29896 104321672/29540985 -411840/1969399 -19961343/78775960
+case 43 surfaces sampled 5 trials Counter({'candidates': 4420, 'found': 1})
+return 60 ((0, 2, 4), 'triple-sum', 1, 1) known True failures [(1, 6)] 65098/17199 2434536/539 38961/101728 45080/1115829 236885/11232 190855/13728 -3328/79233
+case 60 surfaces sampled 11 trials Counter({'candidates': 9724, 'found': 1})
+case 67 surfaces sampled 7 trials Counter({'candidates': 6188})
+return 76 ((1, 2, 4), 'sum-P0', 0, 3, 1, 1) known True failures [(3, 6)] 1297568/170625 637/11868 5175/3913 57577/1932 10822336/964275 1137861/8999900 2363581/627900
+case 76 surfaces sampled 13 trials Counter({'candidates': 11489, 'found': 1})

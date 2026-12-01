@@ -1,0 +1,15 @@
+from sympy import *
+w,t=symbols('w t')
+a=(2-w**2)/(2*w); s=(2+w**2)/(2*w)
+b=factor((a-1/a+s)/2); c=factor((a-1/a-s)/2)
+K=factor(a**2*b*c); A=factor(a*b+a*c+b*c); h=factor(a*b*c)
+m0=a-1/(2*a); s0=-1/(4*a); beta=1-K; L=factor(t**2-beta)
+m=factor(m0+(2*beta*m0-2*s0-2*K*t)/L)
+g=factor(K+t*(m-m0))
+print('K=',K); print('A=',A); print('h=',h); print('L=',L); print('m=',m); print('g=',g)
+S=2-(m**2-A-1)/K; P=g/K
+Fp=-(4*a**2+4*a*t+1)*(-4*a**4-4*a**3*t-5*a**2+4*t**2-2)/(4*a**2)
+Fm=(2*a*t-1)*(2*a**2+2*a*t+1)*(2*a*t+2*t**2-1)/(2*a**2)
+print('F+ = (S+2P) L^2 :', simplify(Fp-(S+2*P)*L**2)==0)
+print('F- = (S-2P) L^2 :', simplify(Fm-(S-2*P)*L**2)==0)
+print('m0=',factor(m0),' s0=',factor(s0))

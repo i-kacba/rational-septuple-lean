@@ -1,0 +1,8 @@
+'MirrorNormalization.mate_spoke' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MirrorNormalization.axis_square_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MirrorNormalization.scale_quad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MirrorNormalization.scale_quint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MirrorNormalization.pair_radicand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MirrorNormalization.paired_quad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MirrorNormalization.paired_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+CHECK: OK

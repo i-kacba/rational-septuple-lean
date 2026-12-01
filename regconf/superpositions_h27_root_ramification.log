@@ -1,0 +1,44 @@
+(568, 4, 4) excluded identically zero entries [] collisions [(2, 5), (4, 6)]
+(568, 5, 4) excluded identically zero entries [] collisions [(4, 6)]
+(568, 5, 5) ordinary over algebraic closure
+(568, 5, 5) base h27t - 1 indices [3, 1, 1] slopes [(Fraction(3, 1), 2), (Fraction(-2, 3), 3)] possible odd [2]
+(568, 5, 5) base degree 6 indices [1, 1, 1, 1, 1] slopes [(Fraction(1, 1), 1), (Fraction(0, 1), 4)] possible odd [1]
+(568, 5, 5) base degree 6 indices [1, 1, 1, 1, 1] slopes [(Fraction(1, 1), 1), (Fraction(0, 1), 4)] possible odd [1]
+(568, 5, 5) scale branch bounds [14, 14] rooted genus bounds [Fraction(14, 1), Fraction(14, 1)]
+(568, 5, 5) rational full-root boundary places above smooth quotient points [('1', '1', -2, '1'), ('-1', '1/4', 2, '4096/81'), ('-1', '1', -2, '1'), ('1/2', '-1', -2, '1/16'), ('1/2', '-1/2', -2, '1/16'), ('1/2', '1/2', -2, '1/16')]
+(568, 6, 5) ordinary over algebraic closure
+(568, 6, 5) base h27t - 1 indices [1, 1, 1, 1, 1] slopes [(Fraction(3, 1), 2), (Fraction(-2, 1), 2), (Fraction(-4, 1), 1)] possible odd [2]
+(568, 6, 5) base h27t + 1 indices [2, 1, 1, 1] slopes [(Fraction(4, 1), 1), (Fraction(2, 1), 1), (Fraction(1, 1), 3)] possible odd [1]
+(568, 6, 5) base degree 6 indices [1, 1, 1, 1, 1] slopes [(Fraction(1, 1), 1), (Fraction(0, 1), 4)] possible odd [1]
+(568, 6, 5) base degree 7 indices [1, 1, 1, 1, 1] slopes [(Fraction(1, 1), 1), (Fraction(0, 1), 4)] possible odd [1]
+(568, 6, 5) scale branch bounds [16, 16] rooted genus bounds [Fraction(19, 1), Fraction(19, 1)]
+(568, 6, 5) rational full-root boundary places above smooth quotient points [('1', '1', -4, '1/36'), ('-1', '-1', 1, '-3/2'), ('-1', '0', 2, '16')]
+(562, 4, 4) excluded identically zero entries [] collisions [(2, 6), (3, 5)]
+(562, 5, 4) excluded identically zero entries [] collisions [(2, 6)]
+(562, 4, 5) excluded identically zero entries [] collisions [(3, 5)]
+(562, 5, 8) ordinary over algebraic closure
+(562, 5, 8) base h27t - 1 indices [3, 1, 1, 1, 1, 1] slopes [(Fraction(3, 1), 2), (Fraction(-2, 3), 3), (Fraction(-2, 1), 2), (Fraction(-4, 1), 1)] possible odd [2]
+(562, 5, 8) base 3*h27t - 1 indices [1, 1, 1, 1, 1, 1, 1, 1] slopes [(Fraction(1, 1), 1), (Fraction(0, 1), 6), (Fraction(-2, 1), 1)] possible odd [1]
+(562, 5, 8) base degree 6 indices [1, 1, 1, 1, 1, 1, 1, 1] slopes [(Fraction(1, 1), 1), (Fraction(0, 1), 7)] possible odd [1]
+(562, 5, 8) base degree 9 indices [1, 1, 1, 1, 1, 1, 1, 1] slopes [(Fraction(1, 1), 1), (Fraction(0, 1), 7)] possible odd [1]
+(562, 5, 8) scale branch bounds [18, 18] rooted genus bounds [Fraction(22, 1), Fraction(22, 1)]
+(562, 5, 8) rational full-root boundary places above smooth quotient points [('1', '-1', -4, '1'), ('-1', '1/3', 2, '6561/100'), ('1/3', '1/3', -2, '169/2916'), ('1/3', '1/2', 1, '128/17')]
+(563, 4, 2) excluded identically zero entries [6] collisions [(1, 5)]
+(563, 4, 2) degenerate genus-two sextic h27t^6 - 2*h27t^5 + 11*h27t^4 - 16*h27t^3 + 15*h27t^2 - 6*h27t + 1
+(563, 13, 11) ordinary over algebraic closure
+(598, 4, 4) excluded identically zero entries [] collisions [(2, 5), (4, 6)]
+(598, 4, 4) excluded identically zero entries [] collisions [(2, 6), (3, 5)]
+(598, 5, 4) excluded identically zero entries [] collisions [(2, 6)]
+(598, 5, 5) ordinary over algebraic closure
+(598, 8, 8) ordinary over algebraic closure
+(598, 8, 8) base degree 8 indices [1, 1, 1, 1, 1, 1, 1, 1] slopes [(Fraction(1, 1), 1), (Fraction(0, 1), 7)] possible odd [1]
+(598, 8, 8) base degree 8 indices [1, 1, 1, 1, 1, 1, 1, 1] slopes [(Fraction(1, 1), 1), (Fraction(0, 1), 7)] possible odd [1]
+(598, 8, 8) scale branch bounds [16, 16] rooted genus bounds [Fraction(17, 1), Fraction(17, 1)]
+(598, 8, 8) rational full-root boundary places above smooth quotient points [('1', '-1', -2, '1'), ('-1', '1/2', 4, '1024'), ('-1', '1', -2, '1'), ('1/2', '-1', -2, '1/16')]
+(598, 9, 9) ordinary over algebraic closure
+(598, 9, 9) base 2*h27t - 1 indices [2, 2, 1, 1, 1, 1, 1] slopes [(Fraction(1, 1), 1), (Fraction(1, 2), 2), (Fraction(0, 1), 2), (Fraction(-2, 1), 4)] possible odd [2]
+(598, 9, 9) base degree 7 indices [1, 1, 1, 1, 1, 1, 1, 1, 1] slopes [(Fraction(1, 1), 1), (Fraction(0, 1), 8)] possible odd [1]
+(598, 9, 9) base degree 7 indices [1, 1, 1, 1, 1, 1, 1, 1, 1] slopes [(Fraction(1, 1), 1), (Fraction(0, 1), 8)] possible odd [1]
+(598, 9, 9) base None indices [2, 2, 2, 1, 1, 1] slopes [(Fraction(-2, 1), 7), (Fraction(-3, 1), 2)] possible odd [2]
+(598, 9, 9) scale branch bounds [18, 18] rooted genus bounds [Fraction(24, 1), Fraction(24, 1)]
+(598, 9, 9) rational full-root boundary places above smooth quotient points [('1', '-1', -2, '1'), ('-1', '-1/2', 2, '1024/81'), ('-1', '1', -2, '1'), ('1/2', '-1/2', -2, '1/16'), ('1/2', '1/3', 1, '81/16'), ('1/2', '1/2', -2, '1/16')]

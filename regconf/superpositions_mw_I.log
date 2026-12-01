@@ -1,0 +1,5 @@
+ellrank [3, 3] reported points [[-124/25, 1116/125], [-1116/275, 10788/1375], [-16/5, 32/5]]
+MW candidate 11/25 131769/462400
+DECODE boundary 11/25 131769/462400 0
+MW candidate 341/100 0
+I box 5 {'unique u': 2663, 'individual roots': 670, 'passed sieve': 4, 'rational quotient points': 2}

@@ -1,0 +1,7 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /refl/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /refl/../venv
+residues [(3, 3), (5, 3), (7, 5), (11, 8), (13, 7), (17, 14), (19, 7), (23, 10), (29, 17), (31, 8), (37, 22), (41, 27), (43, 15), (47, 10), (53, 23), (59, 8), (61, 25), (67, 14), (71, 18), (73, 25), (79, 21), (83, 24), (89, 34), (97, 34)]
+H=20000 candidates surviving 4
+
+survivors 4
+complete 20000

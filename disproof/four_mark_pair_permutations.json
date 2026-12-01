@@ -1,0 +1,106 @@
+{
+  "0,565,568,572": {
+    "a2e81801a6d1ebd8": {
+      "candidate_r": [
+        "0",
+        "1",
+        "1/2",
+        "2"
+      ],
+      "pairs": [],
+      "source": "regconf/four_mark_batch/0,565,568,572/model.json",
+      "target": "0,565,568,572",
+      "target_path": "regconf/four_mark_batch/0,565,568,572/model.json",
+      "exchange": 1,
+      "reverse": 1
+    }
+  },
+  "0,596,597,598": {
+    "1c901df0ff401d45": {
+      "candidate_r": [
+        "-1",
+        "0",
+        "1",
+        "1/2"
+      ],
+      "pairs": [],
+      "source": "refl/four_low_batch/0,596,597,598/model.json",
+      "target": "0,596,597,598",
+      "target_path": "refl/four_low_batch/0,596,597,598/model.json",
+      "exchange": 1,
+      "reverse": 0
+    },
+    "526e3c7f5c422760": {
+      "candidate_r": [
+        "-1",
+        "0",
+        "1",
+        "1/2"
+      ],
+      "pairs": [],
+      "source": "refl/four_low_batch/0,596,597,598/model.json",
+      "target": "0,596,597,598",
+      "target_path": "refl/four_low_batch/0,596,597,598/model.json",
+      "exchange": 1,
+      "reverse": 0
+    }
+  },
+  "0,565,597,598": {
+    "0f8b9809a2d92c86": {
+      "candidate_r": [
+        "-1",
+        "0",
+        "1",
+        "1/2",
+        "3"
+      ],
+      "pairs": [
+        [
+          "3",
+          "1",
+          "k guard"
+        ]
+      ],
+      "source": "refl/four_low_batch/0,565,597,598/model.json",
+      "target": "0,565,597,598",
+      "target_path": "refl/four_low_batch/0,565,597,598/model.json",
+      "exchange": 1,
+      "reverse": 0
+    },
+    "bc4f9aa2d7c72024": {
+      "candidate_r": [
+        "-1",
+        "0",
+        "1",
+        "1/2"
+      ],
+      "pairs": [],
+      "source": "refl/four_low_batch/0,565,597,598/model.json",
+      "target": "0,565,597,598",
+      "target_path": "refl/four_low_batch/0,565,597,598/model.json",
+      "exchange": 1,
+      "reverse": 0
+    },
+    "df66144f61655fc1": {
+      "candidate_r": [
+        "-1",
+        "0",
+        "1",
+        "1/2",
+        "3"
+      ],
+      "pairs": [
+        [
+          "3",
+          "1",
+          "k guard"
+        ]
+      ],
+      "source": "refl/four_low_batch/0,565,597,598/model.json",
+      "target": "0,565,597,598",
+      "target_path": "refl/four_low_batch/0,565,597,598/model.json",
+      "exchange": 1,
+      "reverse": 0
+    }
+  }
+}

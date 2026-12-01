@@ -1,0 +1,8 @@
+{"key": [455, 560, 586, 603, 608], "D": 0, "C": 0, "kinds": "F4455", "excluded": null, "status": "partial", "dimension_lower": 1, "inherited_row": [560, 586, 603]}
+{"key": [455, 560, 586, 603, 611], "D": 0, "C": 0, "kinds": "F4455", "excluded": null, "status": "partial", "rational": [], "eliminant_degree": 187, "chart": "signed-mirror-560"}
+{"key": [455, 560, 586, 608, 611], "D": 0, "C": 0, "kinds": "F4455", "excluded": null, "status": "partial", "rational": [], "eliminant_degree": 187, "chart": "signed-mirror-560"}
+{"key": [455, 560, 603, 608, 610], "D": 0, "C": 0, "kinds": "F4555", "excluded": null, "status": "partial", "dimension_lower": 1, "inherited_row": [560, 603, 610]}
+{"key": [455, 581, 601, 606, 613], "D": 0, "C": 0, "kinds": "F4555", "excluded": null, "status": "partial", "dimension_lower": 1, "inherited_row": [581, 601, 613]}
+{"key": [455, 560, 588, 601, 606], "D": 0, "C": 0, "kinds": "F4455", "excluded": null, "status": "partial", "dimension_lower": 1, "inherited_row": [560, 588, 601]}
+{"key": [455, 560, 601, 606, 614], "D": 0, "C": 0, "kinds": "F4555", "excluded": null, "status": "partial", "dimension_lower": 1, "inherited_row": [560, 601, 614]}
+{"key": [455, 581, 601, 606, 615], "D": 0, "C": 0, "kinds": "F4555", "excluded": null, "status": "partial", "dimension_lower": 1, "inherited_row": [581, 601, 615]}

@@ -1,0 +1,11 @@
+'ExceptionalRows.c0_row_0_565_576_600' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_565_595_600' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_576_577_595' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_576_578_595' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_586_597_601' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_581_595_604' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_581_596_602' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_595_596_604' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_595_596_602' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_565_595_597' depends on axioms: [propext, Classical.choice, Quot.sound]
+CHECK: OK

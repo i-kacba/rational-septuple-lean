@@ -1,0 +1,6 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /regconf/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /regconf/../venv
+forms 9.508706508990144 [(4, 12, 176, 176), (4, 12, 176, 176), (0, 4, 48, 48), (2, 6, 100, 100)]
+strip 3.9001186520035844 (4, 12, 64, 64)
+norm 58.30800081198686 (0, 32, 256, 256) 272277
+strip 4.1669628439994995 (4, 12, 64, 64)

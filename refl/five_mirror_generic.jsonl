@@ -1,0 +1,6 @@
+{"key": [560, 586, 603], "witnesses": {"1": {"prime": 13, "point": [6, 9, 12]}}, "missing": []}
+{"key": [560, 603, 610], "witnesses": {"4": {"prime": 13, "point": [6, 9, 5]}, "2": {"prime": 17, "point": [10, 2, 11]}, "3": {"prime": 17, "point": [3, 13, 11]}}, "missing": []}
+{"key": [560, 588, 601], "witnesses": {"1": {"prime": 13, "point": [6, 7, 3]}, "2": {"prime": 23, "point": [7, 4, 2]}}, "missing": []}
+{"key": [560, 601, 614], "witnesses": {"3": {"prime": 23, "point": [12, 17, 20]}, "4": {"prime": 23, "point": [3, 11, 17]}}, "missing": []}
+{"key": [581, 601, 613], "witnesses": {"2": {"prime": 13, "point": [8, 3, 12, 6]}, "3": {"prime": 17, "point": [6, 4, 15, 11]}, "4": {"prime": 17, "point": [7, 16, 13, 3]}}, "missing": []}
+{"key": [581, 601, 615], "witnesses": {"6": {"prime": 29, "point": [3, 23, 2, 20]}, "5": {"prime": 31, "point": [3, 10, 17, 7]}}, "missing": []}

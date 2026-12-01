@@ -1,0 +1,7 @@
+configuration	triage_class	dimension_lower	inherited_row	system_file	plane_factors	open_plane_genera	component_ledger	equivalence_replay	existing_search
+455,560,586,603,608	all_primes_positive	1	560,586,603	mirror_560_586_603.json	../disproof/.mirror-cache/560,586,603.json	36	../disproof/mirror_components.tsv	five_mark_triage_followup.py	REPORT.md §9
+455,560,603,608,610	all_primes_positive	1	560,603,610	mirror_560_603_610.json	../disproof/.mirror-cache/560,603,610.json	9,3,11	../disproof/mirror_components.tsv	five_mark_triage_followup.py	REPORT.md §9
+455,581,601,606,613	all_primes_positive	1	581,601,613	mirror_581_601_613.json	../disproof/mirror_compact_planes.json	5,7	../disproof/mirror_components.tsv	five_mark_triage_followup.py	REPORT.md §9
+455,560,588,601,606	mixed	1	560,588,601	mirror_560_588_601.json	../disproof/.mirror-cache/560,588,601.json	15,16	../disproof/mirror_components.tsv	five_mark_triage_followup.py	REPORT.md §9
+455,560,601,606,614	mixed	1	560,601,614	mirror_560_601_614.json	../disproof/.mirror-cache/560,601,614.json	5,5	../disproof/mirror_components.tsv	five_mark_triage_followup.py	REPORT.md §9
+455,581,601,606,615	mixed	1	581,601,615	mirror_581_601_615.json	../disproof/mirror_compact_planes.json	6,8	../disproof/mirror_components.tsv	five_mark_triage_followup.py	REPORT.md §9

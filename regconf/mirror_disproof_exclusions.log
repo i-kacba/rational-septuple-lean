@@ -1,0 +1,19 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /regconf/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /regconf/../venv
+compact (581, 601, 613) excluded fibre degrees [2, 32]
+compact (581, 601, 614) excluded fibre degrees [2, 16]
+compact (581, 601, 615) excluded fibre degrees [2, 4, 4, 6]
+compact (581, 602, 613) excluded fibre degrees [2, 32]
+compact (581, 602, 614) excluded fibre degrees [2, 4, 4, 6]
+compact (581, 602, 615) excluded fibre degrees [2, 16]
+anchored (560, 601, 614) (24, 48)
+anchored (560, 601, 615) (24, 44)
+anchored (560, 603, 610) (32, 56)
+anchored (560, 604, 610) (32, 52)
+anchored (560, 610, 613) (28, 52)
+paired (580, 596, 612) (22, 14)
+paired (580, 596, 613) (18, 14)
+Representative exact lifts: (True, []) (True, [])
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /regconf/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /regconf/../venv
+565,610,613: exact L=2 fibre removes the (20,28) factor and retains degree 100 of the (64,100) factor. Both reconstruction paths resolve t=3/4.

@@ -1,0 +1,26 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /piezsurf/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /piezsurf/../venv
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+POINT r= 21/10 a= -363/680 tuple ['-363/680', '-136/165', '-600/187', '-1054/165', '319/2040', '-8325/1496', '0'] fails [] 
+POINT r= 21/10 a= 363/680 tuple ['363/680', '136/165', '600/187', '1054/165', '-319/2040', '8325/1496', '0'] fails [] 
+m 20 tested 9977 time 2
+m 40 tested 19527 time 4
+m 60 tested 29287 time 7
+m 80 tested 39125 time 9
+m 100 tested 48683 time 13
+m 120 tested 58447 time 16
+m 140 tested 68361 time 20
+m 160 tested 77971 time 22
+m 180 tested 87717 time 25
+m 200 tested 97601 time 28
+m 220 tested 107085 time 30
+m 240 tested 116883 time 32
+m 260 tested 126657 time 35
+m 280 tested 136313 time 38
+m 300 tested 146073 time 40
+m 320 tested 155961 time 43
+m 340 tested 165543 time 46
+m 360 tested 175291 time 49
+m 380 tested 185091 time 52
+m 400 tested 194707 time 55
+done tested 194707 found 2

@@ -1,0 +1,87 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /regconf/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /regconf/../venv
+COHORT 77 budget 1800 seconds per row; up to 3 workers
+SKIP 0,565,568,595 refl model_timeout
+SKIP 0,565,568,596 complete searched(H=100000 in r on factor 0; H=100000 in r on factor 1; H=1000000 in r on factor 2; H=1000000 in r on factor 9; H=1000000 in r on factor 10)
+SKIP 0,565,572,595 refl model_timeout
+SKIP 0,565,574,595 refl model_timeout
+SKIP 0,565,574,596 complete searched(H(r)<=1000000; every ordinary chart branch; 5 plane factors; 0 septuples)
+SKIP 0,565,577,595 refl model_timeout
+SKIP 0,565,577,600 refl model_timeout
+SKIP 0,565,577,606 complete searched(H(r)<=1000000; every ordinary chart branch; 2 plane factors; 0 septuples)
+SKIP 0,565,595,602 complete searched(H(r)<=1000000; every ordinary chart branch; 3 plane factors; 0 septuples; 1 factor(s) excluded at every height)
+SKIP 0,565,595,606 complete searched(H(r)<=1000000; every ordinary chart branch; 3 plane factors; 0 septuples; 1 factor(s) excluded at every height)
+SKIP 0,565,597,606 complete searched(H(r)<=1000000; every ordinary chart branch; 7 plane factors; 0 septuples; 3 factor(s) excluded at every height)
+SKIP 0,565,606,610 complete searched(H(r)<=1000000; every ordinary chart branch; 1 plane factors; 0 septuples)
+SKIP 0,565,606,612 complete searched(H(r)<=1000000; every ordinary chart branch; 2 plane factors; 0 septuples)
+SKIP 315,316,560,579 complete searched(DKMS symmetric signed ratio, 1 of 6 factors sieved through H(r)<=1000000, remaining factors excluded at every height, 0 ordinary septuples)
+SKIP 315,316,562,577 complete searched(DKMS symmetric signed ratio, 1 of 5 factors sieved through H(r)<=1000000, remaining factors excluded at every height, 0 ordinary septuples)
+SKIP 315,316,564,575 refl model_timeout
+SKIP 315,316,565,574 refl model_timeout
+SKIP 315,560,567,574 refl model_timeout
+SKIP 315,560,567,599 complete searched(H=100000 in r on factor 0; H=100000 in r on factor 1; H=100000 in r on factor 2; H=100000 in r on factor 3)
+SKIP 315,560,567,606 complete searched(H=100000 in r on factor 0; H=100000 in r on factor 1; H=100000 in r on factor 2; H=1000000 in r on factor 6)
+SKIP 315,561,562,566 refl model_timeout
+SKIP 315,561,562,577 refl model_timeout
+SKIP 315,561,562,597 complete searched(DKMS symmetric signed ratio, 6 of 12 factors sieved through H(r)<=1000000, remaining factors excluded at every height, 0 ordinary septuples)
+SKIP 315,561,565,568 refl model_timeout
+SKIP 315,561,565,572 refl model_timeout
+SKIP 315,561,565,574 refl model_timeout
+SKIP 315,561,565,575 refl model_timeout
+SKIP 315,561,565,597 complete searched(DKMS symmetric signed ratio, 12 of 20 factors sieved through H(r)<=1000000, remaining factors excluded at every height, 0 ordinary septuples)
+SKIP 315,561,567,577 refl model_timeout
+SKIP 315,561,567,578 refl model_timeout
+SKIP 315,561,567,597 complete searched(DKMS symmetric signed ratio, 6 of 11 factors sieved through H(r)<=1000000, remaining factors excluded at every height, 0 ordinary septuples)
+SKIP 315,561,567,602 complete searched(H=100000 in r on factor 0; H=100000 in r on factor 1; H=100000 in r on factor 2; H=100000 in r on factor 3; H=1000000 in r on factor 4; H=100000 in r on factor 5; H=100000 in r on factor 6; H=100000 in r on factor 7; H=100000 in r on factor 8; H=100000 in r on factor 9; H=100000 in r on factor 10; H=1000000 in r on factor 11; H=1000000 in r on factor 16; H=1000000 in r on factor 17; H=1000000 in r on factor 18)
+SKIP 315,561,567,603 complete searched(H=100000 in r on factor 0; H=100000 in r on factor 1; H=100000 in r on factor 2; H=100000 in r on factor 3; H=100000 in r on factor 4; H=1000000 in r on factor 5; H=1000000 in r on factor 6; H=100000 in r on factor 11)
+SKIP 315,561,567,606 complete searched(H=100000 in r on factor 0; H=100000 in r on factor 1; H=1000000 in r on factor 2; H=1000000 in r on factor 3; H=100000 in r on factor 4; H=100000 in r on factor 5; H=1000000 in r on factor 9)
+SKIP 315,561,567,607 complete searched(H=100000 in r on factor 0; H=100000 in r on factor 1; H=100000 in r on factor 2; H=1000000 in r on factor 6)
+SKIP 315,561,569,576 refl model_timeout
+SKIP 315,561,569,596 complete searched(DKMS symmetric signed ratio, 9 of 18 factors sieved through H(r)<=1000000, remaining factors excluded at every height, 0 ordinary septuples)
+SKIP 315,561,569,601 complete searched(H=100000 in r on factor 0; H=100000 in r on factor 1; H=100000 in r on factor 2; H=100000 in r on factor 4; H=100000 in r on factor 5; H=100000 in r on factor 6; H=100000 in r on factor 7; H=1000000 in r on factor 8; H=100000 in r on factor 9; H=1000000 in r on factor 10; H=100000 in r on factor 11; H=1000000 in r on factor 12; H=100000 in r on factor 13; H=1000000 in r on factor 18)
+SKIP 315,561,569,603 complete searched(DKMS symmetric signed ratio, 3 of 9 factors sieved through H(r)<=1000000, remaining factors excluded at every height, 0 ordinary septuples)
+SKIP 315,561,569,605 complete searched(H=100000 in r on factor 0; H=100000 in r on factor 1; H=1000000 in r on factor 2; H=1000000 in r on factor 3; H=100000 in r on factor 5; H=100000 in r on factor 6; H=1000000 in r on factor 9)
+SKIP 315,561,569,607 complete searched(H=100000 in r on factor 0; H=100000 in r on factor 1; H=1000000 in r on factor 5; H=100000 in r on factor 7)
+SKIP 315,561,576,577 refl model_timeout
+SKIP 315,561,576,578 refl model_timeout
+SKIP 315,561,576,579 refl model_timeout
+SKIP 315,561,576,597 complete searched(DKMS symmetric signed ratio, 5 of 11 factors sieved through H(r)<=1000000, remaining factors excluded at every height, 0 ordinary septuples)
+SKIP 315,561,576,599 complete searched(H=1000000 in r on factor 0; H=100000 in r on factor 1; H=1000000 in r on factor 2)
+SKIP 315,561,576,600 complete searched(H=100000 in r on factor 0; H=1000000 in r on factor 1; H=100000 in r on factor 2)
+SKIP 315,561,576,602 complete searched(H=100000 in r on factor 0; H=100000 in r on factor 1; H=100000 in r on factor 2; H=100000 in r on factor 3; H=1000000 in r on factor 4; H=100000 in r on factor 5; H=100000 in r on factor 6; H=100000 in r on factor 7; H=100000 in r on factor 8; H=100000 in r on factor 9; H=100000 in r on factor 10; H=1000000 in r on factor 11; H=1000000 in r on factor 16; H=1000000 in r on factor 17; H=1000000 in r on factor 18)
+SKIP 315,561,576,603 complete searched(H=100000 in r on factor 0; H=100000 in r on factor 1; H=100000 in r on factor 2; H=100000 in r on factor 3; H=100000 in r on factor 4; H=1000000 in r on factor 5; H=1000000 in r on factor 6; H=100000 in r on factor 11)
+SKIP 315,561,578,579 refl model_timeout
+SKIP 315,561,578,581 refl model_timeout
+SKIP 315,561,578,583 refl model_timeout
+SKIP 315,561,578,586 refl model_timeout
+SKIP 315,561,578,596 complete searched(DKMS symmetric signed ratio, 7 of 11 factors sieved through H(r)<=1000000, remaining factors excluded at every height, 0 ordinary septuples)
+SKIP 315,561,578,598 complete searched(H=100000 in r on factor 1; H=100000 in r on factor 2; H=100000 in r on factor 3)
+SKIP 315,561,578,600 complete searched(H=100000 in r on factor 0; H=1000000 in r on factor 1; H=100000 in r on factor 2)
+SKIP 315,561,578,601 complete searched(H=100000 in r on factor 0; H=100000 in r on factor 1; H=100000 in r on factor 2; H=100000 in r on factor 4; H=100000 in r on factor 5; H=100000 in r on factor 6; H=100000 in r on factor 7; H=1000000 in r on factor 8; H=100000 in r on factor 9; H=1000000 in r on factor 10; H=100000 in r on factor 11; H=1000000 in r on factor 12; H=100000 in r on factor 13; H=1000000 in r on factor 18)
+SKIP 315,561,578,603 complete searched(DKMS symmetric signed ratio, 3 of 9 factors sieved through H(r)<=1000000, remaining factors excluded at every height, 0 ordinary septuples)
+SKIP 315,561,578,610 complete searched(DKMS symmetric signed ratio, 1 of 5 factors sieved through H(r)<=1000000, remaining factors excluded at every height, 0 ordinary septuples)
+SKIP 315,561,578,612 complete searched(DKMS symmetric signed ratio, 1 of 4 factors sieved through H(r)<=1000000, remaining factors excluded at every height, 0 ordinary septuples)
+SKIP 315,561,579,596 complete searched(DKMS symmetric signed ratio, 7 of 15 factors sieved through H(r)<=1000000, remaining factors excluded at every height, 0 ordinary septuples)
+SKIP 315,561,598,602 complete searched(H=100000 in r on factor 0; H=100000 in r on factor 2; H=100000 in r on factor 3; H=100000 in r on factor 4)
+SKIP 315,567,574,578 refl model_timeout
+SKIP 315,567,574,595 complete searched(DKMS symmetric signed ratio, 11 of 19 factors sieved through H(r)<=1000000, remaining factors excluded at every height, 0 ordinary septuples)
+SKIP 315,567,574,596 complete searched(DKMS symmetric signed ratio, 10 of 18 factors sieved through H(r)<=1000000, remaining factors excluded at every height, 0 ordinary septuples)
+SKIP 315,567,574,601 complete searched(DKMS symmetric signed ratio, 4 of 10 factors sieved through H(r)<=1000000, remaining factors excluded at every height, 0 ordinary septuples)
+SKIP 315,567,574,602 complete searched(DKMS symmetric signed ratio, 8 of 15 factors sieved through H(r)<=1000000, remaining factors excluded at every height, 0 ordinary septuples)
+SKIP 315,567,580,597 complete searched(DKMS symmetric signed ratio, 3 of 9 factors sieved through H(r)<=1000000, remaining factors excluded at every height, 0 ordinary septuples)
+SKIP 315,567,580,606 complete searched(DKMS symmetric signed ratio, 4 of 9 factors sieved through H(r)<=1000000, remaining factors excluded at every height, 0 ordinary septuples)
+SKIP 315,567,582,606 complete searched(DKMS symmetric signed ratio, 4 of 9 factors sieved through H(r)<=1000000, remaining factors excluded at every height, 0 ordinary septuples)
+SKIP 315,567,583,606 complete searched(H=1000000 in r on factor 0; H=1000000 in r on factor 1; H=100000 in r on factor 2; H=1000000 in r on factor 3; H=1000000 in r on factor 4; H=100000 in r on factor 5)
+SKIP 315,567,584,597 complete searched(DKMS symmetric signed ratio, 4 of 10 factors sieved through H(r)<=1000000, remaining factors excluded at every height, 0 ordinary septuples)
+SKIP 315,567,584,606 complete searched(DKMS symmetric signed ratio, 2 of 8 factors sieved through H(r)<=1000000, remaining factors excluded at every height, 0 ordinary septuples)
+SKIP 315,567,584,607 complete searched(DKMS symmetric signed ratio, 4 of 9 factors sieved through H(r)<=1000000, remaining factors excluded at every height, 0 ordinary septuples)
+SKIP 315,579,580,596 complete searched(DKMS symmetric signed ratio, 2 of 8 factors sieved through H(r)<=1000000, remaining factors excluded at every height, 0 ordinary septuples)
+SKIP 315,579,583,595 complete searched(DKMS symmetric signed ratio, 4 of 10 factors sieved through H(r)<=1000000, remaining factors excluded at every height, 0 ordinary septuples)
+ROWS ["0,565,574,610"]
+DEGENERATE 21/21 0,565,574,610 4 {'pair': ['1408/12393', '13/4'], 'values': ['352/135', '5/12', '133/15', '459/20', '5/12', '352/135', '5/12'], 'roots': ['13/9', '221/45', '39/5', '13/9', '377/135', '13/9', '13/6', '13/4', '13/12', '13/9', '13/12', '143/10', '13/6', '221/45', '13/6', '13/4', '39/5', '13/4', '13/9', '13/12', '13/9'], 'degeneracy': ['only 4 distinct entries']}
+DEGENERATE 21/21 0,565,574,610 10 {'pair': ['12393/1408', '13/9'], 'values': ['352/135', '5/12', '133/15', '352/135', '5/12', '459/20', '5/12'], 'roots': ['13/9', '221/45', '377/135', '13/9', '39/5', '13/9', '13/6', '13/9', '13/12', '13/4', '13/12', '221/45', '13/6', '143/10', '13/6', '13/9', '39/5', '13/9', '13/4', '13/12', '13/4'], 'degeneracy': ['only 4 distinct entries']}
+START 0,565,574,610
+COMPLETE 0,565,574,610
+STATUS 0,565,574,610 searched(H=100000 in r on factor 0; H=100000 in r on factor 1; H=100000 in r on factor 2; H=100000 in r on factor 3; H=1000000 in r on factor 4; H=1000000 in r on factor 9; H=1000000 in r on factor 10)
+{"0": {"searched": 212, "model_timeout": 5}, "315": {"searched": 105, "model_timeout": 20}}
+PASS_COMPLETE {"searched": 1}

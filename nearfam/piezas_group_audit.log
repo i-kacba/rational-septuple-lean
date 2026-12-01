@@ -1,0 +1,45 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /nearfam/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /nearfam/../venv
+start 23 920
+chart ratio None 101 still unresolved 37 coincidences 37
+chart ratio None 211 still unresolved 36 coincidences 36
+chart ratio None 1009 still unresolved 36 coincidences 36
+chart product None 10009 still unresolved 36 coincidences 36
+chart ratio 1 100003 still unresolved 36 coincidences 36
+unresolved by kind {'sum-P0': 12, 'translate': 8, 'triple-sum': 8, 'double-D': 8}
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /nearfam/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /nearfam/../venv
+start 43 920
+chart ratio None 101 still unresolved 36 coincidences 36
+chart ratio None 211 still unresolved 36 coincidences 36
+chart ratio None 1009 still unresolved 36 coincidences 36
+chart product None 10009 still unresolved 36 coincidences 36
+chart ratio 1 100003 still unresolved 36 coincidences 36
+unresolved by kind {'double-D': 8, 'translate': 8, 'sum-P0': 12, 'triple-sum': 8}
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /nearfam/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /nearfam/../venv
+start 60 920
+chart ratio None 101 still unresolved 37 coincidences 37
+chart ratio None 211 still unresolved 36 coincidences 36
+chart ratio None 1009 still unresolved 36 coincidences 36
+chart product None 10009 still unresolved 36 coincidences 36
+chart ratio 1 100003 still unresolved 36 coincidences 36
+unresolved by kind {'sum-P0': 12, 'double-D': 8, 'translate': 8, 'triple-sum': 8}
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /nearfam/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /nearfam/../venv
+start 67 920
+chart ratio None 101 still unresolved 36 coincidences 36
+chart ratio None 211 still unresolved 36 coincidences 36
+chart ratio None 1009 still unresolved 36 coincidences 36
+chart product None 10009 still unresolved 36 coincidences 36
+chart ratio 1 100003 still unresolved 36 coincidences 36
+unresolved by kind {'sum-P0': 12, 'translate': 8, 'double-D': 8, 'triple-sum': 8}
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /nearfam/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /nearfam/../venv
+start 76 920
+chart ratio None 101 still unresolved 38 coincidences 36
+chart ratio None 211 still unresolved 36 coincidences 36
+chart ratio None 1009 still unresolved 36 coincidences 36
+chart product None 10009 still unresolved 36 coincidences 36
+chart ratio 1 100003 still unresolved 36 coincidences 36
+unresolved by kind {'sum-P0': 12, 'triple-sum': 8, 'double-D': 8, 'translate': 8}

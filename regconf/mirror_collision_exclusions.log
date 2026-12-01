@@ -1,0 +1,7 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /regconf/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /regconf/../venv
+560,601,603 certified excluded bidegree (8, 16) retained (20, 40)
+560,601,604 certified excluded bidegree (8, 12) retained (20, 32)
+560,601,607 certified excluded bidegree (8, 12) retained (20, 32)
+560,601,608 certified excluded bidegree (8, 16) retained (20, 40)
+560,610,614 certified excluded bidegree (10, 16) retained (30, 56)

@@ -1,0 +1,92 @@
+{
+ "6f89a274c2c3a59e": {
+  "minimal": [
+   0,
+   0,
+   0,
+   -44,
+   -48
+  ],
+  "change": [
+   "1",
+   "6",
+   "0",
+   "0"
+  ],
+  "rank_bounds": [
+   1,
+   1
+  ],
+  "generators": "[[-4, 8]]",
+  "torsion": "[2, [2], [[-6, 0]]]",
+  "saturation_prime_bound": 101,
+  "box": 50,
+  "stats": {
+   "points": 202,
+   "edge or matching guard": 200,
+   "excluded chart value": 2
+  },
+  "survivors": [],
+  "hits": []
+ },
+ "9db593c7866e869c": {
+  "minimal": [
+   1,
+   -1,
+   0,
+   -4,
+   4
+  ],
+  "change": [
+   "1",
+   "-1",
+   "-2",
+   "3"
+  ],
+  "rank_bounds": [
+   2,
+   2
+  ],
+  "generators": "[[2, 0], [1, 0]]",
+  "torsion": "[1, [], []]",
+  "saturation_prime_bound": 101,
+  "box": 16,
+  "stats": {
+   "points": 1089,
+   "edge or matching guard": 1079,
+   "excluded chart value": 10
+  },
+  "survivors": [],
+  "hits": []
+ },
+ "509edd797d784c06": {
+  "minimal": [
+   0,
+   0,
+   0,
+   -1,
+   1
+  ],
+  "change": [
+   "173/380",
+   "-29929/11552",
+   "83/76",
+   "-16790169/27436000"
+  ],
+  "rank_bounds": [
+   1,
+   1
+  ],
+  "generators": "[[1, -1]]",
+  "torsion": "[1, [], []]",
+  "saturation_prime_bound": 101,
+  "box": 50,
+  "stats": {
+   "points": 101,
+   "edge or matching guard": 93,
+   "excluded chart value": 8
+  },
+  "survivors": [],
+  "hits": []
+ }
+}

@@ -1,0 +1,7 @@
+'ExceptionalIdentities.refl_spoke' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalIdentities.refl_parallel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalIdentities.refl_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalIdentities.rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalIdentities.rotation_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalIdentities.fifth_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+CHECK: OK

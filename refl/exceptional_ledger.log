@@ -1,0 +1,4 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /refl/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /refl/../venv
+Counter({('four marks', 1, '?', '?', '?'): 621, ('four marks', 0, 'yes', 'yes', 'yes'): 225, ('four marks', 0, 'yes', '?', 'yes'): 112, ('mirror+3', 1, 'no', '?', '?'): 88, ('mirror+3', 1, 'yes', 'yes', 'yes'): 83, ('mirror+3', 0, 'yes', 'yes', 'yes'): 36, ('mirror+3', 1, '?', '?', '?'): 31, ('four marks', 0, 'no', 'no', 'no'): 10, ('mirror+3', 0, 'no', 'yes', 'yes'): 7, ('four marks', 1, '?', 'yes', '?'): 6, ('four marks', 0, 'yes', '?', '?'): 5, ('four marks', 1, 'yes', 'yes', 'yes'): 1, ('four marks', 0, '?', '?', '?'): 1})
+four C0 unique 353 four rows 981

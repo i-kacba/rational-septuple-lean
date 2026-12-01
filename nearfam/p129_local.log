@@ -1,0 +1,13 @@
+place v Counter({(1, 0, 0): 4, (1, -2, 1): 1}) running B [0, 1, 1]
+place v + 1/2 Counter({(1, 0, 0): 3, (2, -2, 0): 1}) running B [0, 1, 1]
+place v - 1/2 Counter({(1, 0, 0): 5}) running B [0, 1, 1]
+place v^2 + v - 1 Counter({(1, 0, 0): 4, (1, 0, -2): 1}) running B [0, 1, 1]
+place v^2 - 3/2*v + 1 Counter({(1, 0, 0): 4, (1, -2, 0): 1}) running B [0, 1, 1]
+place v^2 - v + 1/2 Counter({(1, 0, 0): 4, (1, 0, -2): 1}) running B [0, 1, 1]
+place v^3 - 2*v^2 - 7/4*v + 13/4 Counter({(1, 0, 0): 4, (1, -1, 0): 1}) running B [3, 1, 4]
+place v^3 - 3*v^2 + 1 Counter({(1, 0, 0): 4, (1, 0, -2): 1}) running B [3, 1, 4]
+place v^3 - v^2 - v - 1 Counter({(1, 0, 0): 4, (1, 1, 0): 1}) running B [6, 1, 7]
+simple norm zero 7 [1, 0]
+degree-nine apparent pole: all ten valuations vanish
+simple norm zero 19 [0, 1]
+infty Counter({(1, 0, -2): 4, (1, 1, 2): 1}) B [14, 20, 34] genera [14, 17, 24] full genus 47

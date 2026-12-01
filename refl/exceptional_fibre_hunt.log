@@ -1,0 +1,9 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /refl/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /refl/../venv
+axes 26 rooted fibres 106
+0 Counter({(1, 'complete'): 202, (0, 'complete'): 43})
+25 Counter({(1, 'complete'): 5252, (0, 'complete'): 1118})
+50 Counter({(1, 'complete'): 10302, (0, 'complete'): 2193})
+75 Counter({(1, 'complete'): 15352, (0, 'complete'): 3268})
+100 Counter({(1, 'complete'): 20402, (0, 'complete'): 4343})
+Counter({(1, 'complete'): 21412, (0, 'complete'): 4558})

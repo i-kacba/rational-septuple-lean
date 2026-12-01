@@ -1,0 +1,34 @@
+r = -2, primitive boundary quintic -324*a**5 + 2691*a**4 - 8280*a**3 + 11504*a**2 - 6912*a + 1296
+real bracket 826378983609544077927/2500000000000000000000 3305515934438176311709/10000000000000000000000 ranks (5, 6, 7)
+2 r -2 scaled centre 174469950579 scale 1/4 Hensel (v,d) (38, 0) ranks (5, 6, 7)
+3 r -2 scaled centre 84672201606778579 scale 9 Hensel (v,d) (36, 0) ranks (5, 6, 7)
+5 r -3/2 scaled centre 58896278789108 scale 25 Hensel (v,d) (20, 0) ranks (5, 6, 7)
+7 r -3 scaled centre 1048090412427861 scale 1 Hensel (v,d) (20, 0) ranks (5, 6, 7)
+11 r 2 scaled centre 28681195042592457938 scale 1 Hensel (v,d) (24, 0) ranks (5, 6, 7)
+13 r -3/2 scaled centre 981262009799865984724 scale 1 Hensel (v,d) (20, 0) ranks (5, 6, 7)
+17 r -1/3 scaled centre 2387782766129059677525407 scale 1 Hensel (v,d) (20, 0) ranks (5, 6, 7)
+19 r -1/2 scaled centre 3705336840943952656398275 scale 1 Hensel (v,d) (20, 0) ranks (5, 6, 7)
+23 r -2 scaled centre 873353004204653244366051036 scale 1 Hensel (v,d) (20, 0) ranks (5, 6, 7)
+29 r -3 scaled centre 151515031801334656942566756259 scale 1 Hensel (v,d) (20, 0) ranks (5, 6, 7)
+31 r -2 scaled centre 69422679350591421637763237459 scale 1 Hensel (v,d) (20, 0) ranks (5, 6, 7)
+37 r -2 scaled centre 10903236090495242155493664992411 scale 1 Hensel (v,d) (20, 0) ranks (5, 6, 7)
+41 r -2 scaled centre 45618499604514568962209776322573 scale 1 Hensel (v,d) (20, 0) ranks (5, 6, 7)
+strict quotient bidegree 20 12
+rational 0 [(2, 2, True, ('9', '1', '3', '1/2', '125*x**2 + 20736')), (2, 2, True, ('1', '1', '-1', '1/2', '125*x**2 + 20736')), (4, 2, True, ('0', '1', '-27/5', '1/2', '125*x**2 + 6912', '1', 'over residue field')), (4, 2, True, ('0', '1', '-27/5', '1/2', '125*x**2 + 62208', '1', 'over residue field'))]
+rational -1 [(12, 2, True, ('25*x**6 - 1100*x**5 + 10390*x**4 - 58284*x**3 + 157545*x**2 - 139968*x + 314928', '1/2', 'over residue field'))]
+rational -5/8 [(2, 1, True, ('27/8', '1', '5375*x**2 - 5310*x - 296001')), (10, 1, True, ('1073741824*x**10 - 2205197271040*x**9 + 1698427721220096*x**8 - 584164452018946048*x**7 + 77468473736517124096*x**6 - 728325686405385289728*x**5 + 2525685687683328909312*x**4 - 4903652192433835659264*x**3 + 5126522180918146876224*x**2 - 1923561965289653185392*x + 1161144051904736610201',))]
+rational -5/9 [(4, 1, True, ('6561*x**4 - 55404*x**3 + 115182*x**2 - 33948*x + 23161',)), (4, 1, True, ('6561*x**4 - 55404*x**3 + 177390*x**2 - 296604*x + 217465',)), (1, 1, True, ('pole', '2', '729/1600', '1', '45927/32000', '1', '64000*x - 177147')), (1, 1, True, ('pole', '2', '729/1600', '1', '45927/32000', '1', '320000*x - 1240029')), (1, 1, True, ('pole', '2', '729/1600', '1', '6561/32000', '1', '80000*x - 177147')), (1, 1, True, ('pole', '2', '729/1600', '1', '6561/32000', '1', '160000*x - 177147'))]
+rational -15/16 [(1, 1, True, ('81/16', '1', '5*x + 1467')), (1, 1, True, ('81/16', '1', '25*x - 81')), (5, 1, True, ('15352201216*x**5 - 799686328320*x**4 + 7303109713920*x**3 - 21926503401984*x**2 + 33520192774992*x - 54330489419841',)), (5, 1, True, ('15352201216*x**5 - 738277523456*x**4 + 6655399075840*x**3 - 36858390170112*x**2 + 5710884721488*x - 48869996917761',))]
+quadratic discr power 2 gcd 1 contribution 0
+quadratic discr power 5 gcd 1 contribution 0
+quadratic discr power 7 gcd 1 contribution 0
+quadratic discr power 8 gcd 1 contribution 0
+quadratic discr power 12 gcd 1 contribution 0
+quadratic discr power 13 gcd 1 contribution 0
+simple 21 contribution 21
+infty [(1, 2, True, ('pole', '1', '1', '1', '8/9', '1/2', '81*x - 88')), (1, 2, True, ('pole', '1', '1', '1', '8/9', '1/2', '81*x + 88')), (1, 2, True, ('pole', '1', '1', '1/2', 'x - 12')), (1, 2, True, ('pole', '1', '1', '1/2', 'x + 12')), (2, 2, True, ('pole', '1', '1', '1/2', '45*x**2 - 72*x + 256')), (2, 2, True, ('pole', '1', '1', '1/2', '45*x**2 + 72*x + 256')), (2, 4, True, ('pole', '1', '1', '1/4', '5*x**2 - 128')), (2, 4, True, ('pole', '1', '1', '1/4', '5*x**2 + 128'))]
+ramification 40 40 genus bounds 9 9
+Strict orbit (0, 576, 597) all edge roots forced after decoding a,e,f
+strict supports: z has 12 odd zeros; cross product has those 12 plus 12 above u=5/3
+strict rooted degree 4, full geometric genus 57
+{'fibres': 4866350, 'sieve rejects': 4866345, 'quotient points': 3}

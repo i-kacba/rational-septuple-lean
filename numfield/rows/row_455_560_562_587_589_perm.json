@@ -1,0 +1,109 @@
+{
+ "key": [
+  455,
+  560,
+  562,
+  587,
+  589
+ ],
+ "orbits": [
+  {
+   "degree": 10,
+   "t_square": false,
+   "set_field_degree": 10,
+   "min_digits": 270,
+   "set_count_consistent": true,
+   "stabilizer_perms": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    [
+     0,
+     1,
+     2,
+     5,
+     6,
+     3,
+     4
+    ]
+   ],
+   "minus_S_perms": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    [
+     0,
+     1,
+     2,
+     5,
+     6,
+     3,
+     4
+    ]
+   ],
+   "real_conjugates": 0,
+   "conjugates": 20
+  },
+  {
+   "degree": 10,
+   "t_square": false,
+   "set_field_degree": 10,
+   "min_digits": 267,
+   "set_count_consistent": true,
+   "stabilizer_perms": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    [
+     0,
+     1,
+     2,
+     5,
+     6,
+     3,
+     4
+    ]
+   ],
+   "minus_S_perms": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    [
+     0,
+     1,
+     2,
+     5,
+     6,
+     3,
+     4
+    ]
+   ],
+   "real_conjugates": 4,
+   "conjugates": 20
+  }
+ ]
+}

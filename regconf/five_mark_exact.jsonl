@@ -1,0 +1,60 @@
+{"key": [455, 560, 565, 569, 609], "D": 0, "C": 0, "kinds": "F4445", "excluded": null, "status": "complete", "raw": 1, "chart": 0, "dimension": 0, "degree": 76, "distinct": 76, "rational": []}
+{"key": [455, 560, 565, 569, 576], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "complete", "raw": 0, "chart": 0, "dimension": 0, "degree": 74, "distinct": 74, "rational": []}
+{"key": [455, 560, 569, 576, 595], "D": 0, "C": 0, "kinds": "F4445", "excluded": null, "status": "timeout", "raw": 0}
+{"key": [455, 560, 562, 564, 578], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "raw": 1, "chart": 1}
+{"key": [455, 560, 567, 600, 609], "D": 0, "C": 0, "kinds": "F4455", "excluded": null, "status": "complete", "raw": 1, "chart": 0, "dimension": 0, "degree": 28, "distinct": 28, "rational": []}
+{"key": [455, 560, 565, 575, 609], "D": 0, "C": 0, "kinds": "F4445", "excluded": null, "status": "timeout", "raw": 1}
+{"key": [455, 560, 565, 577, 600], "D": 0, "C": 0, "kinds": "F4445", "excluded": null, "status": "timeout", "raw": 1}
+{"key": [455, 560, 565, 569, 577], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "raw": 1, "chart": 1}
+{"key": [455, 560, 561, 569, 576], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "raw": 0}
+{"key": [455, 560, 562, 564, 579], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "raw": 1}
+{"key": [455, 560, 565, 573, 609], "D": 0, "C": 0, "kinds": "F4445", "excluded": null, "status": "timeout", "raw": 1}
+{"key": [455, 560, 567, 575, 609], "D": 0, "C": 0, "kinds": "F4445", "excluded": null, "status": "timeout", "raw": 1}
+{"key": [455, 560, 565, 575, 577], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "raw": 1}
+{"key": [455, 560, 567, 568, 609], "D": 0, "C": 0, "kinds": "F4445", "excluded": null, "status": "timeout", "raw": 1}
+{"key": [455, 560, 567, 575, 577], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "raw": 1}
+{"key": [455, 560, 565, 586, 600], "D": 0, "C": 0, "kinds": "F4445", "excluded": null, "status": "timeout", "raw": 1, "chart": 0, "dimension": 0, "degree": 100}
+{"key": [455, 560, 586, 600, 609], "D": 0, "C": 0, "kinds": "F4455", "excluded": null, "status": "complete", "raw": 1, "chart": 0, "dimension": 0, "degree": 32, "distinct": 32, "rational": []}
+{"key": [455, 560, 565, 569, 586], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "raw": 1}
+{"key": [455, 560, 569, 581, 609], "D": 0, "C": 0, "kinds": "F4445", "excluded": null, "status": "timeout", "raw": 1}
+{"key": [455, 560, 569, 586, 595], "D": 0, "C": 0, "kinds": "F4445", "excluded": null, "status": "timeout", "raw": 0}
+{"key": [455, 560, 569, 586, 600], "D": 0, "C": 0, "kinds": "F4445", "excluded": null, "status": "timeout", "raw": 1}
+{"key": [455, 560, 569, 586, 609], "D": 0, "C": 0, "kinds": "F4445", "excluded": null, "status": "timeout", "raw": 1}
+{"key": [455, 560, 578, 586, 600], "D": 0, "C": 0, "kinds": "F4445", "excluded": null, "status": "timeout", "raw": 1}
+{"key": [455, 560, 562, 564, 588], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "raw": 0}
+{"key": [455, 560, 562, 576, 588], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "raw": 1}
+{"key": [455, 560, 564, 569, 586], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "raw": 1}
+{"key": [455, 560, 569, 576, 581], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "raw": 0}
+{"key": [455, 560, 565, 594, 600], "D": 0, "C": 0, "kinds": "F4445", "excluded": null, "status": "timeout", "raw": 1}
+{"key": [455, 560, 567, 581, 609], "D": 0, "C": 0, "kinds": "F4445", "excluded": null, "status": "timeout", "raw": 1}
+{"key": [455, 560, 567, 586, 600], "D": 0, "C": 0, "kinds": "F4445", "excluded": null, "status": "timeout", "raw": 1}
+{"key": [455, 560, 567, 588, 595], "D": 0, "C": 0, "kinds": "F4445", "excluded": null, "status": "timeout", "raw": 1}
+{"key": [455, 560, 567, 588, 609], "D": 0, "C": 0, "kinds": "F4445", "excluded": null, "status": "timeout", "raw": 1}
+{"key": [455, 560, 586, 588, 595], "D": 0, "C": 0, "kinds": "F4445", "excluded": null, "status": "timeout", "raw": 1}
+{"key": [455, 560, 586, 588, 600], "D": 0, "C": 0, "kinds": "F4445", "excluded": null, "status": "timeout", "raw": 1}
+{"key": [455, 560, 565, 569, 594], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "raw": 1}
+{"key": [455, 560, 565, 575, 586], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "raw": 1}
+{"key": [455, 560, 565, 577, 588], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "raw": 1}
+{"key": [455, 560, 564, 567, 588], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "raw": 0}
+{"key": [455, 560, 564, 581, 588], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "raw": 1}
+{"key": [455, 560, 569, 581, 586], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "raw": 1}
+{"key": [455, 560, 569, 586, 588], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "raw": 1}
+{"key": [455, 560, 578, 581, 586], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "raw": 1}
+{"key": [455, 560, 561, 569, 586], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "raw": 0}
+{"key": [455, 560, 561, 576, 588], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "raw": 1}
+{"key": [455, 560, 562, 576, 585], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "raw": 1}
+{"key": [455, 560, 562, 577, 588], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "raw": 1}
+{"key": [455, 560, 569, 576, 580], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "raw": 0}
+{"key": [455, 565, 580, 588, 600], "D": 0, "C": 0, "kinds": "F4445", "excluded": null, "status": "timeout", "raw": 1}
+{"key": [455, 560, 567, 585, 609], "D": 0, "C": 0, "kinds": "F4445", "excluded": null, "status": "timeout", "raw": 1}
+{"key": [455, 560, 567, 594, 600], "D": 0, "C": 0, "kinds": "F4445", "excluded": null, "status": "timeout", "raw": 1}
+{"key": [455, 565, 568, 586, 600], "D": 0, "C": 0, "kinds": "F4445", "excluded": null, "status": "timeout", "raw": 1}
+{"key": [455, 560, 565, 580, 588], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "raw": 1}
+{"key": [455, 560, 565, 585, 586], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "raw": 1}
+{"key": [455, 560, 565, 588, 594], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "raw": 1}
+{"key": [455, 560, 585, 586, 595], "D": 0, "C": 0, "kinds": "F4445", "excluded": null, "status": "timeout", "raw": 1}
+{"key": [455, 560, 585, 586, 600], "D": 0, "C": 0, "kinds": "F4445", "excluded": null, "status": "timeout", "raw": 1}
+{"key": [455, 560, 585, 586, 609], "D": 0, "C": 0, "kinds": "F4445", "excluded": null, "status": "timeout", "raw": 1}
+{"key": [455, 560, 586, 594, 600], "D": 0, "C": 0, "kinds": "F4445", "excluded": null, "status": "timeout", "raw": 1}
+{"key": [455, 560, 567, 586, 588], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "raw": 0}
+{"key": [455, 560, 565, 575, 594], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "raw": 1}

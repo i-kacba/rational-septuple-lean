@@ -1,0 +1,110 @@
+(562, 2, 1) discard U=r^2-1, which makes x4=x6
+(562, 8, 3) discard entry zeros [] collisions [(0, 6)]
+(562, 18, 5) ordinary factor
+(562, 18, 5) smooth rational quotient point 1 0
+rational 1 [(1, 1, True, ('x',)), (1, 1, True, ('pole', '4', 'x - 1')), (3, 1, True, ('pole', '2', 'x**3 - 9*x**2 + 6*x - 1'))]
+rational 0 [(2, 1, True, ('-1', '2', '3', '1', 'x**2 - 6*x + 6')), (1, 1, True, ('-1', '2', '1', '1', 'x - 2')), (2, 1, True, ('-1', '2', '1', '1', 'x**2 + 12'))]
+rational -1 [(1, 1, True, ('x',)), (2, 2, True, ('-1', '2', '1/16', '1/2', '128*x**2 - 1')), (1, 1, True, ('pole', '2', '1', '1', 'x - 3')), (1, 1, True, ('pole', '2', '1', '1', 'x - 1'))]
+simple 1 contribution 1
+algebraic discr degree 3 exponent 2 gcd 1 contribution 0
+algebraic discr degree 4 exponent 2 gcd 1 contribution 0
+algebraic discr degree 4 exponent 2 gcd 1 contribution 0
+algebraic discr degree 8 exponent 2 gcd 1 contribution 0
+simple 16 contribution 16
+infty [(4, 2, True, ('0', '1/2', 'x**4 - 32*x**2 + 512')), (1, 1, True, ('pole', '2', 'x - 9'))]
+ramification 20 20 genus bounds 6 6
+(562, 18, 5) base 2*r_product + 1 indices [2, 1, 1, 1] slopes [(Fraction(1, 1), 3), (Fraction(0, 1), 2)] possible odd [1]
+(562, 18, 5) base degree 6 indices [1, 1, 1, 1, 1] slopes [(Fraction(1, 1), 1), (Fraction(0, 1), 4)] possible odd [1]
+(562, 18, 5) base degree 7 indices [1, 1, 1, 1, 1] slopes [(Fraction(1, 1), 1), (Fraction(0, 1), 4)] possible odd [1]
+(562, 18, 5) base None indices [2, 2, 1] slopes [(Fraction(5, 2), 4), (Fraction(-2, 1), 1)] possible odd [2]
+(562, 18, 5) scale branch bounds [16, 16] rooted genus bounds [Fraction(19, 1), Fraction(19, 1)]
+(562, 18, 5) rational full-root boundary places above smooth quotient points [('-1', '0', -2, '1')]
+(567, 10, 5) ordinary factor
+(567, 10, 5) smooth rational quotient point 0 0
+rational 1 [(2, 2, True, ('-1', '1', '-1/8', '1/2', '8*x**2 + 1')), (1, 1, True, ('pole', '2', 'x - 1')), (2, 2, True, ('pole', '1', '-1/2', '1', '19/16', '1/2', '128*x**2 + 1'))]
+rational 0 [(1, 1, True, ('x',)), (4, 1, True, ('-1', '2', '4*x**4 - 24*x**3 + 48*x**2 - 32*x + 1'))]
+rational -1 [(1, 1, True, ('0', '1', '-2', '1', 'x + 1')), (1, 1, True, ('0', '1', '-2', '1', '3*x - 5')), (2, 2, True, ('-3/4', '1/2', '8*x**2 - 3')), (1, 1, True, ('pole', '2', 'x - 1'))]
+rational 1/2 [(1, 1, True, ('4*x + 3',)), (2, 2, True, ('0', '1', '32/5', '1/2', '9375*x**2 - 16384')), (2, 1, True, ('144*x**2 + 68*x - 75',))]
+rational -1/3 [(2, 1, True, ('-3/4', '1', '928*x**2 + 2664*x + 2025')), (3, 1, True, ('1296*x**3 + 2295*x**2 + 900*x - 100',))]
+algebraic discr degree 3 exponent 2 gcd 1 contribution 0
+algebraic discr degree 3 exponent 2 gcd 1 contribution 0
+simple 10 contribution 10
+infty [(2, 1, True, ('0', '1', '-8', '1', 'x**2 - 104*x + 3280')), (3, 3, True, ('pole', '4/3', 'x**3 - 4'))]
+ramification 16 16 genus bounds 4 4
+(567, 10, 5) base degree 6 indices [1, 1, 1, 1, 1] slopes [(Fraction(1, 1), 1), (Fraction(0, 1), 4)] possible odd [1]
+(567, 10, 5) base degree 6 indices [1, 1, 1, 1, 1] slopes [(Fraction(1, 1), 1), (Fraction(0, 1), 4)] possible odd [1]
+(567, 10, 5) base None indices [3, 1, 1] slopes [(Fraction(3, 1), 2), (Fraction(-2, 3), 3)] possible odd [2]
+(567, 10, 5) scale branch bounds [14, 14] rooted genus bounds [Fraction(14, 1), Fraction(14, 1)]
+(567, 10, 5) rational full-root boundary places above smooth quotient points [('-1', '-3/4', -4, '9/64'), ('0', '0', 4, '4'), ('1/2', '-3/4', -2, '1/16')]
+(567, 10, 5) symmetric companion under r -> -r
+(596, 2, 1) discard U=r^2-1, which makes x4=x6
+(596, 16, 8) ordinary factor
+(596, 16, 8) smooth rational quotient point 1 3
+rational 1 [(2, 2, True, ('3', '1/2', 'x**2 - 6')), (1, 1, True, ('0', '1', '2', '1', 'x - 3')), (1, 1, True, ('0', '1', '2', '1', '3*x - 5')), (1, 1, True, ('pole', '2', '1', '2', 'x - 5')), (1, 1, True, ('pole', '2', '1', '1', '3*x + 4')), (2, 2, True, ('pole', '1', '3/2', '1/2', '2*x**2 - 3'))]
+rational 0 [(1, 1, True, ('0', '4', '4', '1', 'x - 8')), (1, 1, True, ('0', '4', '4', '1', 'x + 8')), (1, 1, True, ('-1', '2', '1', '1', 'x - 2')), (1, 1, True, ('-1', '2', '1', '1', 'x + 2')), (4, 1, True, ('-1', '2', '16*x**4 - 120*x**3 + 361*x**2 - 514*x + 289'))]
+rational -1 [(2, 2, True, ('3', '1/2', 'x**2 + 6')), (1, 1, True, ('0', '1', '-2', '1', 'x - 3')), (1, 1, True, ('0', '1', '-2', '1', '3*x - 5')), (1, 1, True, ('pole', '2', '1', '2', 'x - 5')), (1, 1, True, ('pole', '2', '1', '1', '3*x - 4')), (2, 2, True, ('pole', '1', '-3/2', '1/2', '2*x**2 + 3'))]
+rational 1/2 [(3, 3, True, ('0', '2/3', 'x**3 - 6')), (3, 3, True, ('-8/9', '1/3', '2187*x**3 - 256')), (2, 1, True, ('225*x**2 - 136*x - 192',))]
+rational -1/2 [(3, 3, True, ('0', '2/3', 'x**3 - 6')), (3, 3, True, ('-8/9', '1/3', '2187*x**3 + 256')), (2, 1, True, ('225*x**2 - 136*x - 192',))]
+algebraic discr degree 2 exponent 4 gcd 2 contribution 0
+algebraic discr degree 2 exponent 2 gcd 1 contribution 0
+algebraic discr degree 3 exponent 2 gcd 1 contribution 0
+algebraic discr degree 3 exponent 2 gcd 1 contribution 0
+algebraic discr degree 6 exponent 2 gcd 1 contribution 0
+algebraic discr degree 6 exponent 2 gcd 1 contribution 0
+algebraic discr degree 6 exponent 2 gcd 2 contribution 12
+simple 8 contribution 8
+algebraic discr degree 8 exponent 2 gcd 1 contribution 0
+infty [(8, 2, True, ('x**2 + 8', '1/2', 'over residue field'))]
+ramification 36 36 genus bounds 11 11
+(596, 16, 8) scale rational by square-class identities, full genus 11
+(596, 16, 8) rational full-root boundary places above smooth quotient points [('1', '3', -4, '36'), ('-1', '3', -4, '36'), ('1/2', '-8/9', 2, '9'), ('2', '3', -2, '16'), ('-2', '3', -2, '16')]
+(596, 20, 10) ordinary factor
+(596, 20, 10) smooth rational quotient point 1/2 -8/9
+rational 1 [(2, 1, True, ('0', '3', '-3/2', '1', '16*x**2 - 160*x + 427')), (2, 2, True, ('-1', '2', '1/64', '1/2', '8192*x**2 + 1')), (1, 1, True, ('pole', '2', '1', '1', 'x + 4')), (1, 1, True, ('pole', '2', '1', '1', '3*x + 8')), (2, 2, True, ('pole', '1', '-1/2', '1', '19/16', '1/2', '128*x**2 + 1')), (2, 2, True, ('pole', '1', '-3/8', '1/2', '128*x**2 + 3'))]
+rational 0 [(1, 1, True, ('0', '2', '4', '1', 'x - 8')), (1, 1, True, ('0', '2', '4', '1', 'x + 8')), (2, 1, True, ('-4/3', '1', '27*x**2 + 64')), (1, 1, True, ('-1', '2', '1', '1', 'x - 2')), (1, 1, True, ('-1', '2', '1', '1', 'x + 2')), (2, 2, True, ('-1', '2', '1', '1/2', 'x**2 - 4*x + 8')), (2, 2, True, ('-1', '2', '1', '1/2', 'x**2 + 4*x + 8'))]
+rational -1 [(2, 1, True, ('0', '3', '3/2', '1', '16*x**2 - 160*x + 427')), (2, 2, True, ('-1', '2', '1/64', '1/2', '8192*x**2 - 1')), (1, 1, True, ('pole', '2', '1', '1', 'x - 4')), (1, 1, True, ('pole', '2', '1', '1', '3*x - 8')), (2, 2, True, ('pole', '1', '1/2', '1', '19/16', '1/2', '128*x**2 - 1')), (2, 2, True, ('pole', '1', '3/8', '1/2', '128*x**2 - 3'))]
+rational 1/2 [(2, 2, True, ('0', '1', '27/4', '1/2', '2048*x**2 - 6561')), (3, 3, True, ('-8/9', '1/3', '2187*x**3 + 256')), (2, 1, True, ('36*x**2 + 3*x - 32',)), (3, 1, True, ('36*x**3 - 37*x**2 - 56*x - 64',))]
+rational -1/2 [(2, 2, True, ('0', '1', '-27/4', '1/2', '2048*x**2 + 6561')), (3, 3, True, ('-8/9', '1/3', '2187*x**3 - 256')), (2, 1, True, ('36*x**2 + 3*x - 32',)), (3, 1, True, ('36*x**3 - 37*x**2 - 56*x - 64',))]
+algebraic discr degree 4 exponent 2 gcd 1 contribution 0
+algebraic discr degree 4 exponent 2 gcd 1 contribution 0
+algebraic discr degree 4 exponent 2 gcd 1 contribution 0
+algebraic discr degree 9 exponent 2 gcd 1 contribution 0
+algebraic discr degree 9 exponent 2 gcd 1 contribution 0
+algebraic discr degree 10 exponent 2 gcd 1 contribution 0
+algebraic discr degree 20 exponent 2 gcd 1 contribution 0
+simple 28 contribution 28
+infty [(8, 2, True, ('x**2 + 8*x + 8', '1/2', 'over residue field')), (1, 1, True, ('pole', '2', 'x - 9')), (1, 1, True, ('pole', '2', 'x - 1'))]
+ramification 46 46 genus bounds 14 14
+(596, 20, 10) scale rational by square-class identities, full genus 14
+(596, 20, 10) rational full-root boundary places above smooth quotient points [('1/2', '-8/9', 2, '9')]
+(598, 2, 1) discard U=r^2-1, which makes x4=x6
+(598, 8, 3) discard entry zeros [] collisions [(1, 6)]
+(598, 14, 5) ordinary factor
+(598, 14, 5) smooth rational quotient point 1 0
+rational 1 [(1, 1, True, ('x',)), (1, 1, True, ('pole', '2', '1', '1', 'x + 4')), (1, 1, True, ('pole', '2', '1', '1', '3*x + 4')), (2, 2, True, ('pole', '1', '-3/8', '1', '5/8', '1/2', '384*x**2 + 49'))]
+rational 0 [(1, 1, True, ('-1', '2', 'x - 1')), (4, 1, True, ('-1', '2', 'x**4 - 8*x**3 + 18*x**2 - 16*x + 9'))]
+rational -1 [(1, 1, True, ('x',)), (2, 2, True, ('-1', '1', '1/8', '1/2', '32*x**2 - 1')), (2, 2, True, ('pole', '1', '1/2', '1', '11/16', '1/2', '32*x**2 - 9'))]
+simple 1 contribution 1
+algebraic discr degree 3 exponent 2 gcd 1 contribution 0
+algebraic discr degree 4 exponent 2 gcd 1 contribution 0
+algebraic discr degree 6 exponent 2 gcd 1 contribution 0
+simple 10 contribution 10
+infty [(2, 1, True, ('x**2 + 8*x + 32',)), (3, 3, True, ('pole', '4/3', 'x**3 - 4'))]
+ramification 16 16 genus bounds 4 4
+(598, 14, 5) base degree 6 indices [1, 1, 1, 1, 1] slopes [(Fraction(1, 1), 1), (Fraction(0, 1), 4)] possible odd [1]
+(598, 14, 5) base degree 6 indices [1, 1, 1, 1, 1] slopes [(Fraction(1, 1), 1), (Fraction(0, 1), 4)] possible odd [1]
+(598, 14, 5) base None indices [3, 1, 1] slopes [(Fraction(3, 1), 2), (Fraction(-2, 3), 3)] possible odd [2]
+(598, 14, 5) scale branch bounds [14, 14] rooted genus bounds [Fraction(14, 1), Fraction(14, 1)]
+(598, 14, 5) rational full-root boundary places above smooth quotient points [('1', '0', -2, '1'), ('-1', '0', -2, '1')]
+(598, 18, 7) ordinary factor
+(598, 18, 7) smooth rational quotient point 1 0
+rational 1 [(1, 1, True, ('x',)), (2, 2, True, ('-1', '1', '-1/8', '1/2', '32*x**2 + 1')), (1, 1, True, ('pole', '2', '1', '2', 'x - 7')), (1, 1, True, ('pole', '2', '1', '1', '3*x + 8')), (2, 2, True, ('pole', '1', '3/2', '1/2', '2*x**2 - 27'))]
+rational 0 [(1, 1, True, ('-1', '2', '1', '1', '-2', '1', 'x + 1')), (1, 2, True, ('-1', '2', '1', '1', '-2', '1', '3', '1/2', 'x - 4')), (1, 2, True, ('-1', '2', '1', '1', '-2', '1', '3', '1/2', 'x + 4')), (4, 1, True, ('-1', '2', 'x**2 - 2*x - 1', '1', 'over residue field'))]
+rational -1 [(1, 1, True, ('x',)), (2, 2, True, ('-1', '1', '1/8', '1/2', '32*x**2 - 1')), (1, 1, True, ('pole', '2', '1', '2', 'x - 1')), (1, 1, True, ('pole', '2', '1', '1', 'x - 4')), (2, 2, True, ('pole', '1', '1/2', '1', '19/16', '1/2', '32*x**2 - 1'))]
+simple 1 contribution 1
+algebraic discr degree 3 exponent 2 gcd 1 contribution 0
+algebraic discr degree 8 exponent 2 gcd 1 contribution 0
+algebraic discr degree 9 exponent 2 gcd 1 contribution 0
+simple 18 contribution 18
+infty [(4, 2, True, ('0', '1/2', 'x**4 - 32*x**2 + 512')), (3, 3, True, ('pole', '4/3', 'x**3 - 4'))]
+ramification 28 28 genus bounds 8 8

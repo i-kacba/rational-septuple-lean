@@ -1,0 +1,15 @@
+singular affine ordinate sieve_first -1
+singular infinite ordinate sieve_first - 1/2
+singular affine ordinate sieve_first - 2/3 1
+singular affine ordinate sieve_first^3 + 2*sieve_first^2 + sieve_first - 2 Mod(1/2*sieve_first^2 + sieve_first + 1, sieve_first^3 + 2*sieve_first^2 + sieve_first - 2)
+TRIGONAL 64*trigonal_coordinate*sieve_first^3 + (-12*trigonal_coordinate^3 + 128*trigonal_coordinate^2 - 448*trigonal_coordinate)*sieve_first^2 + (3*trigonal_coordinate^4 - 48*trigonal_coordinate^3 + 288*trigonal_coordinate^2 - 768*trigonal_coordinate + 1024)*sieve_first + (trigonal_coordinate^4 - 28*trigonal_coordinate^3 + 288*trigonal_coordinate^2 - 1280*trigonal_coordinate + 2048)
+TRIG POINT None -1/3 -1/2 guard
+TRIG POINT None 0 -1 guard
+TRIG POINT None 2/3 1 guard
+TRIG POINT -8 -2 1/5 guard
+TRIG POINT 0 -2 -3/5 nonsquare-scale
+TRIG POINT 4 1 1/2 guard
+TRIG POINT 4 1 1 guard
+TRIG POINT 6 1 3/2 guard
+TRIG POINT 8 2 1 guard
+TRIG DONE 1000000 exact fibres 10 quotient points incl boundary 9

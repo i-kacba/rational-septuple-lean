@@ -1,0 +1,15 @@
+rational 0 [(4, 2, True, ('0', '1', '921875/592704', '1/2', '118036138622976*x**2 - 48122451171875', '1', 'over residue field')), (4, 4, True, ('0', '1', '921875/592704', '1/4', '1142902853286994291527254016*x**4 - 5465217924023204803466796875'))]
+rational -1 [(8, 2, True, ('345398256*x**2 + 3993255000*x + 1823046875', '1/2', 'over residue field'))]
+rational -236/525 [(8, 2, True, ('4840761744*x**2 + 7413611016*x + 448342357', '1/2', 'over residue field'))]
+quadratic discr power 5 gcd 1 contribution 0
+quadratic discr power 5 gcd 1 contribution 0
+quadratic discr power 5 gcd 1 contribution 0
+quadratic discr power 5 gcd 1 contribution 0
+quadratic discr power 8 gcd 1 contribution 0
+quadratic discr power 8 gcd 1 contribution 0
+simple 10 contribution 10
+quadratic discr power 12 gcd 1 contribution 0
+quadratic discr power 12 gcd 1 contribution 0
+quadratic discr power 16 gcd 1 contribution 0
+infty [(1, 2, True, ('pole', '1', '1', '1/2', '289/1050', '1', '26250*x + 4913')), (1, 2, True, ('pole', '1', '1', '1/2', '289/1050', '1', '275625*x + 9826')), (1, 2, True, ('pole', '1', '1', '1/2', '-289/1050', '1', '26250*x + 4913')), (1, 2, True, ('pole', '1', '1', '1/2', '-289/1050', '1', '275625*x + 9826')), (2, 4, True, ('pole', '1', '1', '1/4', '275625*x**2 - 167042')), (2, 4, True, ('pole', '1', '1', '1/4', '275625*x**2 + 167042'))]
+ramification 28 28 genus bounds 7 7

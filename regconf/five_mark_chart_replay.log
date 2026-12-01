@@ -1,0 +1,48 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /regconf/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /regconf/../venv
+Exact normalized and zero-spare reconstruction {'D': 261, 'P': 421}
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /regconf/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /regconf/../venv
+Exact rational Piezas chart and zero-spare reconstruction 421
+std complete @raw 0
+@chart 0
+@dimension 0
+@degree 4
+@basis y^2-1
+@basis x^2-2*x*y+1
+@lex_done
+@distinct 2
+@done
+
+homogeneous-modular complete @raw 0
+@chart 0
+@dimension 0
+@degree 4
+@basis y^2-1
+@basis x^2-2*x*y+1
+@lex_done
+@distinct 2
+@done
+
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /regconf/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /regconf/../venv
+complete @raw 0
+@chart 0
+@dimension 0
+@degree 4
+@basis y^2-1
+@basis x^2-2*x*y+1
+@lex_done
+@distinct 2
+@done
+
+complete @raw 0
+@chart 0
+@dimension 0
+@degree 4
+@basis y^4-2*y^2+1
+@basis x-y
+@lex_done
+@distinct 2
+@done
+

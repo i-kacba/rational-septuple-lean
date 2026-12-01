@@ -1,0 +1,15 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /regconf/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /regconf/../venv
+QUEUED 30
+[0, 560, 565, 568, 618] partial None None 0
+[0, 560, 565, 568, 619] partial None None 0
+[0, 560, 565, 568, 620] partial None None 0
+[0, 560, 565, 568, 621] partial None None 0
+[0, 560, 565, 569, 619] partial None None 0
+[0, 560, 565, 572, 619] partial None None 0
+[0, 560, 565, 574, 616] partial None None 0
+[0, 560, 565, 568, 617] partial None None 0
+[0, 560, 565, 574, 617] partial None None 0
+[0, 560, 565, 574, 618] partial None None 0
+/usr/lib/python3.14/multiprocessing/resource_tracker.py:475: UserWarning: resource_tracker: There appear to be 5 leaked semaphore objects to clean up at shutdown: {'/mp-6cf_hsig', '/mp-i9egh3a8', '/mp-jwja6lyd', '/mp-0lwnim2c', '/mp-s4q7o4w0'}
+  warnings.warn(

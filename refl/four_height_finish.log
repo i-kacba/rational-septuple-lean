@@ -1,0 +1,17 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /refl/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /refl/../venv
+16092af65ddd4e27 (0, 5, 18) {'height': 100000, 'prime_bound': 251, 'degree': [5, 18], 'interior': 61, 'stats': {'projective survivors': 4}, 'pairs': [], 'vertical': []}
+6e1a145c3f553035 (0, 5, 18) {'height': 100000, 'prime_bound': 251, 'degree': [5, 18], 'interior': 61, 'stats': {'projective survivors': 4, 'affine pairs': 1}, 'pairs': [], 'vertical': []}
+42fa696955a09f57 (0, 6, 16) {'height': 100000, 'prime_bound': 251, 'degree': [6, 16], 'interior': 62, 'stats': {'projective survivors': 4}, 'pairs': [], 'vertical': []}
+897006cabc3016eb (0, 6, 28) {'height': 100000, 'prime_bound': 251, 'degree': [6, 28], 'interior': 122, 'stats': {'projective survivors': 5, 'affine pairs': 2}, 'pairs': [], 'vertical': []}
+a98b67d2aa935e3d (0, 7, 25) {'height': 100000, 'prime_bound': 251, 'degree': [7, 25], 'interior': 131, 'stats': {'projective survivors': 4}, 'pairs': [], 'vertical': []}
+46036276afa61899 (0, 7, 33) {'height': 100000, 'prime_bound': 251, 'degree': [7, 33], 'interior': 172, 'stats': {'projective survivors': 4}, 'pairs': [], 'vertical': []}
+6b911b0aa392c14f (0, 8, 24) {'height': 100000, 'prime_bound': 251, 'degree': [8, 24], 'interior': 151, 'stats': {'projective survivors': 4}, 'pairs': [], 'vertical': []}
+98c35f7a34f70685 (0, 9, 24) {'height': 100000, 'prime_bound': 251, 'degree': [9, 24], 'interior': 154, 'stats': {'projective survivors': 6, 'affine pairs': 2}, 'pairs': [], 'vertical': []}
+63244a5571eaeaf0 (0, 9, 24) {'height': 100000, 'prime_bound': 251, 'degree': [9, 24], 'interior': 152, 'stats': {'projective survivors': 5, 'affine pairs': 1}, 'pairs': [], 'vertical': []}
+87b019850bc9d369 (0, 9, 26) {'height': 100000, 'prime_bound': 251, 'degree': [9, 26], 'interior': 183, 'stats': {'projective survivors': 4}, 'pairs': [], 'vertical': []}
+1434a725a8936d06 (0, 9, 26) {'height': 100000, 'prime_bound': 251, 'degree': [9, 26], 'interior': 183, 'stats': {'projective survivors': 5}, 'pairs': [], 'vertical': []}
+fc3d66584bd85435 (0, 9, 30) {'height': 100000, 'prime_bound': 251, 'degree': [9, 30], 'interior': 215, 'stats': {'projective survivors': 5}, 'pairs': [], 'vertical': []}
+f5298d6624a438ef (0, 10, 29) {'height': 100000, 'prime_bound': 251, 'degree': [10, 29], 'interior': 203, 'stats': {'projective survivors': 4}, 'pairs': [], 'vertical': []}
+5ca16e6e7313d616 (0, 11, 24) {'height': 100000, 'prime_bound': 251, 'degree': [11, 24], 'interior': 193, 'stats': {'projective survivors': 8, 'affine pairs': 1}, 'pairs': [], 'vertical': []}
+b906f027b146c7db (0, 11, 24) {'height': 100000, 'prime_bound': 251, 'degree': [11, 24], 'interior': 193, 'stats': {'projective survivors': 6, 'affine pairs': 2}, 'pairs': [['-2', '16/27']], 'vertical': []}

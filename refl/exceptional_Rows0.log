@@ -1,0 +1,194 @@
+/lean/Septuple/C0Census.lean:1195:5: warning: Variable name `hD1_34` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_34
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/lean/Septuple/C0Census.lean:1299:5: warning: Variable name `hD1_34` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_34
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/lean/Septuple/C0Census.lean:1403:5: warning: Variable name `hD1_34` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_34
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/lean/Septuple/C0Census.lean:1507:5: warning: Variable name `hD1_35` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_35
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/lean/Septuple/C0Census.lean:1611:5: warning: Variable name `hD1_35` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_35
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/lean/Septuple/C0Census.lean:1715:5: warning: Variable name `hD1_35` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_35
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/lean/Septuple/C0Census.lean:1819:5: warning: Variable name `hD1_35` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_35
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/lean/Septuple/C0Census.lean:1923:5: warning: Variable name `hD1_35` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_35
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/lean/Septuple/C0Census.lean:2027:5: warning: Variable name `hD1_35` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_35
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/lean/Septuple/C0Census.lean:2131:5: warning: Variable name `hD1_35` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_35
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/lean/Septuple/C0Census.lean:2235:5: warning: Variable name `hD1_35` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_35
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/lean/Septuple/C0Census.lean:2339:5: warning: Variable name `hD1_35` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_35
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/lean/Septuple/C0Census.lean:2544:5: warning: Variable name `hD1_45` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_45
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/lean/Septuple/C0Census.lean:2654:5: warning: Variable name `hD1_45` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_45
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/tmp.8CkrMKFfrO.lean:2071:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/tmp/tmp.8CkrMKFfrO.lean:4137:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/tmp/tmp.8CkrMKFfrO.lean:6323:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/tmp/tmp.8CkrMKFfrO.lean:8509:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+'ExceptionalRows.c0_row_0_565_597_606' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_565_599_610' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_565_601_607' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_565_601_608' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_565_602_607' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_565_602_608' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_565_605_607' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_565_605_608' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_565_606_608' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_565_606_610' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_565_606_612' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_576_578_596' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_576_581_600' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_576_582_600' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_576_588_600' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_576_595_603' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_576_596_600' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_576_596_602' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_576_600_603' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_576_600_612' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_586_602_605' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_586_602_607' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_586_603_605' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_586_603_606' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_595_596_603' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_595_601_603' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_595_601_606' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_595_601_607' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_595_603_610' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_596_597_598' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_596_597_604' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_596_599_601' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_596_599_610' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_596_601_604' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_596_601_607' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_596_601_608' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_596_602_604' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_596_602_608' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_596_602_610' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_596_602_613' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_561_567_578' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_561_567_597' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_561_567_602' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_561_567_603' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_561_567_606' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_561_567_607' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_561_569_576' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_561_569_596' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_561_569_601' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_561_569_603' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_561_569_605' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_561_569_607' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_561_576_577' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_561_576_578' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_561_576_579' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_561_576_597' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_561_576_599' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_561_576_600' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_561_576_602' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_561_576_603' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_561_603_610' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_567_568_595' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_567_568_596' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_567_568_605' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_567_574_578' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_567_574_595' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_567_574_596' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_567_574_601' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_567_574_602' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_567_579_595' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_567_579_597' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_567_579_605' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_567_580_597' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_567_580_606' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_567_580_607' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_567_582_606' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_567_583_606' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_567_584_597' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_567_584_606' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_567_584_607' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_567_605_606' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_567_606_607' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_567_606_610' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_567_606_612' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_579_580_596' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_579_583_595' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_579_595_596' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_579_595_598' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_579_595_610' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_579_595_612' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_580_596_599' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_580_598_603' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_583_595_600' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_583_595_603' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_583_598_602' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_583_599_601' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_583_601_606' depends on axioms: [propext, Classical.choice, Quot.sound]
+CHECK: OK

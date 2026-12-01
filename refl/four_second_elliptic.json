@@ -1,0 +1,68 @@
+{
+ "curve": "Y^2=X^3-15X^2-384X+4096",
+ "cremona": "486f1",
+ "rank": "[1, 1, 0, [[-16, 48]]]",
+ "torsion": "[3, [3], [[32, 96]]]",
+ "minimal_generator": [
+  1,
+  2
+ ],
+ "generator": [
+  8,
+  24
+ ],
+ "torsion_generator": [
+  32,
+  96
+ ],
+ "saturation_prime_bound": 101,
+ "combinations": 147,
+ "rational_fibres": [
+  {
+   "multiple": -1,
+   "torsion": 0,
+   "point": "[8, -24]"
+  },
+  {
+   "multiple": -1,
+   "torsion": 1,
+   "point": "[0, 64]"
+  },
+  {
+   "multiple": -1,
+   "torsion": 2,
+   "point": "[-16, -48]"
+  },
+  {
+   "multiple": 0,
+   "torsion": 0,
+   "point": "[0]"
+  },
+  {
+   "multiple": 0,
+   "torsion": 1,
+   "point": "[32, 96]"
+  },
+  {
+   "multiple": 0,
+   "torsion": 2,
+   "point": "[32, -96]"
+  },
+  {
+   "multiple": 1,
+   "torsion": 0,
+   "point": "[8, 24]"
+  },
+  {
+   "multiple": 1,
+   "torsion": 1,
+   "point": "[-16, 48]"
+  },
+  {
+   "multiple": 1,
+   "torsion": 2,
+   "point": "[0, -64]"
+  }
+ ],
+ "source": "https://github.com/JohnCremona/ecdata/blob/master/allgens/allgens.00000-09999"
+}

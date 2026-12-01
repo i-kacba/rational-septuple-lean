@@ -1,0 +1,32 @@
+{
+ "key": [
+  455,
+  560,
+  565,
+  585,
+  586
+ ],
+ "orbits": [
+  {
+   "degree": 42,
+   "t_square": true,
+   "set_field_degree": 42,
+   "min_digits": 282,
+   "set_count_consistent": true,
+   "stabilizer_perms": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   ],
+   "minus_S_perms": [],
+   "real_conjugates": 2,
+   "conjugates": 42
+  }
+ ]
+}

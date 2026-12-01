@@ -1,0 +1,42 @@
+singular affine ordinate sieve_first - 1 1
+singular infinite ordinate sieve_first - 1
+singular affine ordinate sieve_first -1
+singular affine ordinate sieve_first^2 - 3/2*sieve_first + 1 Mod(-3*sieve_first + 3, 2*sieve_first^2 - 3*sieve_first + 2)
+singular affine ordinate sieve_first^3 + sieve_first^2 - 3*sieve_first + 2 Mod(-6/5*sieve_first^2 - 2*sieve_first + 13/5, sieve_first^3 + sieve_first^2 - 3*sieve_first + 2)
+singular affine ordinate sieve_first^3 - 3/2*sieve_first^2 + 1/2*sieve_first + 1/2 Mod(-2*sieve_first^2 + 2*sieve_first + 1, 2*sieve_first^3 - 3*sieve_first^2 + sieve_first + 1)
+CANONICAL QUADRIC MATRIX Matrix([[7406/625, -1904/625, -208/625], [-1904/625, -464/625, 72/625], [-208/625, 72/625, 44/625]])
+CANONICAL QUADRIC MATRIX Matrix([[63831/5000, -4001/1250, -1029/2500], [-4001/1250, -558/625, 84/625], [-1029/2500, 84/625, 111/1250]])
+CANONICAL QUADRIC MATRIX Matrix([[169039/10000, -3136/625, -1413/2500], [-3136/625, -126/625, 221/1250], [-1413/2500, 221/1250, 309/2500]])
+PRYM SEXTIC 2994193*k**6/1000000 + 922869*k**5/62500 + 96049*k**4/3125 + 107936*k**3/3125 + 69056*k**2/3125 + 119296*k/15625 + 17408/15625
+ELLIPTIC [0, 1, 0, 3, -1] conductor 44 rank [0, 0, 0, []] torsion 3
+ELLIPTIC [0, -1, 1, 0, 0] conductor 11 rank [0, 0, 0, []] torsion 5
+PRYM TRACES 13 [-4, 4] [18, 10]
+PRYM TRACES 31 [5, 7] [27, 25]
+PRYM TRACES 41 [0, -8] [42, 50]
+PRYM TRACES 43 [-10, -6] [54, 50]
+PRYM TRACES 53 [-6, -6] [60, 60]
+PRYM TRACES 59 [3, 5] [57, 55]
+PRYM TRACES 61 [-4, 12] [66, 50]
+PRYM TRACES 67 [-1, -7] [69, 75]
+PRYM TRACES 79 [2, -10] [78, 90]
+PRYM TRACES 83 [6, -6] [78, 90]
+PRYM TRACES 89 [-9, 15] [99, 75]
+PRYM TRACES 97 [-7, -7] [105, 105]
+PRYM TRACES 101 [18, 2] [84, 100]
+PRYM TRACES 103 [8, -16] [96, 120]
+PRYM TORSION BOUND 15
+RATIONAL BOUNDARY infty [(1, 1, True, ('x - 1',)), (3, 3, True, ('1/2', '1/3', '16*x**3 + 1'))]
+RATIONAL BOUNDARY 0 [(1, 1, True, ('-1', '1', 'x + 2')), (3, 3, True, ('-1', '1', '-3', '1/3', 'x**3 + 4'))]
+RATIONAL BOUNDARY 1 [(1, 1, True, ('pole', '2', 'x + 2')), (1, 1, True, ('pole', '1', 'x - 1'))]
+RATIONAL BOUNDARY 2 [(1, 1, True, ('x - 1',))]
+RATIONAL BOUNDARY 1/2 [(1, 1, True, ('pole', '1', '3*x - 4'))]
+CANONICAL COUNT 3 8
+CANONICAL POINTS 3 [(1, 0, 2, 0, 1), (1, 0, 2, 0, 2), (1, 2, 1, 1, 2), (1, 2, 1, 2, 1), (0, 1, 0, 1, 0), (0, 1, 0, 2, 0), (0, 1, 2, 0, 1), (0, 1, 2, 0, 2)]
+CANONICAL SMOOTHNESS 3 True
+CANONICAL COUNT 7 12
+CANONICAL COUNT 13 18
+CANONICAL COUNT 17 15
+CANONICAL COUNT 19 16
+CANONICAL COUNT 23 24
+CANONICAL COUNT 29 38
+CANONICAL COUNT 31 22

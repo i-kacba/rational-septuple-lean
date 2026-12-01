@@ -1,0 +1,10 @@
+/tmp/tmp.KcJQlyfjMS.lean:16:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/tmp/tmp.KcJQlyfjMS.lean:16:42: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ExceptionalCharts.cycle_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalCharts.rot_spoke' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalCharts.rot_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+CHECK: OK

@@ -1,0 +1,5 @@
+products and weak coordinates -1475/1764 -336/625 -336/625 169/7056 slice Jacobian certificate 101
+retained bidegree 24 8
+DECODE boundary -336/625 169/7056 -2331/1300
+DECODE boundary -1475/1764 2175625/74529 2331/1300
+{'fibres': 4866350, 'local square rejected': 4866347, 'rational quotient points': 16}

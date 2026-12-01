@@ -1,0 +1,5 @@
+guarded factor 1 2 exceptional Y ['-1/2', '0', '1']
+guarded factor 2 4 exceptional Y ['0', '1']
+guarded factor 4 8 exceptional Y ['0', '1']
+START 560,586,612 degree 16 28
+ROW 560,586,612 H(Y) 1000000 degree 16 28 solved 1 unresolved 0 septuples 0

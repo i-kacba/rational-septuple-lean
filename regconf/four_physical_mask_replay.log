@@ -1,0 +1,4 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /regconf/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /regconf/../venv
+Ten physical projection masks match independent projective enumeration.
+Vector enumeration equals the direct reduced-fraction filter on 6 survivors at height 45.

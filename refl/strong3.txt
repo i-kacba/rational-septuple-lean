@@ -1,0 +1,609 @@
+                     Strong Diophantine triples
+
+                      Andrej Dujella and Vinko Petričević
+
+
+
+                                       Abstract
+            We prove that there exist infinitely many triples a, b, c of non-zero
+        rationals with the property that a2 + 1, b2 + 1, c2 + 1, ab + 1, ac + 1
+        and bc + 1 are perfect squares.
+
+
+1       Introduction
+A set {a1 , a2 , . . . , am } of m non-zero integers (rationals) is called a (ratio-
+nal) Diophantine m-tuple if ai · aj + 1 is a perfect square for all 1 ≤ i <
+j© ≤ m. Diophantusª         of Alexandria found a rational Diophantine quadruple
+   1 33 17 105
+  16 , 16 , 4 , 16 , while the first Diophantine quadruple in integers, the set
+{1, 3, 8, 120}, was found by Fermat. Euler was able to add the fifth positive
+rational, 777480/8288641, to the Fermat’s set (for the results of Diophantus,
+Fermat and Euler see [6, 7, 11]). Euler’s construction has been generalized
+in [8], where it was shown that every rational Diophantine quadruple, the
+product of whose elements is not equal to 1, can be extended to a ratio-
+nal Diophantine quintuple. Recently, Gibbs [12] found several examples of
+rational Diophantine sextuples. The first one was
+                         ½                                   ¾
+                           11 35 155 512 1235 180873
+                               ,    ,    ,    ,      ,          .
+                           192 192 27 27         48     16
+    The famous conjecture is that there does not exist a Diophantine quintu-
+ple (in non-zero integers) (see e.g. [13, 19]). In 1969, Baker and Davenport
+[2] proved that the Fermat’s set {1, 3, 8, 120} cannot be extended to a Dio-
+phantine quintuple. In 1998, Dujella and Pethő proved that the pair {1, 3}
+cannot be extended to a Diophantine quintuple. Recently, the first author
+    0
+    2000 Mathematics Subject Classification Primary 11D09; Secondary 11G05, 11Y50.
+The first author was supported by the Ministry of Science, Education and Sports, Republic
+of Croatia, grant 037-0372781-2821.
+
+
+                                           1
+proved in [9] that there does not exist a Diophantine sextuple and there are
+only finitely many Diophantine quintuples.
+    Note that in the definition of (rational) Diophantine m-tuples we exclude
+i = j, i.e. the condition a2i + 1 = ¤. It is obvious that for integers such
+condition has no sense. But for rationals there is no obvious reason why the
+sets which satisfy these stronger conditions would not exist. Therefore, we
+introduce the following notion:
+
+Definition 1 A set of m nonzero rationals {a1 , a2 , . . . , am } is called a strong
+Diophantine m-tuple if ai · aj + 1 is a perfect square for all i, j = 1, . . . , m.
+
+    It is obvious that there does not exist a strong Diophantine pair consist-
+ing of integers. However, it seems to be very hard to find an absolute upper
+bound for the size of strong (rational) Diophantine tuples. The problem
+of extension of given strong Diophantine triple {a1 , a2 , a3 } to a quadruple
+{a1 , a2 , a3 , x}, leads to the hyperelliptic curve
+
+                    y 2 = (x2 + 1)(a1 x + 1)(a2 x + 1)(a3 x + 1)
+
+of genus g = 2. According to the Lang’s conjecture on varieties of general
+type, there should be an absolute upper bound B(2, Q) for the number of
+rational points on such curves ([3]). This would imply that that there does
+not exist a strong Diophantine (B(2, Q) + 4)-tuple. However, the Lang’s
+conjecture is far from being proved. Let as mention that an example of Keller
+and Kulesz [14] shows that B(2, Q) ≥ 588. The first strong Diophantine
+triple, the set             ½                   ¾
+                              1976 3780 14596
+                                  ,      ,
+                              5607 1691 1197
+was found by the first author in 2000. No example of a strong Diophantine
+quadruple is known. Although the examples from Section 5 might suggest
+that the discovering of strong Diophantine quadruples is not unrealistic, the
+existence of a strong Diophantine quintuple is very unlikely.
+    In [1], a family of non-zero rational sextuples {x1 , x2 , x3 , x4 , x5 , x6 } have
+been constructed such that x1 = x2 and xi xj + 1 is a perfect square for
+i 6= j. Elements xi were given in terms of Fibonacci numbers. Using the
+construction from [8], we can construct octuples {x1 , x2 , x3 , x4 , x5 , x6 , x7 , x8 }
+such that x1 = x2 , x3 = x4 , x5 = x6 and xi xj + 1 is a perfect square for
+i 6= j. E.g. we may take x1 = x2 = 1976/5607, x3 = x4 = 3780/1691,
+x5 = x6 = 14596/1197, x7 = 256234396682152/182474628172489, x8 =
+
+
+                                           2
+7374752853358991555754/1664625949782757005653 (or alternatively x8 =
+−429021998726549866/35408767381264887813).
+
+    We have performed a search for more examples of strong Diophantine
+triples in various regions. We have found more that 50 such triples with at
+least two elements with relatively small numerators and denominators. The
+analysis of the special properties of some of these examples leads us to the
+following theorem, which is the main result of this paper.
+
+Theorem 1 There exist infinitely many strong Diophantine triples of pos-
+itive rational numbers.
+
+    In Sections 3 and 4 we give two different proofs of Theorem 1, i.e. two
+different constructions of infinitely many strong Diophantine triples (and we
+show that moreover infinitely many of them have positive elements). Both
+construction are based on some elliptic curves over Q with positive rank.
+
+
+2    Associated elliptic curves
+To a non-zero rational a, we associate the elliptic curve
+
+                        Ea :   y 2 = (x2 + 1)(ax + 1).                      (1)
+
+It has a rational point T = [−1/a, 0], which is the torsion point of order 2,
+and another rational point P = [0, 1], which is (in general) a point of infinite
+order. Indeed, by considering the coordinates of the point
+                     ·                                        ¸
+                       8a(a2 + 4) (3a2 + 4)(a4 + 24a2 + 16)
+               3P =               ,                             ,
+                        (a2 − 4)2         (a2 − 4)3
+using Lutz-Nagell theorem, it is easy to check that P has infinite order,
+except for a = ±2, when it has order 3. Note that P + T = [a, −a2 − 1].
+    We may consider the elliptic surface E associated with the family of
+curves Ea . We will compute rank E(C(a)) using Shioda’s formula [18, Corol-
+lary 5.3]:
+                                                 X
+             rank E(C(a)) = rank N S(E, C) − 2 −    (mν − 1).
+                                                      ν
+
+Here N S(E, C) is the Néron-Severi group of E over C, and the sum ranges
+over all singular fibres of the pencil Ea , with mν the number of irreducible
+components of the fibre. Since E is a rational surface, by [18, Lemma 10.1],
+
+                                       3
+we have rank N S(E, C) = 10. The numbers mν can be easily determined
+from Kodaira types of singular fibres (see [17, Section 4] and [18, p. 224]).
+The discriminant of Ea is −64a2 (a2 + 1)2 , so that Ea is singular at a =
+0, ±i, ∞, and Kodaira types are I2 , I2 , I2 and I0∗ , respectively. Therefore,
+we have
+               rank E(C(a)) = 10 − 2 − 1 − 1 − 1 − 4 = 1.
+Since we already know that [0, 1] is a point of infinite order on E(Q(a)), we
+conclude that also rank E(Q(a)) = 1.
+
+    Assume now that a2 + 1 is a perfect square. Then all points of the form
+mP or mP + T satisfy the additional condition that the both factors of
+the cubic polynomial in (1) are perfect squares (by the standard 2-descent
+argument [15, Theorem 4.2 and Proposition 4.6], it suffices to check that this
+condition is fulfilled for T , P and P + T ). Therefore, the first coordinates
+of these points induce pairs {a, b} which are strong Diophantine pairs. If we
+parametrize a by a = t22t −1
+                             , then we may take e.g.
+
+                           −(t2 + t − 1)(t2 − t − 1)
+                       b =                            ,
+                                    2t(t2 − 1)
+                           t6 − 1
+                       b =        ,
+                             2t3
+                             4t(t2 − 1)(t4 − t2 + 1)
+                       b = 2                          ,
+                           (t + t − 1)2 (t2 − t − 1)2
+                              2t(3t4 − t8 − 1)
+                       b = 2                      ,
+                           (t − 1)(t4 + t2 + 1)2
+
+which are the first coordinates of the points 2P , 2P + T , 3P , 3P + T ,
+respectively.
+
+    Assume now that {a, b, c} is an arbitrary strong Diophantine triple. Then
+the points with the first coordinates b and c also belong to Ea (Q). Denote
+these points by B and C. Let e and f be the first coordinates of the points
+B + T and C + T , respectively. Then it is easy to verify that {a, e, f } is also
+a strong Diophantine triple. Indeed, we have
+                                 a−b              a−c
+                             e = ab+1 ,       f = ac+1 ,
+                                  2                        2
+                       ae + 1 = aab+1
+                                   +1
+                                      ,       af + 1 = aac+1
+                                                          +1
+                                                             ,
+                             2    2                        2     2
+                e2 + 1 = (a (ab+1)
+                            +1)(b +1)
+                                  2   ,       f 2 + 1 = (a (ac+1)
+                                                           +1)(c +1)
+                                                                 2   .
+
+
+                                          4
+Of course, we can interchange the role of a, b, c in the above construction.
+In that way, starting with one strong Diophantine triple {a, b, c}, we obtain
+(in general) another three strong Diophantine triples:
+                              n                o
+                                   a−b     a−c
+                               a, ab+1  , ac+1   ,
+                              n                o
+                                   b−a     b−c
+                                b, ab+1 , bc+1   ,
+                              n                o
+                                    c−a    c−b
+                                c, ac+1 , bc+1   .
+
+Note that among these four triples exactly two have all positive elements
+(after multiplying all elements by −1, if necessary). Indeed, we may assume
+that a > b > c and b > 0. If c > 0, then exactly {a, b, c} and {a, (a−b)/(ab+
+1), (a − c)/(ac + 1)} have all positive elements, while if c < 0, then exactly
+{a, (a−b)/(ab+1), (a−c)/(ac+1)} and {−c, (a−c)/(ab+1), (b−c)/(bc+1)}
+have all positive elements.
+
+Example 1 Starting with the triple
+                         ½                 ¾
+                           140 187    427
+                               ,   ,−        ,
+                            51 84     1836
+we obtain three new strong Diophantine triples:
+                          ½                     ¾
+                            140 2223 278817
+                                ,       ,         ,
+                             51 30464 33856
+                          ½                     ¾
+                            187      2223 15168
+                                ,−        ,        ,
+                             84     30464 2975
+                          ½                      ¾
+                             427 278817 15168
+                                  ,        ,        .
+                            1836 33856 2975
+
+   However, it should be observed that the four strong Diophantine triples
+obtained with the above construction are not always necessarily distinct.
+
+Example 2 If we start with the triple
+                         ½                 ¾
+                           1976 3780 14596
+                                ,     ,      ,
+                           5607 1691 1197
+then the only new triple obtained with the above construction is
+                        ½                          ¾
+                          1976    19853044    3780
+                               ,−          ,−        .
+                          5607    16950717    1691
+
+                                      5
+Note that the strong Diophantine pair {a, b} = {1976/5607, 3780/1691} has
+the additional property that a · (−b) + 1 is also a perfect square. The triple
+                           ½                         ¾
+                              1617 15168 99807
+                                    ,        ,
+                             10744 2975 4424
+(i.e. its subpair {1617/10744, 15168/2975}) possesses the same property.
+     In the next section, we will show that there exist infinitely many such
+pairs.
+
+Lemma 1 Each strong Diophantine pair {a, b} with the property that 1−ab
+is a perfect square can be extended to a strong Diophantine triple.
+                       a+b
+   Proof. We take c = 1−ab , and we claim that {a, b, c} is a strong Dio-
+                                     2              2                   2     2
+phantine triple. Indeed, ac+1 = a1−ab
+                                   +1          b +1
+                                      , bc+1 = 1−ab and c2 +1 = (a (1−ab)
+                                                                   +1)(b +1)
+                                                                         2
+
+are perfect squares.
+                        a+b
+    Note that if c = 1−ab   (as in the proof of Lemma 1), then (c−a)/(ac+1) =
+b and (c − b)/(bc + 1) = a, and therefore we obtain only two different triples
+with our construction (only one with positive elements), since in that case
+    c−a c−b                                            a−b a−c           a−b
+{c, ac+1 , bc+1 } = {a, b, c}, while the triples {a, ab+1 , ac+1 } = {a, ab+1 , −b}
+          b−a b−c            b−a
+and {b, ab+1  , bc+1 } = {b, ab+1 , −a} are essentially the same (elements of one
+set are obtained by multiplying the elements of the other set by −1). In
+terms of the elliptic curve Ec , in this case the addition of the 2-torsion point
+just interchange the points with the first coordinates a and b.
+
+Example 3 Consider the strong Diophantine triple
+                          ½                ¾
+                            364 475    132
+                               ,    ,−       .
+                            627 132    475
+It has the form {a, b, −1/b}. In Section 4, we will show that there exist
+infinitely many triples of this form.
+    Our construction gives now only one new triple
+                                ½                ¾
+                                  364    297 304
+                                      ,−    ,
+                                  627    304 297
+(of the same form). In general, we obtain one new triple {a, (a − b)/(ab +
+1), (1 + ab)/(b − a)} (and no triples with positive elements). In terms of
+the elliptic curve Eb , the point with the first coordinate c = −1/b is the
+2-torsion point, so in this case the addition of the 2-torsion point gives the
+point at infinity.
+
+                                         6
+3    Construction of special strong Diophantine pairs
+     and the first proof of Theorem 1
+In this section, we will first show that there exist infinitely many strong
+Diophantine pairs {a, b} with the additional property that 1 − ab is also a
+perfect square.
+   Hence, we want to find non-zero rationals a, b such that
+
+                     a2 + 1,   b2 + 1,       ab + 1,   1 − ab             (2)
+
+are perfect squares.
+    Thus, the question is how we can fulfill the four conditions from (2). Let
+us fix α := a · b such that 1 + α and 1 − α are perfect squares. The condition
+b2 + 1 = ¤ has the parametric solution b = 2t/(t2 − 1). Inserting this into
+the condition a2 + 1 = ¤, we obtain the condition
+
+                          α2 (t2 − 1)2 + (2t)2 = s2 .                     (3)
+
+The quartic (3) can be in the standard way (see e.g. [16]) transformed to
+an elliptic curve in Weierstrass form. If such curve has positive rank, we
+will obtain infinitely many pairs {a, b} with desired property. Let us use the
+pairs from Example 2. For α = 1617/10744 · 15168/2975 = 5544/7225, we
+obtain the curve
+
+        y 2 + xy = x3 − 43024332146390x − 32779590846716529900.
+
+Using the specialized programs, like MWRANK [5] or APECS [4], we can
+compute the rank of this curve. We obtain that the rank is equal to 1 (with
+the generator [−802370, −1106521940], and the torsion group isomophic to
+Z/2Z × Z/4Z). Therefore, we proved the following lemma.
+
+Lemma 2 There exist infinitely many strong Diophantine pairs {a, b} with
+the property that 1 − ab is a perfect square.
+
+    Lemmas 1 and 2 imply that there exist infinitely many strong Diophan-
+tine triples, and by the remark after Lemma 1 we also know that there exist
+infinitely many such triples with positive elements. Thus, we actually proved
+Theorem 1.
+
+
+
+
+                                         7
+   We list some of the triples obtained with this construction
+   ½                                                           ¾
+      54619093071 544519015040 107828640285956516216761
+                   ,                ,                              ,
+      22098986000 1753879766391 9017829641758970738160
+   ½                                                            ¾
+      54619093071      544519015040 83762004105751017336761
+                   ,−                 ,                             ,
+      22098986000     1753879766391 68500099164556988313840
+   ½
+      1447635586012047235857910848 504261850156211968926214263
+                                        ,                             ,
+       927754486218138903868576025 1025408540091866792066020184
+                                                               ¾
+    1161361740957008922125901324903233342330112123673647
+                                                                 .
+     131671608758009932651459660743253005341982491486296
+
+    For another pair from Example 2, i.e. α = 1976/5607 · 3780/1691 =
+6240/7921, the rank of the corresponding elliptic curve is equal to 2, and
+again we obtain infinitely many strong Diophantine triples. The simplest
+triple is
+                 ½                                        ¾
+                    18685436 7857720 400794297231964
+                             ,        ,                     .
+                    39898077 4671359 39553316910723
+
+
+   Moreover, we can show that there exist infinitely many α’s with the
+property that there exist infinitely many rational points on (3). Let
+
+                    u2 − 1            (1 + u1 )2 − 1    2u + 1
+               a=          ,     b=             1    =           .
+                      2u                2(1 + u )      2u(u + 1)
+
+Then the conditions ab + 1 = ¤, 1 − ab = ¤ become
+
+                           (3u + 1)(2u − 1) = ¤,                         (4)
+                                2u2 + u + 1 = ¤.                         (5)
+
+Multiplying the conditions (4) and (5), we again obtain an elliptic curve.
+By the transformation u = −x−11
+                           3x−7 we transform it into its Weierstrass form:
+
+                               y 2 = x3 + 37x + 138.                     (6)
+
+It has rank equal to 1, with the generator P = [−1, 10] and the 2-torsion
+point T 0 = [−3, 0]. The point P induces the trivial solution u = 1 (corre-
+sponding to a = 0). By the 2-descent argument, we conclude that the points
+of the form (2k +1)P (and (2k +1)P +T ) satisfy also the original system (4)-
+(5). E.g. the point 3P gives the pair a = 18048/34655, b = 12189/27260,
+
+
+                                         8
+while the point 5P gives the pair a = 12423058053504/12908664457247,
+b = −4521252839715/14832397620092.
+    For each such point, we consider α = ab = (u−1)(2u+1)
+                                                        4u2
+                                                              , and the corre-
+sponding elliptic curve (3). The curve (3) have positive rank, since the point
+[2u + 1, (2u + 1)(u2 + 1)/u] is of infinite order (for almost all u). Actually,
+using Shioda’s formula [18, Corollary 5.3], it can be proved that the ellip-
+tic surface associated with the family of curves (3) (which is a K3 surface)
+has the rank over Q(u) equal to 1. Therefore, each point on (6) of the
+form (2k + 1)P induce infinitely many strong Diophantine triples, by the
+construction described in Lemma 1.
+
+
+4    The second proof of Theorem 1
+In this section we will first prove that there exist infinitely many strong
+Diophantine triples of the form {a, b, −1/b}.
+   Assume that we can somehow find non-zero rationals b, g such that
+                                         b     b          g
+                    b2 + 1,   g 2 + 1,     ,     + 1,       +1                     (7)
+                                         g     g          b
+are perfect square. Define a = bg−1
+                                b+g . Then we claim that {a, b, −1/b} is a
+strong Diophantine triple. Indeed, we have
+           g(b2 + 1)           1         b2 + 1                    (b2 + 1)(g 2 + 1)
+ab + 1 =             ,   a · (− ) + 1 =          ,      a2 + 1 =                     .
+             b+g               b        b(b + g)                       (b + g)2
+   Let us fix a positive rational β, such that β 2 + 1 is a perfect square. If
+b/g = β 2 , then the last three conditions from (7) are satisfied. The remaining
+conditions are that g 2 +1 and β 4 g 2 +1 are perfect squares. Multiplying these
+two conditions, we again obtain an elliptic curve, and we hope that it will
+have positive rank. So, let us use Example 3, i.e. put β 2 = 475/132 ·
+297/304 = (15/8)2 . We obtain the quartic
+                   z 2 = 50625/4096g 4 + 54721/4096g 2 + 1,
+which we transform (with g = (128x + 1167392)/(2y + x)) into the minimal
+Weierstrass form:
+             E:     y 2 + xy = x3 − 114223080x − 283150929600.
+Using MWRANK we find that this curves has rank equal to 1, with the gen-
+erator Q = [−8520, −263280], and the torsion group Z/2Z × Z/4Z generated
+by T1 = [29100, 4571880] and T2 = [−36481/4, 36481/8].
+
+                                         9
+   We are interested in rational points on this curves for which the corre-
+sponding number g satisfies the condition that g 2 + 1 is a perfect square.
+We have
+                    g 2 + 1 = (4x + 36481)(x − 2512)2 .
+We notice here the linear factor 4x + 36481 which corresponds to the 2-
+torsion point T2 . Since all points from E(Q)/2E(Q) satisfy the condition
+that g 2 + 1 is a perfect square, by the 2-descent argument used already
+several times in the paper, this condition is satisfied for all points in E(Q).
+Therefore, we proved the following lemma.
+
+Lemma 3 There exist infinitely many strong Diophantine triples of the
+form {a, b, −1/b}.
+
+   Torsion points induce trivial solutions with a = 0. The point P induces
+g = −28/195, b = −105/208, a = 37620/26299, which gives the triple
+                            ½                    ¾
+                              37620     105 208
+                                     ,−     ,      .
+                              26299     208 105
+
+Some other triples obtained with the this construction (for points of the
+form iP + T 00 , where i = 1, 2, and T 00 is a torsion point):
+                               ½                   ¾
+                                 364     297 304
+                                     ,−       ,       ,
+                                 627     304 297
+                               ½                      ¾
+                                 37620 195        28
+                                       ,       ,−       ,
+                                 26299 28         195
+
+                  ½                                    ¾
+                    232371144612352    4176991 3636600
+                                    ,−        ,          ,
+                    548740392625425    3636600 4176991
+                  ½                                     ¾
+                    28481335257375    9106080 23923351
+                                   ,−         ,            .
+                    14523196538272    23923351 9106080
+
+
+    Of course, triples of the form {a, b, −1/b} cannot have all positive el-
+ements. We will now describe how from a triple of the form {a, b, −1/b},
+new strong Diophantine triple with positive elements can be constructed.
+This will also give a connection between Diophantine triples of the form
+{a, b, −1/b} and the special Diophantine pairs from Section 3.
+    Let {a, b, −1/b} be a strong Diophantine triple, and define g = (ab +
+                                                                       ab+1
+1)/(b−a). We may assume that a and b are positive. The product bg = 1−a/b
+
+                                      10
+is a perfect square, so there exists a rational t > 1 such that bg = t2 . Let us
+define h = t22t−1 . Then h is positive and h2 + 1 is a perfect square. Moreover,
+                                                                          2
+we will show that ah+1 and 1−ah are perfect squares. We have a = b(t −1)
+                                                                  b2 +t2
+                                                                         .
+                                  2
+Hence, b2 + t2 = (t2 − 1) · ab = 1−a/b
+                                  b +1
+                                       is a perfect square. Therefore,
+                            (t + b)2              (t − b)2
+                   ah + 1 =          ,  1 −  ah =
+                             b2 + t2              b2 + t2
+are also perfect squares. Now we can apply the construction from Example
+2, and we obtain the strong Diophantine triple
+                                n           o
+                                       a+h
+                                 a, h, 1−ah
+with positive elements. This construction, together with Lemma 3, gives
+new proof of Theorem 1.
+   E.g. starting with the triple {37620/26299, 195/28, −28/195} we obtain
+the triple {37620/26299, 364/627, 33160576/2795793}.
+
+
+5    “Almost” strong Diophantine quadruples
+It is not known whether there exists any strong Diophantine quadruple. Such
+a set has to satisfy 10 conditions of the form xy + 1 = ¤. However, we were
+able to find quadruples (with the elements of relatively small numerators and
+denominators) satisfying 9 of these ©10 conditions. Inª Example 1, we consid-
+                                             187     427
+ered the strong Diophantine triple 140  51 , 84 , − 1836 . Perhaps surprisingly,
+we were able to find another extension of the        pair {140/51, ª
+                                                 © 140             187/84} to a
+                                                         187  7200
+strong Diophantine triple, namely the triple 51 , 84 , − 20111 . Therefore,
+we obtained an “almost” strong Diophantine quadruple
+                        ½                               ¾
+                          140 187      427        7200
+                             ,     ,−        ,−            ,
+                           51 84       1836      20111
+which satisfies almost all conditions for a strong Diophantine quadruple.
+                                        427          7200
+The only missing condition is that (− 1836   ) · (− 20111 ) + 1 is not a perfect
+square.
+   Using the construction from Section 3, we can find another example with
+the same property (and with positive elements):
+                    ½                                   ¾
+                      140 2223 278817 3182740
+                          ,       ,        ,               .
+                       51 30464 33856           17661
+In this case, the only missing condition is that 278817  3182740
+                                                  33856 · 17661 + 1 is not a
+perfect square.
+
+
+                                      11
+References
+ [1] J. Arkin, D. C. Arney, F. R. Giordano, R. A. Kolb and G. E. Bergum,
+     An extension of an old classical Diophantine problem, Application of
+     Fibonacci Numbers, Vol. 5 (eds. G. E. Bergum, A. N. Philippou and
+     A. F. Horadam), Kluwer, Dordrecht, 1993, pp. 45-48.
+ [2] A. Baker and H. Davenport, The equations 3x2 − 2 = y 2 and 8x2 − 7 =
+     z 2 , Quart. J. Math. Oxford Ser. (2) 20 (1969), 129–137.
+ [3] L. Caporaso, J. Harris and B. Mazur, Uniformity of rational points, J.
+     Amer. Math. Soc. 10 (1997), 1–35.
+ [4] I. Connell, APECS, ftp://ftp.math.mcgill.ca/pub/apecs/
+ [5] J. Cremona, Algorithms for Modular Elliptic Curves, Cambridge Uni-
+     versity Press, Cambridge, 1997.
+ [6] L. E. Dickson, History of the Theory of Numbers, Vol. 2, Chelsea, New
+     York, 1966, pp. 513–520.
+ [7] Diophantus of Alexandria, Arithmetics and the Book of Polygonal
+     Numbers, (ed. I. G. Bashmakova), Nauka, Moscow, 1974 (in Russian),
+     pp. 103–104, 232.
+ [8] A. Dujella, On Diophantine quintuples, Acta Arith. 81 (1997), 69–79.
+ [9] A. Dujella, There are only finitely many Diophantine quintuples, J.
+     Reine Angew. Math. 566 (2004), 183–214.
+[10] A. Dujella and A. Pethő, A generalization of a theorem of Baker and
+     Davenport, Quart. J. Math. Oxford Ser. (2) 49 (1998), 291–306.
+[11] T. L. Heath, Diophantus of Alexandria. A Study of the History of Greek
+     Algebra, With a supplement containing an account of Fermat’s theo-
+     rems and problems connected with Diophantine analysis and some so-
+     lutions of Diophantine problems by Euler (Cambridge, 1910), Powell’s
+     Bookstore, Chicago; Martino Publishing, Mansfield Center, 2003. pp.
+     177–181.
+[12] P. Gibbs, Some rational Diophantine sextuples, Glas. Mat. Ser. III 41
+     (2006), 195–203.
+[13] R. K. Guy, Unsolved Problems in Number Theory, 3rd edition,
+     Springer-Verlag, New York, 2004, Section D29, p. 310.
+
+                                    12
+[14] W. Keller and L. Kulesz, Courbes algébriques de genre 2 and 3 posśedant
+     de nombreux points rationnels, C. R. Acad. Sci. Paris Sér. I 321 (1995),
+     1469–1472.
+
+[15] A. Knapp, Elliptic Curves, Princeton Univ. Press, 1992.
+
+[16] L. Kulesz, Families of elliptic curves of high rank with nontrivial torsion
+     group over Q, Acta Arith. 108 (2003), 339–356.
+
+[17] R. Miranda, An overview of algebraic surfaces, Algebraic Geometry
+     (Ankara, 1995), Lecture Notes in Pure and Appl. Math. 193, Dekker,
+     New York, 1997, pp. 157–217.
+
+[18] T. Shioda, On the Mordell - Weil lattices, Comment. Math. Univ. St.
+     Pauli 39 (1990), 211–240.
+
+[19] M. Waldschmidt, Open Diophantine problems, Moscow Math. J. 4
+     (2004), 245–305.
+
+
+Andrej Dujella
+Department of Mathematics
+University of Zagreb
+Bijenička cesta 30
+10000 Zagreb, Croatia
+E-mail address: duje@math.hr
+
+Vinko Petričević
+Department of Mathematics
+University of Zagreb
+Bijenička cesta 30
+10000 Zagreb, Croatia
+E-mail address: vpetrice@math.hr
+
+
+
+
+                                      13
+

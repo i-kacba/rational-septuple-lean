@@ -1,0 +1,5 @@
+'ExceptionalBoundary.spoke' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalBoundary.affine_discriminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalBoundary.quadratic_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalBoundary.two_orbit_fifth' depends on axioms: [propext, Classical.choice, Quot.sound]
+CHECK: OK

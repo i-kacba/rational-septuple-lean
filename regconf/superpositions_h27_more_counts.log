@@ -1,0 +1,48 @@
+(568, 4, 4) excluded identically zero entries [] collisions [(2, 5), (4, 6)]
+(568, 5, 4) excluded identically zero entries [] collisions [(4, 6)]
+(568, 5, 5) ordinary over algebraic closure
+(568, 5, 5) smooth rational quotient point 1 1
+(568, 5, 5) prime 307 normalized quotient and rooted brackets ((265, 315), (274, 374))
+(568, 5, 5) prime 311 normalized quotient and rooted brackets ((297, 372), (306, 456))
+(568, 5, 5) prime 313 normalized quotient and rooted brackets ((260, 320), (260, 380))
+(568, 5, 5) prime 317 normalized quotient and rooted brackets ((286, 361), (270, 420))
+(568, 6, 5) ordinary over algebraic closure
+(568, 6, 5) smooth rational quotient point 1 1
+(568, 6, 5) prime 307 normalized quotient and rooted brackets ((287, 372), (288, 458))
+(568, 6, 5) prime 311 normalized quotient and rooted brackets ((259, 339), (262, 422))
+(568, 6, 5) prime 313 normalized quotient and rooted brackets ((320, 390), (322, 462))
+(568, 6, 5) prime 317 normalized quotient and rooted brackets ((293, 373), (302, 462))
+(562, 4, 4) excluded identically zero entries [] collisions [(2, 6), (3, 5)]
+(562, 5, 4) excluded identically zero entries [] collisions [(2, 6)]
+(562, 4, 5) excluded identically zero entries [] collisions [(3, 5)]
+(562, 5, 8) ordinary over algebraic closure
+(562, 5, 8) smooth rational quotient point 1 -1
+(562, 5, 8) prime 307 normalized quotient and rooted brackets ((283, 403), (264, 504))
+(562, 5, 8) prime 311 normalized quotient and rooted brackets ((270, 342), (254, 398))
+(562, 5, 8) prime 313 normalized quotient and rooted brackets ((266, 362), (258, 450))
+(562, 5, 8) prime 317 normalized quotient and rooted brackets ((282, 370), (250, 426))
+(563, 4, 2) excluded identically zero entries [6] collisions [(1, 5)]
+(563, 4, 2) degenerate genus-two sextic h27t^6 - 2*h27t^5 + 11*h27t^4 - 16*h27t^3 + 15*h27t^2 - 6*h27t + 1
+(563, 13, 11) ordinary over algebraic closure
+(563, 13, 11) smooth rational quotient point 1 -1
+(563, 13, 11) prime 307 normalized quotient and rooted brackets ((304, 425), (304, 425))
+(563, 13, 11) prime 311 normalized quotient and rooted brackets ((283, 459), (283, 459))
+(563, 13, 11) prime 317 normalized quotient and rooted brackets ((291, 390), (291, 390))
+(563, 13, 11) prime 331 normalized quotient and rooted brackets ((306, 460), (306, 460))
+(598, 4, 4) excluded identically zero entries [] collisions [(2, 5), (4, 6)]
+(598, 4, 4) excluded identically zero entries [] collisions [(2, 6), (3, 5)]
+(598, 5, 4) excluded identically zero entries [] collisions [(2, 6)]
+(598, 5, 5) ordinary over algebraic closure
+(598, 5, 5) same plane curve and recovered scale as (568, 5, 5)
+(598, 8, 8) ordinary over algebraic closure
+(598, 8, 8) smooth rational quotient point 1 -1
+(598, 8, 8) prime 307 normalized quotient and rooted brackets ((281, 409), (328, 584))
+(598, 8, 8) prime 311 normalized quotient and rooted brackets ((267, 371), (238, 446))
+(598, 8, 8) prime 313 normalized quotient and rooted brackets ((260, 404), (220, 508))
+(598, 8, 8) prime 317 normalized quotient and rooted brackets ((211, 371), (222, 542))
+(598, 9, 9) ordinary over algebraic closure
+(598, 9, 9) smooth rational quotient point 1 -1
+(598, 9, 9) prime 307 normalized quotient and rooted brackets ((286, 430), (268, 556))
+(598, 9, 9) prime 311 normalized quotient and rooted brackets ((257, 464), (232, 646))
+(598, 9, 9) prime 313 normalized quotient and rooted brackets ((261, 432), (242, 584))
+(598, 9, 9) prime 317 normalized quotient and rooted brackets ((286, 466), (300, 660))

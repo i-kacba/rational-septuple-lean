@@ -1,0 +1,17 @@
+checkpoint {'candidates': 36, 'fibres': 1}
+checkpoint {'candidates': 1241, 'fibres': 11}
+checkpoint {'candidates': 2120, 'fibres': 21}
+checkpoint {'candidates': 4529, 'fibres': 31}
+checkpoint {'candidates': 7194, 'fibres': 41}
+checkpoint {'candidates': 9304, 'fibres': 51}
+checkpoint {'candidates': 11583, 'fibres': 61}
+checkpoint {'candidates': 12048, 'fibres': 71}
+checkpoint {'candidates': 12470, 'fibres': 81}
+checkpoint {'candidates': 12660, 'fibres': 91}
+checkpoint {'candidates': 13823, 'fibres': 101}
+checkpoint {'candidates': 14326, 'fibres': 111}
+checkpoint {'candidates': 14902, 'fibres': 121}
+checkpoint {'candidates': 16313, 'fibres': 131}
+checkpoint {'candidates': 16433, 'fibres': 141}
+checkpoint {'candidates': 16622, 'fibres': 151}
+total {'candidates': 16890, 'fibres': 157}

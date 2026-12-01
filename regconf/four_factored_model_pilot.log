@@ -1,0 +1,3 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /regconf/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /regconf/../venv
+Necessary equation degrees [(24, 31, 71), (24, 31, 73), (32, 43, 107), (32, 43, 109), (20, 26, 64)]

@@ -1,0 +1,16 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /regconf/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /regconf/../venv
+MODEL 0,315,562,577 5
+Traceback (most recent call last):
+  File "/regconf/four_mark_batch.py", line 512, in <module>
+    main()
+    ~~~~^^
+  File "/regconf/four_mark_batch.py", line 506, in main
+    stats = sweep(model,args.maxprime,directory)
+  File "/regconf/four_mark_batch.py", line 464, in sweep
+    complete,hits = decode_piezas(row,*args)
+                    ~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/regconf/four_mark_batch.py", line 374, in decode_piezas
+    scale = root(exact(substitute(D,at).constant_coefficient()))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'flint.types.fmpq_mpoly.fmpq_mpoly' object has no attribute 'constant_coefficient'. Did you mean: 'leading_coefficient'?

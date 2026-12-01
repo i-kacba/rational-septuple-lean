@@ -1,0 +1,8 @@
+START 560,569,586 degree 24 40
+ROW 560,569,586 H(Y) 1000000 degree 24 40 solved 2 unresolved 0 septuples 0
+START 560,569,601 degree 28 48
+ROW 560,569,601 H(Y) 1000000 degree 28 48 solved 2 unresolved 0 septuples 0
+START 560,569,605 degree 28 48
+ROW 560,569,605 H(Y) 1000000 degree 28 48 solved 2 unresolved 0 septuples 0
+START 560,586,612 degree 23 46
+unresolved 560,586,612 1

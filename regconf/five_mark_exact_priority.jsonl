@@ -1,0 +1,13 @@
+{"key": [455, 560, 586, 603, 611], "D": 0, "C": 0, "kinds": "F4455", "excluded": null, "chart": "signed-mirror-560", "status": "partial", "rational": [], "eliminant_degree": 187}
+{"key": [455, 560, 586, 603, 611], "D": 0, "C": 0, "kinds": "F4455", "excluded": null, "chart": "signed-mirror-560", "status": "complete", "dimension": 0, "degree": 272, "distinct": 272, "rational": [], "eliminant_degree": 187}
+{"key": [455, 560, 586, 608, 611], "D": 0, "C": 0, "kinds": "F4455", "excluded": null, "chart": "signed-mirror-560", "status": "complete", "dimension": 0, "degree": 272, "distinct": 272, "rational": [], "eliminant_degree": 187}
+{"key": [455, 560, 586, 589, 611], "D": 0, "C": 0, "kinds": "F4445", "excluded": null, "chart": "signed-mirror-560", "status": "partial", "rational": [], "eliminant_degree": 174}
+{"key": [455, 560, 586, 589, 611], "D": 0, "C": 0, "kinds": "F4445", "excluded": null, "chart": "signed-mirror-560", "status": "partial", "rational": [], "eliminant_degree": 174}
+{"key": [455, 560, 586, 589, 611], "D": 0, "C": 0, "kinds": "F4445", "excluded": null, "chart": "signed-mirror-560", "status": "partial", "rational": [], "eliminant_degree": 174}
+{"key": [455, 560, 586, 589, 611], "D": 0, "C": 0, "kinds": "F4445", "excluded": null, "chart": "signed-mirror-560", "status": "complete", "dimension": 0, "degree": 258, "distinct": 258, "rational": [], "eliminant_degree": 174}
+{"key": [455, 560, 586, 602, 612], "D": 0, "C": 0, "kinds": "F4455", "excluded": null, "chart": "signed-mirror-560", "status": "partial", "rational": [], "eliminant_degree": 52}
+{"key": [455, 560, 586, 602, 612], "D": 0, "C": 0, "kinds": "F4455", "excluded": null, "chart": "signed-mirror-560", "status": "complete", "dimension": 0, "degree": 80, "distinct": 80, "rational": [], "eliminant_degree": 52}
+{"key": [455, 560, 586, 605, 612], "D": 0, "C": 0, "kinds": "F4455", "excluded": null, "chart": "signed-mirror-560", "status": "complete", "dimension": 0, "degree": 80, "distinct": 80, "rational": [], "eliminant_degree": 52}
+{"key": [455, 560, 581, 602, 614], "D": 0, "C": 0, "kinds": "F4455", "excluded": null, "chart": "signed-mirror-560", "status": "partial", "rational": [], "eliminant_degree": 93}
+{"key": [455, 560, 581, 602, 614], "D": 0, "C": 0, "kinds": "F4455", "excluded": null, "chart": "signed-mirror-560", "status": "complete", "dimension": 0, "degree": 156, "distinct": 156, "rational": [], "eliminant_degree": 93}
+{"key": [455, 560, 581, 601, 615], "D": 0, "C": 0, "kinds": "F4455", "excluded": null, "chart": "signed-mirror-560", "status": "complete", "dimension": 0, "degree": 156, "distinct": 156, "rational": [], "eliminant_degree": 93}

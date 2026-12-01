@@ -1,0 +1,8 @@
+'FiveMirror.reflected_fifth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveMirror.c0_row_455_560_586_603_608' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveMirror.c0_row_455_560_603_608_610' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveMirror.c0_row_455_581_601_606_613' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveMirror.c0_row_455_560_588_601_606' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveMirror.c0_row_455_560_601_606_614' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveMirror.c0_row_455_581_601_606_615' depends on axioms: [propext, Classical.choice, Quot.sound]
+CHECK: OK

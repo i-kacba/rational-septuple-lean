@@ -1,0 +1,110 @@
+START closure_H27_568_6x5 height 1000000 projection t degree 5 primes 68 region all
+START closure_H27_598_8x8 height 1000000 projection lambda degree 4 primes 68 region unit
+POINT closure_H27_598_8x8 lambda 0 -1 guard
+POINT closure_H27_598_8x8 lambda 1 1 guard
+DONE closure_H27_598_8x8 height 1000000 exact fibres 3 quotient points 2 septuples 0
+START closure_shared_562_18x5 height 1000000 projection r degree 5 primes 68 region all
+POINT closure_H27_568_6x5 t -1 -1 guard
+POINT closure_H27_568_6x5 t -1 0 guard
+POINT closure_H27_568_6x5 t -1 1/2 guard
+POINT closure_H27_568_6x5 t 0 0 guard
+POINT closure_H27_568_6x5 t 1 -1 guard
+POINT closure_H27_568_6x5 t 1 1 guard
+POINT closure_H27_568_6x5 t -1/2 -1 guard
+POINT closure_H27_568_6x5 t -1/2 -1/2 guard
+POINT closure_H27_568_6x5 t -1/2 -1/3 no-scale
+POINT closure_H27_568_6x5 t -1/2 1/2 guard
+POINT closure_H27_568_6x5 t 1/2 -1 guard
+DONE closure_H27_568_6x5 height 1000000 exact fibres 5 quotient points 11 septuples 0
+START closure_H27_563_13x11 height 1000000 projection t degree 11 primes 68 region all
+POINT closure_shared_562_18x5 r -1 -1 guard
+POINT closure_shared_562_18x5 r -1 0 guard
+POINT closure_shared_562_18x5 r 0 -1 guard
+POINT closure_shared_562_18x5 r 1 0 guard
+POINT closure_shared_562_18x5 r 3 8 guard
+POINT closure_shared_562_18x5 r -1/2 -8/9 guard
+POINT closure_shared_562_18x5 r -1/2 0 guard
+DONE closure_shared_562_18x5 height 1000000 exact fibres 6 quotient points 7 septuples 0
+START closure_H27_595_13 height 1000000 projection lambda degree 10 primes 68 region all
+POINT closure_H27_563_13x11 t -1 -1 guard
+POINT closure_H27_563_13x11 t -1 0 guard
+POINT closure_H27_563_13x11 t -1 1/2 guard
+POINT closure_H27_563_13x11 t -1 2/3 guard
+POINT closure_H27_563_13x11 t 0 0 guard
+POINT closure_H27_563_13x11 t 0 1 guard
+POINT closure_H27_563_13x11 t 1 -1 guard
+POINT closure_H27_563_13x11 t 1 1/2 guard
+POINT closure_H27_563_13x11 t 1 1 guard
+POINT closure_H27_563_13x11 t -1/2 -1 guard
+POINT closure_H27_563_13x11 t -1/2 1/2 guard
+POINT closure_H27_563_13x11 t 1/2 -1 guard
+POINT closure_H27_563_13x11 t 1/2 1/3 guard
+POINT closure_H27_563_13x11 t 3/2 3/2 guard
+DONE closure_H27_563_13x11 height 1000000 exact fibres 6 quotient points 14 septuples 0
+START closure_H27_595_14 height 1000000 projection lambda degree 11 primes 68 region all
+POINT closure_H27_595_13 lambda -1 0 guard
+POINT closure_H27_595_13 lambda 0 -1 guard
+POINT closure_H27_595_13 lambda 1 0 guard
+POINT closure_H27_595_13 lambda 1 1 guard
+POINT closure_H27_595_13 lambda 1 2 guard
+POINT closure_H27_595_13 lambda 2 1 guard
+POINT closure_H27_595_13 lambda 3/2 1/2 guard
+POINT closure_H27_595_13 lambda 2/3 1 guard
+POINT closure_H27_595_13 lambda 4/3 1/3 guard
+POINT closure_H27_595_13 lambda 3/4 1/2 guard
+DONE closure_H27_595_13 height 1000000 exact fibres 9 quotient points 10 septuples 0
+START closure_H27_562_5x8 height 1000000 projection w degree 5 primes 68 region all
+POINT closure_H27_595_14 lambda 0 -1 guard
+POINT closure_H27_595_14 lambda 1 0 guard
+POINT closure_H27_595_14 lambda 1 2/3 guard
+POINT closure_H27_595_14 lambda 1 1 guard
+POINT closure_H27_595_14 lambda 1 2 guard
+POINT closure_H27_595_14 lambda 2 1 guard
+POINT closure_H27_595_14 lambda 3 2 guard
+POINT closure_H27_595_14 lambda 3/2 1/2 guard
+POINT closure_H27_595_14 lambda 3/2 2 guard
+POINT closure_H27_595_14 lambda 1/3 -2 guard
+POINT closure_H27_595_14 lambda 2/3 1 guard
+POINT closure_H27_595_14 lambda 4/3 1/3 guard
+POINT closure_H27_595_14 lambda 3/4 1/2 guard
+DONE closure_H27_595_14 height 1000000 exact fibres 11 quotient points 13 septuples 0
+START closure_shared_598_18x7 height 1000000 projection r degree 7 primes 68 region all
+POINT closure_H27_562_5x8 w -1 -1 guard
+POINT closure_H27_562_5x8 w -1 1 guard
+POINT closure_H27_562_5x8 w 0 0 guard
+POINT closure_H27_562_5x8 w 1 1 guard
+POINT closure_H27_562_5x8 w 1/2 -1 guard
+POINT closure_H27_562_5x8 w 1/2 1/3 guard
+POINT closure_H27_562_5x8 w 1/3 -1 guard
+POINT closure_H27_562_5x8 w 1/3 -1/3 guard
+POINT closure_H27_562_5x8 w 1/3 1/4 no-scale
+POINT closure_H27_562_5x8 w 1/3 1/3 guard
+DONE closure_H27_562_5x8 height 1000000 exact fibres 5 quotient points 10 septuples 0
+START closure_H27_598_9x9 height 1000000 projection lambda degree 6 primes 68 region all
+POINT closure_shared_598_18x7 r -1 -1 guard
+POINT closure_shared_598_18x7 r -1 0 guard
+POINT closure_shared_598_18x7 r 0 -1 guard
+POINT closure_shared_598_18x7 r 1 -1 guard
+POINT closure_shared_598_18x7 r 1 0 guard
+POINT closure_shared_598_18x7 r -1/2 -8/9 guard
+POINT closure_shared_598_18x7 r -1/2 0 guard
+DONE closure_shared_598_18x7 height 1000000 exact fibres 4 quotient points 7 septuples 0
+START closure_H27_600_16 height 1000000 projection lambda degree 15 primes 68 region all
+POINT closure_H27_598_9x9 lambda 0 -1 guard
+POINT closure_H27_598_9x9 lambda 1 1/2 guard
+POINT closure_H27_598_9x9 lambda 1 1 guard
+POINT closure_H27_598_9x9 lambda 1 7/2 guard
+POINT closure_H27_598_9x9 lambda 2 1 guard
+POINT closure_H27_598_9x9 lambda 1/2 -1/2 no-scale
+POINT closure_H27_598_9x9 lambda -1/3 -1/2 guard
+POINT closure_H27_598_9x9 lambda 2/3 1 guard
+POINT closure_H27_598_9x9 lambda 4/3 1/3 guard
+DONE closure_H27_598_9x9 height 1000000 exact fibres 7 quotient points 9 septuples 0
+POINT closure_H27_600_16 lambda 0 -1 guard
+POINT closure_H27_600_16 lambda 1 -1 guard
+POINT closure_H27_600_16 lambda 1 0 guard
+POINT closure_H27_600_16 lambda 1 1 guard
+POINT closure_H27_600_16 lambda 2 1 guard
+POINT closure_H27_600_16 lambda 4/3 1/3 guard
+POINT closure_H27_600_16 lambda 7/5 1/2 guard
+DONE closure_H27_600_16 height 1000000 exact fibres 7 quotient points 7 septuples 0

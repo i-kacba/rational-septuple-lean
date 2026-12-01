@@ -1,0 +1,84 @@
+{
+  "height": 1000000,
+  "positive_axes": 357200,
+  "rows": {
+    "455,560,586,603,608": {
+      "1": {
+        "last_prime": 173,
+        "exact_fibres": 28,
+        "rational_ordinate_roots": 0,
+        "ordinary_septuples": 0
+      }
+    },
+    "455,560,603,608,610": {
+      "3": {
+        "last_prime": 71,
+        "exact_fibres": 22,
+        "rational_ordinate_roots": 0,
+        "ordinary_septuples": 0
+      },
+      "4": {
+        "last_prime": 67,
+        "exact_fibres": 16,
+        "rational_ordinate_roots": 0,
+        "ordinary_septuples": 0
+      }
+    },
+    "455,581,601,606,613": {
+      "2": {
+        "last_prime": 71,
+        "exact_fibres": 30,
+        "rational_ordinate_roots": 0,
+        "ordinary_septuples": 0
+      },
+      "4": {
+        "last_prime": 53,
+        "exact_fibres": 15,
+        "rational_ordinate_roots": 0,
+        "ordinary_septuples": 0
+      }
+    },
+    "455,560,588,601,606": {
+      "1": {
+        "last_prime": 83,
+        "exact_fibres": 25,
+        "rational_ordinate_roots": 0,
+        "ordinary_septuples": 0
+      },
+      "2": {
+        "last_prime": 73,
+        "exact_fibres": 30,
+        "rational_ordinate_roots": 0,
+        "ordinary_septuples": 0
+      }
+    },
+    "455,560,601,606,614": {
+      "3": {
+        "last_prime": 59,
+        "exact_fibres": 28,
+        "rational_ordinate_roots": 0,
+        "ordinary_septuples": 0
+      },
+      "4": {
+        "last_prime": 61,
+        "exact_fibres": 27,
+        "rational_ordinate_roots": 0,
+        "ordinary_septuples": 0
+      }
+    },
+    "455,581,601,606,615": {
+      "5": {
+        "last_prime": 61,
+        "exact_fibres": 26,
+        "rational_ordinate_roots": 0,
+        "ordinary_septuples": 0
+      },
+      "6": {
+        "last_prime": 71,
+        "exact_fibres": 11,
+        "rational_ordinate_roots": 0,
+        "ordinary_septuples": 0
+      }
+    }
+  }
+}

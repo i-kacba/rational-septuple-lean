@@ -1,0 +1,9 @@
+LIB "brillnoether.lib";
+ring R=0,(a,b,c),dp;
+poly f=a^4*c - 1/32*a^3*b^2 - 19/16*a^3*b*c - 21/32*a^3*c^2 + 17/64*a^2*b^2*c + 9/32*a^2*b*c^2 + 1/64*a^2*c^3 - 1/128*a*b^3*c - 5/128*a*b^2*c^2 + 1/128*a*b*c^3 + 5/128*a*c^4 - 1/256*b^3*c^2 + 1/256*b^2*c^3 + 1/256*b*c^4 - 1/256*c^5;
+ideal I=a,b + c;
+ideal J=1;
+list S=RiemannRochBN(ideal(f),I^3,J);
+for(int i=1;i<=size(S[1]);i++){print("COORD="+string(S[1][i]));}
+print("DEN="+string(S[2]));
+quit;

@@ -1,0 +1,34 @@
+checking 560,586,603
+Q-irreducible plane factors 1
+free fibre ('x', 'y', 'w') complete @dimension -1
+@done
+anchored residual (0, 0)
+checking 560,603,610
+Q-irreducible plane factors 4
+free fibre ('x', 'y', 'w') complete @dimension -1
+@done
+anchored residual (0, 0)
+checking 560,588,601
+Q-irreducible plane factors 2
+free fibre ('x', 'y', 'w') complete @dimension -1
+@done
+anchored residual (0, 0)
+checking 560,601,614
+Q-irreducible plane factors 4
+free fibre ('x', 'y', 'w') complete @dimension -1
+@done
+anchored residual (0, 0)
+checking 581,601,613
+Q-irreducible plane factors 4
+free fibre ('L', 'u', 'v') complete @dimension -1
+@done
+free fibre ('L', 'u', 'v', 'w') complete @dimension -1
+@done
+residual fibre (581, 601, 613) 216 gcd degree 0 remaining 256
+checking 581,601,615
+Q-irreducible plane factors 6
+free fibre ('L', 'v', 'u') complete @dimension -1
+@done
+free fibre ('L', 'v', 'u', 'w') complete @dimension -1
+@done
+residual fibre (581, 601, 615) 250 gcd degree 0 remaining 256

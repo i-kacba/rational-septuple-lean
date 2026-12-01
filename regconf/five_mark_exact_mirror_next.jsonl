@@ -1,0 +1,36 @@
+{"key": [455, 560, 564, 567, 592], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "complete", "chart": "mirror", "spare_eliminated": false, "chart_dimension": 0, "dimension": 0, "degree": 92, "distinct": 92, "rational": [], "seconds": 1.465}
+{"key": [455, 560, 565, 580, 589], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "complete", "chart": "mirror", "spare_eliminated": false, "chart_dimension": 0, "dimension": 0, "degree": 88, "distinct": 88, "rational": [], "seconds": 1.741}
+{"key": [455, 560, 562, 587, 594], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "complete", "chart": "mirror", "spare_eliminated": false, "chart_dimension": 0, "dimension": 0, "degree": 68, "distinct": 68, "rational": [], "seconds": 1.941}
+{"key": [455, 560, 562, 576, 589], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "complete", "chart": "mirror", "spare_eliminated": false, "chart_dimension": 0, "dimension": 0, "degree": 80, "distinct": 80, "rational": [], "seconds": 2.948}
+{"key": [455, 560, 562, 587, 589], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "complete", "chart": "mirror", "spare_eliminated": false, "chart_dimension": 1, "dimension": 0, "degree": 40, "distinct": 40, "rational": [], "seconds": 1.338}
+{"key": [455, 560, 565, 589, 594], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "complete", "chart": "mirror", "spare_eliminated": false, "chart_dimension": 0, "dimension": 0, "degree": 104, "distinct": 104, "rational": [], "seconds": 3.42}
+{"key": [455, 560, 581, 589, 594], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "chart": "mirror", "spare_eliminated": false, "seconds": 15.083}
+{"key": [455, 560, 585, 586, 592], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "chart": "mirror", "spare_eliminated": false, "seconds": 15.082}
+{"key": [455, 565, 580, 584, 593], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "chart": "mirror", "spare_eliminated": false, "seconds": 15.083}
+{"key": [455, 560, 585, 586, 594], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "chart": "mirror", "spare_eliminated": false, "seconds": 15.085}
+{"key": [455, 560, 581, 587, 588], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "partial", "chart": "mirror", "spare_eliminated": false, "chart_dimension": 0, "dimension": 0, "degree": 96, "rational": [], "seconds": 15.036}
+{"key": [455, 560, 585, 586, 588], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "chart": "mirror", "spare_eliminated": false, "seconds": 15.084}
+{"key": [455, 565, 580, 584, 589], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "chart": "mirror", "spare_eliminated": false, "seconds": 15.082}
+{"key": [455, 560, 569, 589, 590], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "chart": "mirror", "spare_eliminated": false, "seconds": 15.081}
+{"key": [455, 560, 565, 585, 594], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "chart": "mirror", "spare_eliminated": false, "seconds": 15.082}
+{"key": [455, 560, 583, 586, 594], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "chart": "mirror", "spare_eliminated": false, "seconds": 15.08}
+{"key": [455, 560, 569, 583, 590], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "chart": "mirror", "spare_eliminated": false, "seconds": 15.081}
+{"key": [455, 560, 578, 583, 586], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "chart": "mirror", "spare_eliminated": false, "seconds": 15.081}
+{"key": [455, 565, 580, 581, 594], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "chart": "mirror", "spare_eliminated": false, "seconds": 15.08}
+{"key": [455, 560, 565, 573, 594], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "chart": "mirror", "spare_eliminated": false, "seconds": 15.083}
+{"key": [455, 560, 583, 586, 588], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "chart": "mirror", "spare_eliminated": false, "seconds": 15.081}
+{"key": [455, 560, 567, 587, 594], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "chart": "mirror", "spare_eliminated": false, "seconds": 15.082}
+{"key": [455, 560, 567, 587, 589], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "chart": "mirror", "spare_eliminated": false, "seconds": 15.083}
+{"key": [455, 560, 569, 590, 594], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "chart": "mirror", "spare_eliminated": false, "seconds": 15.088}
+{"key": [455, 560, 583, 585, 586], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "chart": "mirror", "spare_eliminated": false, "seconds": 15.08}
+{"key": [455, 560, 583, 589, 594], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "chart": "mirror", "spare_eliminated": false, "seconds": 15.08}
+{"key": [455, 565, 580, 584, 594], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "chart": "mirror", "spare_eliminated": false, "seconds": 15.079}
+{"key": [455, 560, 583, 586, 593], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "complete", "chart": "mirror", "spare_eliminated": false, "chart_dimension": 0, "dimension": 0, "degree": 116, "distinct": 116, "rational": [], "seconds": 14.213}
+{"key": [455, 560, 586, 589, 592], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "chart": "mirror", "spare_eliminated": false, "seconds": 15.081}
+{"key": [455, 565, 582, 591, 593], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "chart": "mirror", "spare_eliminated": false, "seconds": 15.081}
+{"key": [455, 560, 567, 585, 594], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "chart": "mirror", "spare_eliminated": false, "seconds": 15.079}
+{"key": [455, 560, 565, 583, 594], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "chart": "mirror", "spare_eliminated": false, "seconds": 15.079}
+{"key": [455, 560, 567, 592, 594], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "chart": "mirror", "spare_eliminated": false, "seconds": 15.082}
+{"key": [455, 560, 565, 569, 591], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "complete", "chart": "mirror", "spare_eliminated": false, "chart_dimension": 0, "dimension": 0, "degree": 84, "distinct": 84, "rational": [], "seconds": 0.929}
+{"key": [455, 560, 565, 586, 593], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "complete", "chart": "mirror", "spare_eliminated": false, "chart_dimension": 0, "dimension": 0, "degree": 84, "distinct": 84, "rational": [], "seconds": 1.639}
+{"key": [455, 560, 569, 583, 594], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "chart": "mirror", "spare_eliminated": false, "seconds": 15.081}

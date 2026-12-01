@@ -1,0 +1,3 @@
+'ExceptionalRows.c0_row_315_405_567_579' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_567_579_606' depends on axioms: [propext, Classical.choice, Quot.sound]
+CHECK: OK

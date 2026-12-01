@@ -1,0 +1,16 @@
+checkpoint {'candidates': 31, 'both_ratios': 0, 'lift': 31, 'S': 0, 'fibres': 1}
+checkpoint {'candidates': 629, 'both_ratios': 0, 'lift': 629, 'S': 0, 'fibres': 11}
+checkpoint {'candidates': 1481, 'both_ratios': 0, 'lift': 1481, 'S': 0, 'fibres': 21}
+checkpoint {'candidates': 2138, 'both_ratios': 0, 'lift': 2138, 'S': 0, 'fibres': 31}
+checkpoint {'candidates': 2702, 'both_ratios': 0, 'lift': 2702, 'S': 0, 'fibres': 41}
+checkpoint {'candidates': 3422, 'both_ratios': 0, 'lift': 3422, 'S': 0, 'fibres': 51}
+checkpoint {'candidates': 4281, 'both_ratios': 0, 'lift': 4281, 'S': 0, 'fibres': 61}
+checkpoint {'candidates': 4617, 'both_ratios': 0, 'lift': 4617, 'S': 0, 'fibres': 71}
+checkpoint {'candidates': 5103, 'both_ratios': 0, 'lift': 5103, 'S': 0, 'fibres': 81}
+checkpoint {'candidates': 5404, 'both_ratios': 0, 'lift': 5404, 'S': 0, 'fibres': 91}
+checkpoint {'candidates': 5715, 'both_ratios': 0, 'lift': 5715, 'S': 0, 'fibres': 101}
+checkpoint {'candidates': 6260, 'both_ratios': 0, 'lift': 6260, 'S': 0, 'fibres': 111}
+checkpoint {'candidates': 7075, 'both_ratios': 0, 'lift': 7075, 'S': 0, 'fibres': 121}
+checkpoint {'candidates': 8104, 'both_ratios': 0, 'lift': 8104, 'S': 0, 'fibres': 131}
+checkpoint {'candidates': 8591, 'both_ratios': 0, 'lift': 8591, 'S': 0, 'fibres': 141}
+total {'candidates': 9121, 'both_ratios': 0, 'lift': 9121, 'S': 0, 'fibres': 148}

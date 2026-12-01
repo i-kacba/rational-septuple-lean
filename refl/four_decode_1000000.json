@@ -1,0 +1,385 @@
+{
+ "rows": {
+  "0,560,565,568": {
+   "factors": [
+    "0576dd6ad24b188f",
+    "05430a07716dd210"
+   ],
+   "pairs": [],
+   "trace": [],
+   "free": [],
+   "candidates": 0
+  },
+  "0,560,565,574": {
+   "factors": [
+    "fb0f5a836c40ce91",
+    "4f47e441703f8070"
+   ],
+   "pairs": [],
+   "trace": [],
+   "free": [],
+   "candidates": 0
+  },
+  "0,560,565,579": {
+   "factors": [
+    "74b3c64b546eaed7",
+    "ecd317662722449c"
+   ],
+   "pairs": [],
+   "trace": [],
+   "free": [],
+   "candidates": 0
+  },
+  "0,560,565,602": {
+   "factors": [
+    "9b840d147f2328c6",
+    "ecd317662722449c"
+   ],
+   "pairs": [],
+   "trace": [],
+   "free": [],
+   "candidates": 0
+  },
+  "0,560,565,606": {
+   "factors": [
+    "efb77d95283e33c9",
+    "fc3b728851940d7a"
+   ],
+   "pairs": [],
+   "trace": [],
+   "free": [],
+   "candidates": 0
+  },
+  "0,560,579,610": {
+   "factors": [
+    "203c012a8eb71794"
+   ],
+   "pairs": [],
+   "trace": [],
+   "free": [],
+   "candidates": 0
+  },
+  "0,564,571,579": {
+   "factors": [
+    "7000ddf090b5d666",
+    "f639defd5381ccb8",
+    "0d9432296fd710ef",
+    "b9a01899b4e65a90"
+   ],
+   "pairs": [],
+   "trace": [],
+   "free": [],
+   "candidates": 0
+  },
+  "0,564,571,602": {
+   "factors": [
+    "cc72c85e724112e6",
+    "308598e0c7f2dcb1",
+    "59882c3d5bd2bf63"
+   ],
+   "pairs": [],
+   "trace": [],
+   "free": [],
+   "candidates": 0
+  },
+  "0,564,571,604": {
+   "factors": [
+    "c5c00dd2d2aa0e5d",
+    "e51b15a343c67941",
+    "e5214fba5802551d",
+    "e85548686507a7a0"
+   ],
+   "pairs": [],
+   "trace": [],
+   "free": [],
+   "candidates": 0
+  },
+  "0,564,571,607": {
+   "factors": [
+    "93c785f9eba62314",
+    "ceccab605ad6071d",
+    "59882c3d5bd2bf63"
+   ],
+   "pairs": [],
+   "trace": [],
+   "free": [],
+   "candidates": 0
+  },
+  "0,564,571,608": {
+   "factors": [
+    "e885cf111a3b651f",
+    "c910d5716e40b38f",
+    "787b575d50fde290",
+    "d584edec4f04c046"
+   ],
+   "pairs": [],
+   "trace": [],
+   "free": [],
+   "candidates": 0
+  },
+  "0,564,578,605": {
+   "factors": [
+    "c464a3e04661f446",
+    "2ad6bc833bb82520",
+    "e154c6fa12730e7c",
+    "83763bda8b1ed72a"
+   ],
+   "pairs": [],
+   "trace": [],
+   "free": [],
+   "candidates": 0
+  },
+  "0,564,605,607": {
+   "factors": [
+    "d7663016006af268",
+    "47e1f1fff9b02e28",
+    "59882c3d5bd2bf63"
+   ],
+   "pairs": [],
+   "trace": [],
+   "free": [],
+   "candidates": 0
+  },
+  "0,565,574,602": {
+   "factors": [
+    "d35c3171c83fa446",
+    "e2d7edee409f952b",
+    "c3249e79461916cc",
+    "048b6a12bf888bb8",
+    "97c6b2d6060dfecd",
+    "509edd797d784c06",
+    "016f48f9e0e1aeab",
+    "f0f8b32beef1f14d"
+   ],
+   "pairs": [],
+   "trace": [],
+   "free": [],
+   "candidates": 0
+  },
+  "0,565,576,606": {
+   "factors": [
+    "6f89a274c2c3a59e",
+    "9db593c7866e869c",
+    "bbf240f47ad7cacd",
+    "63be8335827f2e13",
+    "1b40975be3664050"
+   ],
+   "pairs": [],
+   "trace": [],
+   "free": [],
+   "candidates": 0
+  },
+  "0,565,576,607": {
+   "factors": [
+    "0d1d263770e3a829",
+    "ec85af9782d49bb2",
+    "6f89a274c2c3a59e",
+    "a22b008ed5f9bfbb",
+    "47281ed9e3f2414a"
+   ],
+   "pairs": [],
+   "trace": [],
+   "free": [],
+   "candidates": 0
+  },
+  "0,565,595,607": {
+   "factors": [
+    "14755a33e6f4a8a7",
+    "dbc50eea957a9f86",
+    "d44cbc343f585192",
+    "18304421dea383fb",
+    "3168223ef926dcec",
+    "6a298965b7d05c40"
+   ],
+   "pairs": [
+    [
+     "-3/2",
+     "441/500"
+    ]
+   ],
+   "trace": [
+    {
+     "r": "-3/2",
+     "k": "441/500",
+     "h": "319/1000",
+     "ordinary": false,
+     "distinct": 6,
+     "nonzero": false,
+     "marks": true,
+     "squares": 21,
+     "x": [
+      "117/140",
+      "319/420",
+      "0",
+      "-25/21",
+      "-21/20",
+      "-21/20",
+      "64/105"
+     ]
+    }
+   ],
+   "free": [],
+   "candidates": 1
+  },
+  "0,565,605,607": {
+   "factors": [
+    "a14f69d834d85649",
+    "5f28a83cada8d967",
+    "c1a385f0fb23beaf",
+    "4304196d06aca65a"
+   ],
+   "pairs": [],
+   "trace": [],
+   "free": [],
+   "candidates": 0
+  },
+  "0,560,567,579": {
+   "factors": [
+    "b5a769d2305d90b2",
+    "2dfa2cfcb480e203"
+   ],
+   "pairs": [],
+   "trace": [],
+   "free": [],
+   "candidates": 0
+  },
+  "0,560,579,598": {
+   "factors": [
+    "ed7fed46dea49436",
+    "f171287e02099178",
+    "d69e816eb5f03490",
+    "65a608ad556cdbb3"
+   ],
+   "pairs": [],
+   "trace": [],
+   "free": [],
+   "candidates": 0
+  },
+  "0,564,571,578": {
+   "factors": [
+    "e51b15a343c67941",
+    "ab94c62e27baeebc",
+    "e85548686507a7a0",
+    "d0f169646e77442c"
+   ],
+   "pairs": [],
+   "trace": [],
+   "free": [],
+   "candidates": 0
+  },
+  "0,564,571,603": {
+   "factors": [
+    "54c3bd7f041bd7ab",
+    "cf591132d26f5cc0",
+    "7000ddf090b5d666",
+    "f639defd5381ccb8",
+    "59882c3d5bd2bf63"
+   ],
+   "pairs": [],
+   "trace": [],
+   "free": [],
+   "candidates": 0
+  },
+  "0,564,571,606": {
+   "factors": [
+    "f639defd5381ccb8",
+    "0d9432296fd710ef",
+    "8e5e2da42a8caba5",
+    "7651f8d4fb106403"
+   ],
+   "pairs": [],
+   "trace": [],
+   "free": [],
+   "candidates": 0
+  },
+  "0,564,603,605": {
+   "factors": [
+    "6367142fba559595",
+    "b611a1ddb6992c9a",
+    "03a445912c5e404d",
+    "a7d6d00d42197803",
+    "59882c3d5bd2bf63"
+   ],
+   "pairs": [],
+   "trace": [],
+   "free": [],
+   "candidates": 0
+  },
+  "0,565,574,576": {
+   "factors": [
+    "6f89a274c2c3a59e",
+    "a22b008ed5f9bfbb",
+    "897006cabc3016eb",
+    "47281ed9e3f2414a",
+    "46036276afa61899"
+   ],
+   "pairs": [],
+   "trace": [],
+   "free": [],
+   "candidates": 0
+  },
+  "0,565,577,605": {
+   "factors": [
+    "16092af65ddd4e27",
+    "6e1a145c3f553035",
+    "87b019850bc9d369",
+    "fc3d66584bd85435",
+    "6b911b0aa392c14f",
+    "1434a725a8936d06"
+   ],
+   "pairs": [],
+   "trace": [],
+   "free": [],
+   "candidates": 0
+  },
+  "0,565,601,607": {
+   "factors": [
+    "5ca16e6e7313d616",
+    "98c35f7a34f70685",
+    "b906f027b146c7db",
+    "63244a5571eaeaf0"
+   ],
+   "pairs": [
+    [
+     "-2",
+     "16/27"
+    ]
+   ],
+   "trace": [
+    {
+     "r": "-2",
+     "k": "16/27",
+     "h": "5/27",
+     "ordinary": false,
+     "distinct": 4,
+     "nonzero": false,
+     "marks": true,
+     "squares": 21,
+     "x": [
+      "0",
+      "5/12",
+      "0",
+      "-9/4",
+      "-4/3",
+      "-4/3",
+      "5/12"
+     ]
+    }
+   ],
+   "free": [],
+   "candidates": 1
+  },
+  "0,565,605,608": {
+   "factors": [
+    "f5298d6624a438ef",
+    "a98b67d2aa935e3d",
+    "42fa696955a09f57"
+   ],
+   "pairs": [],
+   "trace": [],
+   "free": [],
+   "candidates": 0
+  }
+ },
+ "hits": []
+}

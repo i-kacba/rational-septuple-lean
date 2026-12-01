@@ -1,0 +1,176 @@
+{
+ "315,316,319,560,579": {
+  "outcome": "Surviving plane genus \u2265 30. Existing search H(r) \u2264 1,000,000 found no ordinary lift.",
+  "rep": "315,316,564,575",
+  "source": "four_low_batch/315,316,564,575/dkms_result.json",
+  "equivalent": [
+   "315,316,560,579",
+   "315,316,564,575"
+  ],
+  "genus_lower": 30,
+  "height": 1000000
+ },
+ "315,316,319,562,577": {
+  "outcome": "Surviving plane genus \u2265 26. Existing search H(r) \u2264 1,000,000 found no ordinary lift.",
+  "rep": "315,316,562,577",
+  "source": "four_low_batch/315,316,562,577/dkms_result.json",
+  "equivalent": [
+   "315,316,562,577",
+   "315,316,565,574"
+  ],
+  "genus_lower": 26,
+  "height": 1000000
+ },
+ "315,316,319,562,602": {
+  "outcome": "Surviving plane genus \u2265 39. Existing search H(r) \u2264 1,000,000 found no ordinary lift.",
+  "rep": "315,316,562,602",
+  "source": "four_low_batch/315,316,562,602/dkms_result.json",
+  "equivalent": [
+   "315,316,562,602",
+   "315,316,565,599"
+  ],
+  "genus_lower": 39,
+  "height": 1000000
+ },
+ "315,316,319,562,606": {
+  "outcome": "Surviving plane genus \u2265 39. Existing search H(r) \u2264 1,000,000 found no ordinary lift.",
+  "rep": "315,316,562,602",
+  "source": "four_low_batch/315,316,562,602/dkms_result.json",
+  "equivalent": [
+   "315,316,562,602",
+   "315,316,565,606"
+  ],
+  "genus_lower": 39,
+  "height": 1000000
+ },
+ "315,316,319,569,570": {
+  "outcome": "Surviving plane genus \u2265 30. Existing search H(r) \u2264 1,000,000 found no ordinary lift.",
+  "rep": "315,316,564,575",
+  "source": "four_low_batch/315,316,564,575/dkms_result.json",
+  "equivalent": [
+   "315,316,564,575"
+  ],
+  "genus_lower": 30,
+  "height": 1000000
+ },
+ "315,316,319,569,595": {
+  "outcome": "Surviving plane genus \u2265 29. Existing search H(r) \u2264 1,000,000 found no ordinary lift.",
+  "rep": "315,316,569,595",
+  "source": "four_low_batch/315,316,569,595/dkms_result.json",
+  "equivalent": [
+   "315,316,569,595"
+  ],
+  "genus_lower": 29,
+  "height": 1000000
+ },
+ "315,316,319,569,605": {
+  "outcome": "Surviving plane genus \u2265 19. Existing search H(r) \u2264 1,000,000 found no ordinary lift.",
+  "rep": "315,316,569,605",
+  "source": "four_low_batch/315,316,569,605/dkms_result.json",
+  "equivalent": [
+   "315,316,569,605"
+  ],
+  "genus_lower": 19,
+  "height": 1000000
+ },
+ "315,316,319,571,599": {
+  "outcome": "Surviving plane genus \u2265 39. Existing search H(r) \u2264 1,000,000 found no ordinary lift.",
+  "rep": "315,316,565,599",
+  "source": "four_low_batch/315,316,565,599/dkms_result.json",
+  "equivalent": [
+   "315,316,565,599",
+   "315,316,565,606",
+   "315,316,576,597"
+  ],
+  "genus_lower": 39,
+  "height": 1000000
+ },
+ "315,316,319,575,595": {
+  "outcome": "Surviving plane genus \u2265 29. Existing search H(r) \u2264 1,000,000 found no ordinary lift.",
+  "rep": "315,316,569,595",
+  "source": "four_low_batch/315,316,569,595/dkms_result.json",
+  "equivalent": [
+   "315,316,569,595",
+   "315,316,578,595"
+  ],
+  "genus_lower": 29,
+  "height": 1000000
+ },
+ "315,316,319,575,601": {
+  "outcome": "Surviving plane genus \u2265 19. Existing search H(r) \u2264 1,000,000 found no ordinary lift.",
+  "rep": "315,316,569,605",
+  "source": "four_low_batch/315,316,569,605/dkms_result.json",
+  "equivalent": [
+   "315,316,569,605",
+   "315,316,578,598"
+  ],
+  "genus_lower": 19,
+  "height": 1000000
+ },
+ "560,561,576,600,602": {
+  "outcome": "Every nonempty component has dimension at least two by the height theorem."
+ },
+ "560,561,578,601,613": {
+  "outcome": "Every nonempty component has dimension at least two by the height theorem."
+ },
+ "560,561,600,601,602": {
+  "outcome": "Every nonempty component has dimension at least two by the height theorem."
+ },
+ "560,561,600,601,609": {
+  "outcome": "Every nonempty component has dimension at least two by the height theorem."
+ },
+ "560,561,601,602,607": {
+  "outcome": "Every nonempty component has dimension at least two by the height theorem."
+ },
+ "560,561,601,606,612": {
+  "outcome": "Every nonempty component has dimension at least two by the height theorem."
+ },
+ "560,567,574,595,612": {
+  "outcome": "Every nonempty component has dimension at least two by the height theorem."
+ },
+ "560,567,574,603,615": {
+  "outcome": "Every nonempty component has dimension at least two by the height theorem."
+ },
+ "560,567,591,599,607": {
+  "outcome": "Every nonempty component has dimension at least two by the height theorem."
+ },
+ "560,567,591,600,609": {
+  "outcome": "Every nonempty component has dimension at least two by the height theorem."
+ },
+ "560,567,595,599,607": {
+  "outcome": "Every nonempty component has dimension at least two by the height theorem."
+ },
+ "560,567,595,600,609": {
+  "outcome": "Every nonempty component has dimension at least two by the height theorem."
+ },
+ "560,567,595,607,613": {
+  "outcome": "Every nonempty component has dimension at least two by the height theorem."
+ },
+ "560,567,599,600,609": {
+  "outcome": "Every nonempty component has dimension at least two by the height theorem."
+ },
+ "560,567,599,605,615": {
+  "outcome": "Every nonempty component has dimension at least two by the height theorem."
+ },
+ "560,567,599,607,609": {
+  "outcome": "Every nonempty component has dimension at least two by the height theorem."
+ },
+ "560,567,606,607,613": {
+  "outcome": "Every nonempty component has dimension at least two by the height theorem."
+ },
+ "560,579,598,599,614": {
+  "outcome": "Every nonempty component has dimension at least two by the height theorem."
+ },
+ "560,579,598,602,612": {
+  "outcome": "Every nonempty component has dimension at least two by the height theorem."
+ },
+ "560,579,598,611,614": {
+  "outcome": "Every nonempty component has dimension at least two by the height theorem."
+ },
+ "560,598,599,603,609": {
+  "outcome": "Every nonempty component has dimension at least two by the height theorem."
+ },
+ "560,598,602,607,613": {
+  "outcome": "Every nonempty component has dimension at least two by the height theorem."
+ }
+}

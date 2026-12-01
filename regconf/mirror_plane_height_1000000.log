@@ -1,0 +1,48 @@
+START 560,569,586 degree 24 40 residues [27, 18, 22, 13, 18, 12, 19, 11, 17, 11, 10, 16, 13, 13, 8, 6, 7, 4, 7, 7, 5, 3, 4, 2]
+ROW 560,569,586 H(X) 1000000 degree 24 40 solved 1 unresolved 0 septuples 0
+START 560,569,601 degree 28 48 residues [31, 26, 33, 19, 20, 19, 24, 11, 22, 18, 14, 16, 16, 13, 11, 7, 10, 7, 8, 4, 6, 3, 4, 2]
+ROW 560,569,601 H(X) 1000000 degree 28 48 solved 5 unresolved 0 septuples 0
+START 560,569,605 degree 28 48 residues [31, 26, 33, 19, 20, 19, 24, 11, 22, 18, 14, 16, 16, 13, 11, 7, 10, 7, 8, 4, 6, 3, 4, 2]
+ROW 560,569,605 H(X) 1000000 degree 28 48 solved 5 unresolved 0 septuples 0
+START 560,569,610 degree 40 64 residues [31, 27, 26, 15, 23, 20, 25, 14, 20, 16, 12, 17, 15, 13, 9, 7, 9, 5, 8, 5, 6, 2, 4, 2]
+ROW 560,569,610 H(X) 1000000 degree 40 64 solved 1 unresolved 0 septuples 0
+START 560,586,603 degree 28 52 residues [31, 26, 29, 18, 23, 21, 23, 17, 22, 14, 12, 19, 14, 13, 8, 10, 6, 7, 8, 8, 6, 3, 4, 2]
+ROW 560,586,603 H(X) 1000000 degree 28 52 solved 8 unresolved 0 septuples 0
+START 560,586,604 degree 28 44 residues [32, 27, 29, 22, 19, 20, 25, 19, 17, 16, 13, 16, 9, 15, 11, 9, 9, 6, 7, 7, 6, 3, 4, 2]
+ROW 560,586,604 H(X) 1000000 degree 28 44 solved 2 unresolved 0 septuples 0
+START 560,586,607 degree 28 44 residues [32, 27, 29, 22, 19, 20, 25, 19, 17, 16, 13, 16, 9, 15, 11, 9, 9, 6, 7, 7, 6, 3, 4, 2]
+ROW 560,586,607 H(X) 1000000 degree 28 44 solved 2 unresolved 0 septuples 0
+START 560,586,608 degree 28 52 residues [31, 26, 29, 18, 23, 21, 23, 17, 22, 14, 12, 19, 14, 13, 8, 10, 6, 7, 8, 8, 6, 3, 4, 2]
+ROW 560,586,608 H(X) 1000000 degree 28 52 solved 8 unresolved 0 septuples 0
+START 560,586,612 degree 23 46 residues [45, 42, 40, 29, 36, 26, 31, 26, 29, 23, 18, 21, 21, 16, 11, 14, 9, 7, 10, 7, 6, 4, 4, 2]
+ROW 560,586,612 H(X) 1000000 degree 23 46 solved 5717 unresolved 0 septuples 0
+START 560,586,615 degree 32 56 residues [32, 27, 29, 21, 25, 16, 22, 18, 19, 19, 12, 16, 15, 12, 8, 11, 7, 6, 8, 6, 6, 2, 4, 2]
+ROW 560,586,615 H(X) 1000000 degree 32 56 solved 5 unresolved 0 septuples 0
+START 560,588,601 degree 28 48 residues [28, 33, 26, 25, 17, 20, 23, 12, 16, 15, 14, 13, 13, 11, 11, 8, 11, 6, 8, 6, 6, 3, 4, 2]
+ROW 560,588,601 H(X) 1000000 degree 28 48 solved 4 unresolved 0 septuples 0
+START 560,588,605 degree 28 48 residues [28, 33, 26, 25, 17, 20, 23, 12, 16, 15, 14, 13, 13, 11, 11, 8, 11, 6, 8, 6, 6, 3, 4, 2]
+ROW 560,588,605 H(X) 1000000 degree 28 48 solved 4 unresolved 0 septuples 0
+START 560,588,610 degree 40 64 residues [29, 28, 30, 20, 15, 18, 25, 12, 18, 15, 12, 15, 12, 13, 9, 10, 9, 4, 7, 7, 6, 2, 4, 2]
+ROW 560,588,610 H(X) 1000000 degree 40 64 solved 1 unresolved 0 septuples 0
+START 560,589,610 degree 40 72 residues [35, 29, 32, 29, 23, 14, 24, 20, 22, 15, 16, 19, 17, 17, 10, 11, 8, 5, 8, 6, 6, 2, 4, 2]
+ROW 560,589,610 H(X) 1000000 degree 40 72 solved 19 unresolved 0 septuples 0
+START 560,601,603 degree 28 56 residues [41, 38, 35, 30, 27, 24, 32, 18, 25, 16, 16, 19, 16, 17, 11, 10, 9, 8, 8, 8, 6, 4, 4, 2]
+ROW 560,601,603 H(X) 1000000 degree 28 56 solved 509 unresolved 0 septuples 0
+START 560,601,604 degree 28 44 residues [40, 38, 32, 30, 24, 21, 30, 19, 24, 18, 17, 19, 16, 17, 13, 11, 11, 7, 10, 6, 6, 3, 4, 2]
+ROW 560,601,604 H(X) 1000000 degree 28 44 solved 377 unresolved 0 septuples 0
+START 560,601,607 degree 28 44 residues [40, 38, 32, 30, 24, 21, 30, 19, 24, 18, 17, 19, 16, 17, 13, 11, 11, 7, 10, 6, 6, 3, 4, 2]
+ROW 560,601,607 H(X) 1000000 degree 28 44 solved 377 unresolved 0 septuples 0
+START 560,601,608 degree 28 56 residues [41, 38, 35, 30, 27, 24, 32, 18, 25, 16, 16, 19, 16, 17, 11, 10, 9, 8, 8, 8, 6, 4, 4, 2]
+ROW 560,601,608 H(X) 1000000 degree 28 56 solved 509 unresolved 0 septuples 0
+START 560,601,614 degree 27 54 residues [45, 41, 38, 32, 36, 28, 30, 27, 28, 22, 13, 22, 20, 17, 9, 12, 9, 6, 10, 6, 6, 3, 4, 2]
+ROW 560,601,614 H(X) 1000000 degree 27 54 solved 1421 unresolved 0 septuples 0
+START 560,601,615 degree 27 48 residues [46, 45, 37, 31, 38, 26, 33, 24, 26, 21, 15, 21, 19, 17, 10, 13, 9, 7, 10, 6, 6, 3, 4, 2]
+ROW 560,601,615 H(X) 1000000 degree 27 48 solved 2051 unresolved 0 septuples 0
+START 560,603,610 degree 40 72 residues [45, 38, 37, 21, 31, 19, 29, 16, 29, 15, 18, 20, 18, 14, 11, 10, 11, 7, 10, 8, 6, 4, 4, 2]
+ROW 560,603,610 H(X) 1000000 degree 40 72 solved 501 unresolved 0 septuples 0
+START 560,604,610 degree 40 60 residues [41, 38, 34, 24, 31, 20, 30, 19, 26, 20, 15, 19, 17, 11, 12, 10, 10, 8, 9, 6, 6, 2, 4, 2]
+ROW 560,604,610 H(X) 1000000 degree 40 60 solved 136 unresolved 0 septuples 0
+START 560,610,613 degree 40 72 residues [40, 39, 36, 29, 26, 20, 24, 21, 23, 15, 18, 16, 15, 14, 10, 12, 8, 5, 8, 6, 6, 2, 4, 2]
+ROW 560,610,613 H(X) 1000000 degree 40 72 solved 38 unresolved 0 septuples 0
+START 560,610,614 degree 40 72 residues [43, 37, 38, 26, 31, 24, 33, 17, 25, 19, 17, 21, 18, 17, 9, 12, 9, 5, 10, 7, 6, 2, 4, 2]
+ROW 560,610,614 H(X) 1000000 degree 40 72 solved 251 unresolved 0 septuples 0

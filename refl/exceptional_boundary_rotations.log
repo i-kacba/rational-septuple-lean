@@ -1,0 +1,3 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /refl/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /refl/../venv
+height 10000 counts Counter({'quotient abscissae': 2199, 'strong six spoke lifts': 574, 'fibres': 555}) Counter({'zero': 555, 'existing strong': 19}) septuples []

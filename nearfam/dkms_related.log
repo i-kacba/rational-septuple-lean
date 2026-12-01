@@ -1,0 +1,5 @@
+DKMS model e, f 96*t**3*(t**2 + 1) -(t**2 - 18*t + 1)*(t**2 + 6*t + 1)**3/36
+root degrees [5, 8, 8] finite discrim degree 42 infinity 6 chi 4 nonconstant j True
+DKP strong pair nonconstant j modulo 101 finite field points {30: (2, 11), 65: (3, 17)}
+alternative-model illustration and its negative via (1/u,-v) (Fraction(-119, 128), Fraction(-135, 169)) (Fraction(-128, 119), Fraction(135, 169)) (Fraction(30464, 2223), Fraction(22815, 5168), Fraction(361, 7956))
+equal products p=q=3 M=9 [0, 0, 0, []] [8, [4, 2], [[-3, 6], [-1, 0]]] abscissas [Fraction(-9, 1), Fraction(-3, 1), Fraction(-1, 1), Fraction(0, 1), Fraction(3, 1)]

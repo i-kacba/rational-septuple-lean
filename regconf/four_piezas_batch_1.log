@@ -1,0 +1,8 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /regconf/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /regconf/../venv
+MODEL 0,315,565,574 9
+ROW 0,315,565,574 [{"factor": 0, "guarded": true}, {"degree": [19, 60], "projection": "r", "height": 100000, "candidates": 8, "points": 10, "unresolved": [], "septuples": []}, {"degree": [20, 64], "projection": "r", "height": 100000, "candidates": 7, "points": 11, "unresolved": [], "septuples": []}, {"factor": 3, "guarded": true}, {"factor": 4, "guarded": true}, {"factor": 5, "guarded": true}, {"factor": 6, "guarded": true}, {"factor": 7, "guarded": true}, {"factor": 8, "guarded": true}]
+MODEL 0,315,567,607 7
+ROW 0,315,567,607 [{"degree": [38, 112], "projection": "r", "height": 100000, "candidates": 5, "points": 8, "unresolved": [], "septuples": []}, {"factor": 1, "guarded": true}, {"factor": 2, "guarded": true}, {"factor": 3, "guarded": true}, {"factor": 4, "guarded": true}, {"factor": 5, "guarded": true}, {"factor": 6, "guarded": true}]
+MODEL 0,315,601,607 8
+ROW 0,315,601,607 [{"degree": [12, 36], "projection": "r", "height": 100000, "candidates": 6, "points": 9, "unresolved": [], "septuples": []}, {"degree": [13, 36], "projection": "r", "height": 100000, "candidates": 4, "points": 7, "unresolved": [], "septuples": []}, {"factor": 2, "guarded": true}, {"factor": 3, "guarded": true}, {"factor": 4, "guarded": true}, {"factor": 5, "guarded": true}, {"factor": 6, "guarded": true}, {"factor": 7, "guarded": true}]

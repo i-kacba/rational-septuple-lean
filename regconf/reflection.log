@@ -1,0 +1,82 @@
+ONE 0123 C 6 factors 1
+  factor (4, 4, 2, 0) forces 0123 C 6 poly 
+ONE 0135 C 6 factors 1
+  factor (2, 2, 2, 2) forces 0135 C 6 poly tau**2 - 4*tau*x*y*z - 2*tau*x - 2*tau*y - 2*tau*z + x**2 - 2*x*y - 2*x*z + y**2 - 2*y*z + z**2 - 4
+ONE 1234 C 7 factors 1
+  factor (4, 4, 4, 0) forces 1234 C 7 poly 
+ONE 1235 C 5 factors 1
+  factor (2, 4, 2, 2) forces 1235 C 5 poly 
+ONE 01234 C 7 factors 1
+  factor (3, 2, 2, 0) forces 01234 C 7 poly 
+ONE 01235 C 5 factors 1
+  factor (4, 4, 2, 2) forces 01235/01246 C 5 poly 
+ONE 12345 C 4 factors 1
+  factor (4, 4, 4, 2) forces 12345 C 4 poly 
+PAIRS (4, 4) total 30 nominal qualifying 24
+  0123 0125 4 False
+  0123 0135 4 False
+  0123 0145 4 False
+  0123 0156 3 False
+  0123 0356 3 False
+  0123 0456 3 False
+  0123 1235 3 False
+  0123 1245 3 False
+  0123 1256 4 False
+  0123 1345 2 False
+  0123 1356 2 False
+  0123 1456 2 False
+  0123 3456 4 False
+  0135 0136 4 False
+  0135 0146 4 False
+  0135 1234 4 False
+  0135 1235 3 False
+  0135 1236 3 False
+  0135 1246 3 False
+  1234 1235 4 False
+  1234 1356 3 False
+  1235 1236 3 False
+  1235 1345 2 False
+  1235 1346 2 False
+PAIRS (4, 5) total 34 nominal qualifying 29
+  0123 01235 3 False
+  0123 01245 3 False
+  0123 01256 4 False
+  0123 01345 2 False
+  0123 01356 2 False
+  0123 01456 2 False
+  0123 03456 4 False
+  0123 12345 1 False
+  0123 12356 2 False
+  0123 12456 2 False
+  0123 13456 2 False
+  01234 0135 4 False
+  01234 1235 4 False
+  01234 1356 3 False
+  01235 0135 3 False
+  01235 0136 3 False
+  01235 0146 3 False
+  01235 1234 4 False
+  01235 1236 3 False
+  01235 1345 2 False
+  01235 1346 2 False
+  01235 3456 3 False
+  0135 12345 2 False
+  0135 12346 2 False
+  1234 12345 3 False
+  1234 12356 2 False
+  12345 1235 1 False
+  12345 1236 1 False
+  12345 1356 2 False
+PAIRS (5, 5) total 14 nominal qualifying 12
+  01234 01235 4 False
+  01234 01356 3 False
+  01234 12345 3 False
+  01234 12356 2 False
+  01235 01236 3 False
+  01235 01345 2 False
+  01235 01346 2 False
+  01235 12345 1 False
+  01235 12346 1 False
+  01235 13456 2 False
+  12345 12346 4 False
+  12345 12356 1 False

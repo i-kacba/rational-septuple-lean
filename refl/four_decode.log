@@ -1,0 +1,4 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /refl/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /refl/../venv
+Piezas catalogue chart round trips 421
+28 rows; 4 square-class pairs; 2 physical candidates; 0 septuples; 0 free fibres

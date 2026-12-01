@@ -1,0 +1,6 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /regconf/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /regconf/../venv
+COMPLETE 0,560,578,601
+INCOMPLETE 0,560,579,601 search 124
+INCOMPLETE 0,564,578,596 search 124
+INCOMPLETE 0,564,607,610 search 124

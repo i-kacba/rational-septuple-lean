@@ -1,0 +1,105 @@
+/lean/Septuple/C0Census.lean:1195:5: warning: Variable name `hD1_34` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_34
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/lean/Septuple/C0Census.lean:1299:5: warning: Variable name `hD1_34` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_34
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/lean/Septuple/C0Census.lean:1403:5: warning: Variable name `hD1_34` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_34
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/lean/Septuple/C0Census.lean:1507:5: warning: Variable name `hD1_35` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_35
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/lean/Septuple/C0Census.lean:1611:5: warning: Variable name `hD1_35` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_35
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/lean/Septuple/C0Census.lean:1715:5: warning: Variable name `hD1_35` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_35
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/lean/Septuple/C0Census.lean:1819:5: warning: Variable name `hD1_35` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_35
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/lean/Septuple/C0Census.lean:1923:5: warning: Variable name `hD1_35` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_35
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/lean/Septuple/C0Census.lean:2027:5: warning: Variable name `hD1_35` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_35
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/lean/Septuple/C0Census.lean:2131:5: warning: Variable name `hD1_35` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_35
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/lean/Septuple/C0Census.lean:2235:5: warning: Variable name `hD1_35` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_35
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/lean/Septuple/C0Census.lean:2339:5: warning: Variable name `hD1_35` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_35
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/lean/Septuple/C0Census.lean:2544:5: warning: Variable name `hD1_45` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_45
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/lean/Septuple/C0Census.lean:2654:5: warning: Variable name `hD1_45` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_45
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ExceptionalRows.c0_row_0_565_574_595' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_565_574_596' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_565_574_597' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_565_574_601' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_565_574_602' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_565_574_610' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_565_576_606' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_565_576_607' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_565_576_608' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_565_577_595' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_565_577_600' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_565_577_605' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_565_577_606' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_565_581_606' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_565_582_599' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_565_582_606' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_565_582_608' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_565_584_606' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_565_586_606' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_0_565_587_599' depends on axioms: [propext, Classical.choice, Quot.sound]
+CHECK: OK

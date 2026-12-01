@@ -1,0 +1,14 @@
+{"a": "10504/12905", "b": "8700/8989", "near": [["-5874/14645", false, true], ["5874/14645", false, true]]}
+{"kind": "checkpoint", "irregular_candidates": 352, "extra_cross": 2, "circle": 0, "fibres": 1}
+{"kind": "checkpoint", "irregular_candidates": 867, "extra_cross": 2, "circle": 0, "fibres": 2}
+{"kind": "checkpoint", "irregular_candidates": 1025, "extra_cross": 2, "circle": 0, "fibres": 3}
+{"kind": "checkpoint", "irregular_candidates": 2134, "extra_cross": 2, "circle": 0, "fibres": 4}
+{"kind": "checkpoint", "irregular_candidates": 2301, "extra_cross": 2, "circle": 0, "fibres": 5}
+{"kind": "checkpoint", "irregular_candidates": 2671, "extra_cross": 2, "circle": 0, "fibres": 6}
+{"kind": "checkpoint", "irregular_candidates": 2725, "extra_cross": 2, "circle": 0, "fibres": 7}
+{"kind": "checkpoint", "irregular_candidates": 2905, "extra_cross": 2, "circle": 0, "fibres": 8}
+{"kind": "checkpoint", "irregular_candidates": 3192, "extra_cross": 2, "circle": 0, "fibres": 9}
+{"kind": "checkpoint", "irregular_candidates": 3273, "extra_cross": 2, "circle": 0, "fibres": 10}
+{"kind": "checkpoint", "irregular_candidates": 3279, "extra_cross": 2, "circle": 0, "fibres": 11}
+{"kind": "checkpoint", "irregular_candidates": 3300, "extra_cross": 2, "circle": 0, "fibres": 12}
+{"kind": "total", "irregular_candidates": 3300, "extra_cross": 2, "circle": 0, "fibres": 12}

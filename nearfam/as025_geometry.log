@@ -1,0 +1,8 @@
+seed
+root degrees 7 6 7 minimal discriminant 40 + 8 at infinity; chi 4
+F
+root degrees 11 11 10 minimal discriminant 64 + 8 at infinity; chi 6
+G
+root degrees 11 11 10 minimal discriminant 64 + 8 at infinity; chi 6
+torsion cannot lift zero source spoke -(w**2 + 4*w + 2)*(2*w**2 + 3*w + 2)**2/((w - 1)**2*(w + 1)**2*(4*w + 3))
+torsion cannot lift zero failed spoke -(16*w**6 + 80*w**5 + 124*w**4 + 72*w**3 + 23*w**2 + 20*w + 8)/((w - 1)*(w + 1)*(4*w + 3)*(4*w**2 + 4*w - 1))

@@ -1,0 +1,18 @@
+H=10000 N=30397485 fractions in (0,1)
+blk 0/928 t=2s surv=21097 extra=0 edges=0
+blk 60/928 t=39s surv=33191588 extra=0 edges=0
+blk 120/928 t=149s surv=128232376 extra=0 edges=0
+blk 180/928 t=306s surv=286173146 extra=0 edges=0
+blk 240/928 t=577s surv=507274228 extra=0 edges=0
+blk 300/928 t=938s surv=789421387 extra=2 edges=2
+blk 360/928 t=1346s surv=1133695242 extra=2 edges=2
+blk 420/928 t=1773s surv=1540110712 extra=2 edges=2
+blk 480/928 t=2258s surv=2008656212 extra=3 edges=3
+blk 540/928 t=2837s surv=2536686173 extra=3 edges=3
+blk 600/928 t=3479s surv=3127703662 extra=4 edges=4
+blk 660/928 t=4454s surv=3780094370 extra=4 edges=4
+blk 720/928 t=5880s surv=4491390274 extra=4 edges=4
+blk 780/928 t=7492s surv=5256247573 extra=4 edges=4
+blk 840/928 t=9132s surv=6068493319 extra=4 edges=4
+blk 900/928 t=10372s surv=6928383139 extra=4 edges=4
+DONE H=10000 tid=0 t=11031s surv=7314244641 extra=4 edges=4

@@ -1,0 +1,9 @@
+'FourMarkDKMS.adjacent_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMarkDKMS.positive_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMarkDKMS.ordinary_leading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMarkDKMS.star_flex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMarkDKMS.reciprocal_flex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMarkDKMS.reciprocal_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMarkDKMS.exterior_vieta_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMarkDKMS.exterior_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+CHECK: OK

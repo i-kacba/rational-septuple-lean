@@ -1,0 +1,12 @@
+'FiveSurfaces.c0_row_560_598_602_607_613' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSurfaces.c0_row_560_598_599_603_609' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSurfaces.c0_row_560_579_598_611_614' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSurfaces.c0_row_560_579_598_602_612' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSurfaces.c0_row_560_579_598_599_614' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSurfaces.c0_row_560_567_606_607_613' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSurfaces.c0_row_560_567_599_607_609' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSurfaces.c0_row_560_567_599_605_615' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSurfaces.c0_row_560_567_599_600_609' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSurfaces.c0_row_560_567_595_607_613' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSurfaces.c0_row_560_567_595_600_609' depends on axioms: [propext, Classical.choice, Quot.sound]
+CHECK: OK

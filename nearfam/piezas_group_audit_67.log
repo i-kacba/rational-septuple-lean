@@ -1,0 +1,7 @@
+start 67 620
+chart ratio None 101 still unresolved 22 coincidences 22
+chart ratio None 211 still unresolved 22 coincidences 22
+chart ratio None 1009 still unresolved 22 coincidences 22
+chart product None 10009 still unresolved 22 coincidences 22
+chart ratio 1 100003 still unresolved 22 coincidences 22
+unresolved by kind {'sum-P0': 6, 'triple-sum': 8, 'translate': 8}

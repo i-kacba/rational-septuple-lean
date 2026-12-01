@@ -1,0 +1,69 @@
+580_596_612_paired 2 2 last degrees [2, 4] gcd degree 2
+simple 1 contribution 1
+simple 1 contribution 1
+infty [(2, 1, True, ('pole', '1', 'x**2 + 1'))]
+ramification 2 2 genus bounds 0 0
+580_596_612_paired 4 3 last degrees [2, 4] gcd degree 1
+last representative zero False
+guards {'W=1': False, 'W=L': True, 'W=V': False, 'W=L/V': False, 'W^2=L': False, 'zero/colliding V': False, 'zero/colliding U': False, 'zero pair radicand': False}
+rational 1 [(1, 1, True, ('1', '1', 'x - 1')), (2, 2, True, ('1', '1/2', 'x**2 + 2'))]
+rational -1 [(1, 1, True, ('x - 1',)), (2, 2, True, ('0', '1', '-1/2', '1/2', '2*x**2 + 1'))]
+simple 2 contribution 2
+infty [(3, 3, True, ('pole', '4/3', 'x**3 - 4'))]
+ramification 6 6 genus bounds 1 1
+580_596_612_paired 22 14 last degrees [2, 4] gcd degree 1
+last representative zero False
+  ***   Warning: increasing stack size to 67108864.
+guards {'W=1': False, 'W=L': False, 'W=V': False, 'W=L/V': False, 'W^2=L': False, 'zero/colliding V': False, 'zero/colliding U': False, 'zero pair radicand': False}
+rational 1 [(1, 1, True, ('1', '1', 'x - 1')), (2, 2, True, ('1', '1', '2', '1/2', '8*x**2 - 9')), (1, 3, True, ('1', '2/3', 'x - 2')), (2, 3, True, ('1', '2/3', 'x**2 + 2*x + 4')), (6, 2, True, ('1', '1/2', 'x**2 + 2', '2', 'over residue field')), (2, 2, True, ('pole', '1', '2', '1/2', 'x**2 - 8'))]
+rational 0 [(2, 1, True, ('1', '1', 'x**2 - 4*x + 2')), (2, 1, True, ('1', '1', 'x**2 - 4*x + 6')), (1, 1, True, ('0', '2', '1', '2', 'x - 4')), (1, 1, True, ('0', '2', '1', '1', 'x + 4')), (2, 1, True, ('0', '2', '1/4', '1', '256*x**2 - 96*x + 11')), (6, 3, True, ('0', '4/3', 'x**6 - 6*x**3 + 1'))]
+rational -1 [(1, 1, True, ('1', '1', 'x - 2')), (1, 1, True, ('1', '1', 'x + 2')), (4, 2, True, ('-1', '1/2', 'x**2 - 8', 'double root at 1', '1', 'over residue field')), (6, 2, True, ('0', '1', '8*x**3 - 4*x**2 + 6*x + 1', '1/2', 'over residue field')), (2, 2, True, ('pole', '2', '1', '1/2', 'x**2 + 2'))]
+algebraic discr degree 3 exponent 2 gcd 1 contribution 0
+algebraic discr degree 4 exponent 2 gcd 1 contribution 0
+algebraic discr degree 4 exponent 2 gcd 1 contribution 0
+algebraic discr degree 4 exponent 2 gcd 1 contribution 0
+algebraic discr degree 17 exponent 2 gcd 1 contribution 0
+simple 21 contribution 21
+infty [(1, 3, True, ('pole', '4/3', 'x - 1')), (2, 3, True, ('pole', '4/3', 'x**2 + x + 1')), (7, 7, True, ('pole', '8/7', 'x**7 - 16')), (4, 2, True, ('pole', '1', '-1', '1/2', 'x**2 + 8', '1', 'over residue field'))]
+ramification 48 48 genus bounds 11 11
+580_596_613_paired 2 2 last degrees [2, 4] gcd degree 2
+simple 1 contribution 1
+simple 1 contribution 1
+infty [(2, 1, True, ('pole', '1', 'x**2 + 1'))]
+ramification 2 2 genus bounds 0 0
+580_596_613_paired 4 3 last degrees [2, 4] gcd degree 1
+last representative zero False
+guards {'W=1': True, 'W=L': False, 'W=V': False, 'W=L/V': False, 'W^2=L': False, 'zero/colliding V': False, 'zero/colliding U': False, 'zero pair radicand': False}
+rational 1 [(1, 1, True, ('1', '1', 'x - 1')), (2, 2, True, ('1', '1/2', 'x**2 + 2'))]
+rational 0 [(1, 1, True, ('x - 1',)), (2, 1, True, ('0', '2', 'x**2 - 8*x + 4'))]
+rational -1 [(1, 1, True, ('x - 1',)), (2, 2, True, ('pole', '1', '-1/2', '1/2', '2*x**2 + 1'))]
+simple 2 contribution 2
+infty [(3, 3, True, ('pole', '2/3', '4*x**3 - 1'))]
+ramification 6 6 genus bounds 1 1
+580_596_613_paired 18 14 last degrees [2, 4] gcd degree 1
+last representative zero False
+  ***   Warning: increasing stack size to 67108864.
+guards {'W=1': False, 'W=L': False, 'W=V': False, 'W=L/V': False, 'W^2=L': False, 'zero/colliding V': False, 'zero/colliding U': False, 'zero pair radicand': False}
+rational 1 [(2, 2, True, ('0', '1', '2', '1/2', 'x**2 - 8')), (2, 2, True, ('1', '3/2', '8*x**2 - 9')), (1, 1, True, ('1', '1', 'x - 1')), (1, 3, True, ('1', '2/3', 'x + 2')), (2, 3, True, ('1', '2/3', 'x**2 - 2*x + 4')), (6, 2, True, ('1', '1/2', 'x**2 + 2', '2', 'over residue field'))]
+rational 0 [(2, 1, True, ('4', '1', 'x**2 + 6*x + 11')), (1, 1, True, ('1', '2', 'x + 4')), (1, 1, True, ('1', '1', 'x - 4')), (2, 1, True, ('0', '2', '1', '1', 'x**2 + 4*x + 2')), (2, 1, True, ('0', '2', '1', '1', 'x**2 + 4*x + 6')), (6, 3, True, ('0', '2/3', 'x**6 - 6*x**3 + 1'))]
+rational -1 [(1, 1, True, ('1', '2', 'x - 4')), (1, 1, True, ('1', '1', 'x + 4')), (2, 2, True, ('0', '2', '1', '1/2', 'x**2 + 2')), (4, 2, True, ('-1', '1/2', 'x**2 - 8', 'double root at 1', '1', 'over residue field')), (6, 2, True, ('pole', '1', '8*x**3 - 4*x**2 + 6*x + 1', '1/2', 'over residue field'))]
+algebraic discr degree 3 exponent 2 gcd 1 contribution 0
+algebraic discr degree 4 exponent 2 gcd 1 contribution 0
+algebraic discr degree 4 exponent 2 gcd 1 contribution 0
+algebraic discr degree 4 exponent 2 gcd 1 contribution 0
+algebraic discr degree 17 exponent 2 gcd 1 contribution 0
+simple 21 contribution 21
+infty [(4, 2, True, ('pole', '1', '-1', '1/2', 'x**2 + 8', '1', 'over residue field')), (7, 7, True, ('pole', '6/7', '16*x**7 - 1')), (1, 3, True, ('pole', '2/3', 'x - 1')), (2, 3, True, ('pole', '2/3', 'x**2 + x + 1'))]
+ramification 48 48 genus bounds 11 11
+560_610_613_swap 6 16 last degrees [2, 4] gcd degree 1
+last representative zero False
+guards {'W=1': False, 'W=L': False, 'W=V': False, 'W=L/V': True, 'W^2=L': False, 'zero/colliding V': False, 'zero/colliding U': False, 'zero pair radicand': False}
+rational 1 [(3, 1, True, ('1', '2', 'x**3 + 6*x**2 + 8*x + 4')), (1, 2, True, ('1', '3/2', 'x - 2')), (1, 2, True, ('1', '3/2', 'x + 2')), (1, 1, True, ('1', '1', 'x - 4'))]
+rational 0 [(2, 1, True, ('0', '2', '4*x**2 - 8*x + 1')), (4, 2, True, ('0', '1', 'x**2 - 2*x + 2', '1/2', 'over residue field'))]
+rational -1 [(1, 1, True, ('x - 9',)), (1, 2, True, ('1', '3/2', 'x - 2')), (1, 2, True, ('1', '3/2', 'x + 2')), (1, 1, True, ('1', '1', 'x + 4')), (2, 1, True, ('1', '1', 'x**2 + 4*x + 8'))]
+simple 10 contribution 10
+infty [(2, 1, True, ('0', '2', 'x**2 + 4')), (4, 1, True, ('pole', '4', 'x**4 - 2*x**3 - 5*x**2 - 2*x + 1'))]
+ramification 14 14 genus bounds 2 2
+560_610_613_swap 14 48 last degrees [2, 4] gcd degree 1
+last representative zero False
+  ***   Warning: increasing stack size to 67108864.

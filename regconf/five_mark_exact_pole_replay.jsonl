@@ -1,0 +1,3 @@
+{"key": [455, 560, 565, 569, 586], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "complete", "chart": "mirror", "spare_eliminated": false, "chart_dimension": 0, "dimension": 0, "degree": 50, "distinct": 50, "rational": [], "seconds": 0.287}
+{"key": [455, 560, 562, 564, 578], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "complete", "chart": "mirror", "spare_eliminated": false, "chart_dimension": 0, "dimension": 0, "degree": 38, "distinct": 38, "rational": [], "seconds": 0.293}
+{"key": [455, 560, 569, 589, 594], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "status": "timeout", "chart": "mirror", "spare_eliminated": false, "seconds": 20.106}

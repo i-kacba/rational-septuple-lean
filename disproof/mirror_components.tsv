@@ -1,0 +1,90 @@
+row	component	coordinate	bidegree	multiplicity	genus	characteristic_11	ordinary_primes	possible_dimensions	odd_places	physical_genus	strong_genus	status	partial_cartier_13	geometric_constant_degree_divides_13
+560,569,576	1	u	15×30	1	18	12	19:6 (cyclic quotient) / 167:1,1,2,2,12 (signed cycle)	exact:6+12	6,54,0	65	129	open		
+560,569,586	1	u	24×40	1	35	34	13:9,13,13 / 43:3,5,8,19 / 61:35	simple	12,0,4	75	153	open		
+560,569,601	1	u	28×48	1	29	3,19	41:5,24 / 47:4,7,18	simple	24,0,0	69		open		
+560,569,605	1	u	28×48	1	29	3,19	41:5,24 / 47:4,7,18	simple	24,0,0	69		open		
+560,569,610	1	u	20×32	1	15	10	13:6,9 / 29:15	simple	12,8,0	39	77	open		
+560,569,610	2	u	20×32	1	15	2,8	13:3,6,6 / 37:2,2,5,6 / 59:3,4,4,4	simple	12,8,0	39	77	open		
+560,586,603	1	u	28×52	1	36	3,5,24	37:4,4,7,21 / 41:2,3,4,7,20 / 53:5,5,11,15 / 97:2,3,31	simple	0,0,0			open		
+560,586,604	1	u	28×44	1	33	4,28	31:7,8,18 / 41:2,31	simple	24,0,0	77		open		
+560,586,607	1	u	28×44	1	33	4,28	31:7,8,18 / 41:2,31	simple	24,0,0	77		open		
+560,586,608	1	u	28×52	1	36	3,5,24	37:4,4,7,21 / 41:2,3,4,7,20 / 53:5,5,11,15 / 97:2,3,31	simple	0,0,0			open		
+560,586,612	1	u	16×28	1	14	3,3,5	23:6,8 / 47:1,1,12	simple	14,22,2	45	91	open after three further guard factors removed (regconf)		
+560,586,613	1	u	32×56	1	29	3,23	17:4,6,19 / 23:3,26	simple	0,48,0	81		excluded over Q_2		
+560,586,614	1	u	1×2	1	0				0,4,0	1		excluded over Q_2		
+560,586,614	2	u	2×4	1	0				0,4,2	1	3	excluded over Q_2		
+560,586,614	3	u	26×48	1	22	4,16	23:3,3,16 / 29:3,19 / 43:22	simple	14,34,2	67	135	excluded over Q_2		
+560,586,615	1	u	16×28	1	13	11	23:6,7 / 41:4,9	simple	8,24,0	41	81	open		
+560,586,615	2	u	16×28	1	14	8	13:14	simple	0,24,0	39	77	open		
+560,588,601	1	u	14×24	1	15	15	11:15	simple	12,0,0	35	69	open		
+560,588,601	2	u	14×24	1	16	11	13:5,11 / 17:2,7,7	simple	12,0,0	37	73	open		
+560,588,605	1	u	14×24	1	15	15	11:15	simple	12,0,0	35	69	open		
+560,588,605	2	u	14×24	1	16	11	13:5,11 / 17:2,7,7	simple	12,0,0	37	73	open		
+560,588,610	1	u	40×64	1	35	11,23	23:3,7,25 / 31:5,30	simple	24,0,0	81		open		
+560,589,610	1	u	40×72	1	59	8,9,37	43:5,10,13,31 / 127:16,43	simple				open		
+560,601,603	1	u	8×16	1	3	2	29:3	simple	12,0,0	11	11	excluded by collision including exceptional fibres		
+560,601,603	2	u	20×40	1	17	6,9	19:5,6,6 / 23:3,14	simple	20,0,0	43		open		
+560,601,604	1	u	8×12	1	3	2	29:3	simple	12,0,0	11	11	excluded by collision including exceptional fibres		
+560,601,604	2	u	20×32	1	17	6,9	19:5,6,6 / 23:3,14	simple	20,0,0	43		open		
+560,601,607	1	u	8×12	1	3	2	29:3	simple	12,0,0	11	11	excluded by collision including exceptional fibres		
+560,601,607	2	u	20×32	1	17	6,9	19:5,6,6 / 23:3,14	simple	20,0,0	43		open		
+560,601,608	1	u	8×16	1	3	2	29:3	simple	12,0,0	11	11	excluded by collision including exceptional fibres		
+560,601,608	2	u	20×40	1	17	6,9	19:5,6,6 / 23:3,14	simple	20,0,0	43		open		
+560,601,614	1	u	1×2	1	0				0,4,0	1		excluded by real sign		
+560,601,614	2	u	2×4	1	0				0,4,2	1	3	excluded by Fermat		
+560,601,614	3	u	12×24	1	5	4	41:5	simple	8,20,2	23	47	open		
+560,601,614	4	u	12×24	1	5	5	11:5	simple	8,20,2	23	47	open		
+560,601,615	1	u	1×2	1	0				0,4,0	1		excluded by real sign		
+560,601,615	2	u	2×2	1	0				0,4,2	1	3	excluded by Fermat		
+560,601,615	3	u	12×22	1	5	5	11:5	simple	8,20,2	23	47	open		
+560,601,615	4	u	12×22	1	5	4	41:5	simple	8,20,2	23	47	open		
+560,603,610	1	u	1×2	8	0							excluded (Lean RankZeroExclusions.mirror_line)		
+560,603,610	2	u	10×16	1	9	6	17:3,6 / 29:9	simple	0,0,0			open		
+560,603,610	3	u	10×20	1	3	2	13:3	simple	16,4,0	15	29	open		
+560,603,610	4	u	12×20	1	11	2,8	31:11	simple	0,4,0	23	45	open		
+560,604,610	1	u	1×1	8	0							excluded (Lean RankZeroExclusions.mirror_line)		
+560,604,610	2	u	10×16	1	9	6	17:3,6 / 29:9	simple	0,0,0			open		
+560,604,610	3	u	10×16	1	3	2	13:3	simple	16,4,0	15	29	open		
+560,604,610	4	u	12×20	1	11	2,8	31:11	simple	0,4,0	23	45	open		
+560,610,613	1	L	6×16	1	2			exact:1+1				excluded by rank 0; ranks 0 and 1		
+560,610,613	1	u	12×20	1	8	4	71:1,1,6	exact:1+1+6				excluded by genus-2 quotient		
+560,610,613	2	L	14×48	1	12	11	71:12	simple				open		
+560,610,613	2	u	28×52	1	30	3,6,6,11	59:1,1,4,6,7,11 (base 1,1,4,6) / 83:4,4,6,8,8 (base 4,8)	exact:12+18				open		
+560,610,614	1	u	10×16	1	3	2	29:3	simple	12,0,0	11	11	excluded by collision including exceptional fibres		
+560,610,614	2	u	30×56	1	25	3,20	13:25	simple	20,0,0	59		open		
+580,596,612	1	signed sqrt(L), V	2×2	4	0							zero edge		
+580,596,612	2	signed sqrt(L), V	4×3	1	1							excluded by elliptic rank 0		
+580,596,612	3	signed sqrt(L), V	22×14	1	11		13:5,6 / 29:11	simple				open		
+580,596,613	1	signed sqrt(L), V	2×2	4	0							zero edge		
+580,596,613	2	signed sqrt(L), V	4×3	1	1							excluded by elliptic rank 0		
+580,596,613	3	signed sqrt(L), V	18×14	1	11		13:5,6 / 29:11	simple				open		
+565,580,613	1	L, normalized spoke	64×88	1	54		23:3,3,5,43 / 43:14,14,26	simple				open; characteristic-zero integral projection	6,46	1
+565,582,615	1	L, normalized spoke	56×88	1	44		19:7,37 / 53:9,9,26	simple				open; exact characteristic-zero divisor	10,33	1
+565,610,613	1	L, normalized spoke	20×28	1	3		29:3	simple				excluded by common fifth and exact projection intersection	none retained	1
+565,610,613	2	L, normalized spoke	64×100	1	26		37:26	simple				open; exact characteristic-zero divisor	22	1
+581,601,613	1	L, normalized spoke	1×2	16	0							zero edge (exact rational parametrization)		1
+581,601,613	2	L, normalized spoke	20×32	1	5		43:5	simple				open	none retained	1
+581,601,613	3	L, normalized spoke	20×32	1	2+2 over Q(sqrt(-2))							excluded by imaginary norm and monic spoke eliminant	4	2
+581,601,613	4	L, normalized spoke	24×40	1	7		47:7	simple				open	3	1
+581,601,614	1	L, normalized spoke	1×2	16	0							zero edge (exact rational parametrization)		1
+581,601,614	2	L, normalized spoke	8×16	1	2			simple				excluded by rank-one Chabauty at 7	2	1
+581,601,614	3	L, normalized spoke	40×84	1	14		29:14	simple				open	8	1
+581,601,615	1	L, normalized spoke	1×2	16	0							zero edge (exact rational parametrization)		1
+581,601,615	2	L, normalized spoke	2×4	1	0							excluded by real sign		1
+581,601,615	3	L, normalized spoke	2×4	1	0							excluded (Lean RankZeroExclusions.mirror_second)		1
+581,601,615	4	L, normalized spoke	4×6	1	0							excluded by Fermat	none retained	1
+581,601,615	5	L, normalized spoke	24×46	1	6		37:6	simple				open	5	1
+581,601,615	6	L, normalized spoke	32×62	1	8		17:3,5 / 59:2,6	simple				open	7	1
+581,602,613	1	L, normalized spoke	1×2	16	0							zero edge (exact rational parametrization)		1
+581,602,613	2	L, normalized spoke	16×32	1	5		43:5	simple				open	none retained	1
+581,602,613	3	L, normalized spoke	20×32	1	2+2 over Q(sqrt(-2))							excluded by imaginary norm and monic spoke eliminant	4	2
+581,602,613	4	L, normalized spoke	24×40	1	7		47:7	simple				open	3	1
+581,602,614	1	L, normalized spoke	1×2	16	0							zero edge (exact rational parametrization)		1
+581,602,614	2	L, normalized spoke	2×4	1	0							excluded by real sign		1
+581,602,614	3	L, normalized spoke	2×4	1	0							excluded (Lean RankZeroExclusions.mirror_second)		1
+581,602,614	4	L, normalized spoke	4×6	1	0							excluded by Fermat	none retained	1
+581,602,614	5	L, normalized spoke	24×46	1	6		37:6	simple				open	5	1
+581,602,614	6	L, normalized spoke	32×62	1	8		17:3,5 / 59:2,6	simple				open	7	1
+581,602,615	1	L, normalized spoke	1×2	16	0							zero edge (exact rational parametrization)		1
+581,602,615	2	L, normalized spoke	8×16	1	2			simple				excluded by rank-one Chabauty at 7	2	1
+581,602,615	3	L, normalized spoke	40×84	1	14		29:14	simple				open	8	1

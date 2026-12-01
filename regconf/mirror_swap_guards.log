@@ -1,0 +1,23 @@
+580_596_612_paired 2 2 last degrees [2, 4] gcd degree 2
+580_596_612_paired 4 3 last degrees [2, 4] gcd degree 1
+last representative zero False
+guards {'W=1': False, 'W=L': True, 'W=V': False, 'W=L/V': False, 'W^2=L': False, 'zero/colliding V': False, 'zero/colliding U': False, 'zero pair radicand': False}
+580_596_612_paired 22 14 last degrees [2, 4] gcd degree 1
+last representative zero False
+guards {'W=1': False, 'W=L': False, 'W=V': False, 'W=L/V': False, 'W^2=L': False, 'zero/colliding V': False, 'zero/colliding U': False, 'zero pair radicand': False}
+cross-edge zero guards False False
+580_596_613_paired 2 2 last degrees [2, 4] gcd degree 2
+580_596_613_paired 4 3 last degrees [2, 4] gcd degree 1
+last representative zero False
+guards {'W=1': True, 'W=L': False, 'W=V': False, 'W=L/V': False, 'W^2=L': False, 'zero/colliding V': False, 'zero/colliding U': False, 'zero pair radicand': False}
+580_596_613_paired 18 14 last degrees [2, 4] gcd degree 1
+last representative zero False
+guards {'W=1': False, 'W=L': False, 'W=V': False, 'W=L/V': False, 'W^2=L': False, 'zero/colliding V': False, 'zero/colliding U': False, 'zero pair radicand': False}
+cross-edge zero guards False False
+560_610_613_swap 6 16 last degrees [2, 4] gcd degree 1
+last representative zero False
+guards {'W=1': False, 'W=L': False, 'W=V': False, 'W=L/V': True, 'W^2=L': False, 'zero/colliding V': False, 'zero/colliding U': False, 'zero pair radicand': False}
+560_610_613_swap 14 48 last degrees [2, 4] gcd degree 1
+last representative zero False
+guards {'W=1': False, 'W=L': False, 'W=V': False, 'W=L/V': False, 'W^2=L': False, 'zero/colliding V': False, 'zero/colliding U': False, 'zero pair radicand': False}
+cross-edge zero guards False False

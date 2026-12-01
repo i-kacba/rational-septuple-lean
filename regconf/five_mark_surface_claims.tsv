@@ -1,0 +1,23 @@
+row	claimed_by	status
+560,561,576,600,602	regconf	reported
+560,561,578,601,613	regconf	reported
+560,561,600,601,602	regconf	reported
+560,561,600,601,609	regconf	reported
+560,561,601,602,607	regconf	reported
+560,561,601,606,612	regconf	reported
+560,567,574,595,612	regconf	reported
+560,567,574,603,615	regconf	reported
+560,567,591,599,607	regconf	reported
+560,567,591,600,609	regconf	reported
+560,567,595,599,607	regconf	reported
+560,598,602,607,613	refl	analysed: >= 3 Q-components locally soluble everywhere; all product pencils g>=2; exact classification open
+560,598,599,603,609	refl	analysed: >= 2 Q-components locally soluble everywhere; all product pencils g>=2; exact classification open
+560,579,598,611,614	refl	analysed: >= 2 Q-components locally soluble everywhere; all product pencils g>=2; exact classification open
+560,579,598,602,612	refl	analysed: >= 4 Q-components locally soluble everywhere; all product pencils g>=2; exact classification open
+560,579,598,599,614	refl	analysed: >= 2 Q-components locally soluble everywhere; all product pencils g>=2; exact classification open
+560,567,606,607,613	refl	analysed: >= 2 Q-components locally soluble everywhere; all product pencils g>=2; exact classification open
+560,567,599,607,609	refl	analysed: >= 2 Q-components locally soluble everywhere; all product pencils g>=2; exact classification open
+560,567,599,605,615	refl	analysed: >= 1 Q-components locally soluble everywhere; all product pencils g>=2; exact classification open
+560,567,599,600,609	refl	analysed: >= 2 Q-components locally soluble everywhere; all product pencils g>=2; exact classification open
+560,567,595,607,613	refl	analysed: >= 2 Q-components locally soluble everywhere; all product pencils g>=2; exact classification open
+560,567,595,600,609	refl	analysed: >= 2 Q-components locally soluble everywhere; all product pencils g>=2; exact classification open

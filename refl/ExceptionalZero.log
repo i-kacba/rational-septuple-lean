@@ -1,0 +1,30 @@
+/lean/Septuple/TorsionMidpoint.lean:948:6: warning: This simp argument is unused:
+  sqMean
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.mem_cons, List.not_mem_nil, or_false, forall_eq_or_imp, forall_eq, one_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/lean/Septuple/TorsionMidpoint.lean:965:47: warning: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.nodup_cons, List.mem_cons, not_or, List.not_mem_nil, not_false_eq_true, List.nodup_nil,
+    and_true] at hnd6
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/lean/Septuple/TorsionMidpoint.lean:1048:49: warning: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.nodup_cons, List.mem_cons, not_or, List.not_mem_nil, not_false_eq_true, List.nodup_nil,
+    and_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/tmp.J82W1BBx2f.lean:3:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+'ExceptionalZero.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalZero.reciprocal_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalZero.reciprocal_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+CHECK: OK

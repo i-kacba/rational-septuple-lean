@@ -1,0 +1,14 @@
+{"key": [0, 560, 562, 568, 617], "D": 0, "C": 0, "kinds": "P444Z", "excluded": null, "status": "complete", "dimension": -1, "degree": 0, "distinct": 0, "rational": [], "chart": "piezas-rational", "spare_eliminated": true, "seconds": 17.74}
+{"key": [0, 560, 562, 566, 619], "D": 0, "C": 0, "kinds": "P444Z", "excluded": null, "status": "partial", "rational": [], "chart": "piezas-rational", "spare_eliminated": true, "seconds": 20.345}
+{"key": [0, 560, 562, 568, 619], "D": 0, "C": 0, "kinds": "P444Z", "excluded": null, "status": "partial", "rational": [], "chart": "piezas-rational", "spare_eliminated": true, "seconds": 14.909}
+{"key": [0, 560, 562, 568, 618], "D": 0, "C": 0, "kinds": "P444Z", "excluded": null, "status": "partial", "rational": [], "chart": "piezas-rational", "spare_eliminated": true, "seconds": 18.52}
+{"key": [0, 560, 562, 577, 616], "D": 0, "C": 0, "kinds": "P444Z", "excluded": null, "status": "complete", "dimension": -1, "degree": 0, "distinct": 0, "rational": [], "chart": "piezas-rational", "spare_eliminated": true, "seconds": 13.359}
+{"key": [0, 560, 562, 576, 621], "D": 0, "C": 0, "kinds": "P444Z", "excluded": null, "status": "partial", "rational": [], "chart": "piezas-rational", "spare_eliminated": true, "seconds": 17.631}
+{"key": [0, 560, 562, 577, 619], "D": 0, "C": 0, "kinds": "P444Z", "excluded": null, "status": "partial", "rational": [], "chart": "piezas-rational", "spare_eliminated": true, "seconds": 14.618}
+{"key": [0, 560, 562, 577, 620], "D": 0, "C": 0, "kinds": "P444Z", "excluded": null, "status": "partial", "rational": [], "chart": "piezas-rational", "spare_eliminated": true, "seconds": 15.286}
+{"key": [0, 560, 562, 577, 621], "D": 0, "C": 0, "kinds": "P444Z", "excluded": null, "status": "partial", "rational": [], "chart": "piezas-rational", "spare_eliminated": true, "seconds": 14.332}
+{"key": [0, 560, 564, 567, 621], "D": 0, "C": 0, "kinds": "P444Z", "excluded": null, "status": "partial", "rational": [], "chart": "piezas-rational", "spare_eliminated": true, "seconds": 15.593}
+{"key": [0, 560, 564, 571, 621], "D": 0, "C": 0, "kinds": "P444Z", "excluded": null, "status": "partial", "rational": [], "chart": "piezas-rational", "spare_eliminated": true, "seconds": 16.447}
+{"key": [0, 560, 564, 573, 621], "D": 0, "C": 0, "kinds": "P444Z", "excluded": null, "status": "partial", "rational": [], "chart": "piezas-rational", "spare_eliminated": true, "seconds": 16.385}
+{"key": [0, 560, 565, 568, 616], "D": 0, "C": 0, "kinds": "P444Z", "excluded": null, "status": "complete", "dimension": -1, "degree": 0, "distinct": 0, "rational": [], "chart": "piezas-rational", "spare_eliminated": true, "seconds": 3.97}
+{"key": [0, 560, 564, 576, 621], "D": 0, "C": 0, "kinds": "P444Z", "excluded": null, "status": "partial", "rational": [], "chart": "piezas-rational", "spare_eliminated": true, "seconds": 16.437}

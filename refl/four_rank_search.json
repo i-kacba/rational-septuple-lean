@@ -1,0 +1,4766 @@
+{
+ "0,560,565,568": {
+  "genus": "19 (plane, certified dominated image)",
+  "upper": 2305057,
+  "axes": [
+   1,
+   3
+  ],
+  "degrees": [
+   2176,
+   1568,
+   2592,
+   1472,
+   1568,
+   1664,
+   1568
+  ],
+  "search": "H(r)<=1000000; every ordinary chart branch; 0 septuples; genus-3 eliminant 05430a07716dd210 excluded at every height",
+  "g": 19,
+  "how": "plane",
+  "factor": "0576dd6ad24b188f",
+  "degree_r": 14,
+  "all_quotients": [
+   [
+    19,
+    14,
+    "0576dd6ad24b188f",
+    "plane"
+   ]
+  ]
+ },
+ "0,560,565,574": {
+  "genus": "17 (plane, certified dominated image)",
+  "upper": 2700065,
+  "axes": [
+   3,
+   4
+  ],
+  "degrees": [
+   2240,
+   2144,
+   2016,
+   1536,
+   1760,
+   1792,
+   1760
+  ],
+  "search": "H(r)<=1000000; every ordinary chart branch; 0 septuples",
+  "g": 17,
+  "how": "plane",
+  "factor": "4f47e441703f8070",
+  "degree_r": 14,
+  "all_quotients": [
+   [
+    17,
+    14,
+    "4f47e441703f8070",
+    "plane"
+   ],
+   [
+    17,
+    14,
+    "fb0f5a836c40ce91",
+    "plane"
+   ]
+  ]
+ },
+ "0,560,565,579": {
+  "genus": "7 (plane, certified dominated image)",
+  "upper": 1592865,
+  "axes": [
+   3,
+   5
+  ],
+  "degrees": [
+   2208,
+   2016,
+   2592,
+   1312,
+   1376,
+   1216,
+   1376
+  ],
+  "search": "H(r)<=1000000; every ordinary chart branch; 0 septuples",
+  "g": 7,
+  "how": "plane",
+  "factor": "ecd317662722449c",
+  "degree_r": 8,
+  "all_quotients": [
+   [
+    7,
+    8,
+    "ecd317662722449c",
+    "plane"
+   ],
+   [
+    19,
+    12,
+    "74b3c64b546eaed7",
+    "plane"
+   ]
+  ]
+ },
+ "0,560,565,602": {
+  "genus": "7 (plane, certified dominated image)",
+  "upper": 2787545,
+  "axes": [
+   3,
+   4
+  ],
+  "degrees": [
+   2368,
+   1936,
+   2992,
+   1472,
+   1896,
+   2240,
+   1896
+  ],
+  "search": "H(r)<=1000000; every ordinary chart branch; 0 septuples",
+  "g": 7,
+  "how": "plane",
+  "factor": "ecd317662722449c",
+  "degree_r": 8,
+  "all_quotients": [
+   [
+    7,
+    8,
+    "ecd317662722449c",
+    "plane"
+   ],
+   [
+    19,
+    15,
+    "9b840d147f2328c6",
+    "plane"
+   ]
+  ]
+ },
+ "0,560,565,606": {
+  "genus": "17 (plane, certified dominated image)",
+  "upper": 2787545,
+  "axes": [
+   3,
+   4
+  ],
+  "degrees": [
+   2368,
+   2992,
+   1936,
+   1472,
+   1896,
+   2240,
+   1896
+  ],
+  "search": "H(r)<=1000000; every ordinary chart branch; 0 septuples",
+  "g": 17,
+  "how": "plane",
+  "factor": "efb77d95283e33c9",
+  "degree_r": 14,
+  "all_quotients": [
+   [
+    17,
+    14,
+    "efb77d95283e33c9",
+    "plane"
+   ],
+   [
+    18,
+    14,
+    "fc3b728851940d7a",
+    "plane"
+   ]
+  ]
+ },
+ "0,560,567,568": {
+  "genus": "coordinate-image genus <= 982081 (multihomogeneous bound only)",
+  "upper": 982081,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   1696,
+   1248,
+   3168,
+   1248,
+   992,
+   992,
+   1184
+  ],
+  "search": ""
+ },
+ "0,560,567,574": {
+  "genus": "coordinate-image genus <= 5956833 (multihomogeneous bound only)",
+  "upper": 5956833,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   3296,
+   3136,
+   3584,
+   2784,
+   2272,
+   2624,
+   2752
+  ],
+  "search": ""
+ },
+ "0,560,567,578": {
+  "genus": "coordinate-image genus <= 2399201 (multihomogeneous bound only)",
+  "upper": 2399201,
+  "axes": [
+   3,
+   5
+  ],
+  "degrees": [
+   2656,
+   2496,
+   4608,
+   1632,
+   1824,
+   1472,
+   1792
+  ],
+  "search": ""
+ },
+ "0,560,567,579": {
+  "genus": "15 (plane, certified dominated image)",
+  "upper": 982081,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   1696,
+   1248,
+   3168,
+   1248,
+   992,
+   992,
+   1184
+  ],
+  "search": "H(r)<=1000000; every ordinary chart branch; 0 septuples",
+  "g": 15,
+  "how": "plane",
+  "factor": "b5a769d2305d90b2",
+  "degree_r": 11,
+  "all_quotients": [
+   [
+    15,
+    11,
+    "b5a769d2305d90b2",
+    "plane"
+   ],
+   [
+    16,
+    11,
+    "2dfa2cfcb480e203",
+    "plane"
+   ]
+  ]
+ },
+ "0,560,567,602": {
+  "genus": "coordinate-image genus <= 4479345 (multihomogeneous bound only)",
+  "upper": 4479345,
+  "axes": [
+   3,
+   4
+  ],
+  "degrees": [
+   3184,
+   2528,
+   5760,
+   2224,
+   2016,
+   2704,
+   2464
+  ],
+  "search": ""
+ },
+ "0,560,567,606": {
+  "genus": "coordinate-image genus <= 7789617 (multihomogeneous bound only)",
+  "upper": 7789617,
+  "axes": [
+   3,
+   4
+  ],
+  "degrees": [
+   3760,
+   4224,
+   3936,
+   2800,
+   2784,
+   3264,
+   3232
+  ],
+  "search": ""
+ },
+ "0,560,578,601": {
+  "genus": "coordinate-image genus <= 3033953 (multihomogeneous bound only)",
+  "upper": 3033953,
+  "axes": [
+   3,
+   5
+  ],
+  "degrees": [
+   2896,
+   3072,
+   5248,
+   1680,
+   2256,
+   1808,
+   2352
+  ],
+  "search": ""
+ },
+ "0,560,579,598": {
+  "genus": "8 (plane, certified dominated image)",
+  "upper": 5909761,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   4224,
+   4032,
+   4608,
+   2944,
+   2432,
+   2432,
+   2752
+  ],
+  "search": "H(r)<=1000000; every ordinary chart branch; 0 septuples",
+  "g": 8,
+  "how": "plane",
+  "factor": "65a608ad556cdbb3",
+  "degree_r": 8,
+  "all_quotients": [
+   [
+    8,
+    8,
+    "65a608ad556cdbb3",
+    "plane"
+   ],
+   [
+    8,
+    8,
+    "f171287e02099178",
+    "plane"
+   ],
+   [
+    11,
+    10,
+    "ed7fed46dea49436",
+    "plane"
+   ],
+   [
+    12,
+    10,
+    "d69e816eb5f03490",
+    "plane"
+   ]
+  ]
+ },
+ "0,560,579,601": {
+  "genus": "coordinate-image genus <= 3441025 (multihomogeneous bound only)",
+  "upper": 3441025,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   2976,
+   3136,
+   5376,
+   2080,
+   1856,
+   1856,
+   2400
+  ],
+  "search": ""
+ },
+ "0,560,579,610": {
+  "genus": "14 (plane, certified dominated image)",
+  "upper": 5303809,
+  "axes": [
+   3,
+   4
+  ],
+  "degrees": [
+   5120,
+   3360,
+   3360,
+   2304,
+   2304,
+   2304,
+   2688
+  ],
+  "search": "H(r)<=1000000; every ordinary chart branch; 0 septuples",
+  "g": 14,
+  "how": "plane",
+  "factor": "203c012a8eb71794",
+  "degree_r": 10,
+  "all_quotients": [
+   [
+    14,
+    10,
+    "203c012a8eb71794",
+    "plane"
+   ]
+  ]
+ },
+ "0,560,601,602": {
+  "genus": "coordinate-image genus <= 5111953 (multihomogeneous bound only)",
+  "upper": 5111953,
+  "axes": [
+   3,
+   4
+  ],
+  "degrees": [
+   3736,
+   2944,
+   6784,
+   2168,
+   2360,
+   2584,
+   3392
+  ],
+  "search": ""
+ },
+ "0,560,601,604": {
+  "genus": "coordinate-image genus <= 5640561 (multihomogeneous bound only)",
+  "upper": 5640561,
+  "axes": [
+   3,
+   4
+  ],
+  "degrees": [
+   3776,
+   2976,
+   6912,
+   2368,
+   2384,
+   2384,
+   3456
+  ],
+  "search": ""
+ },
+ "0,560,601,606": {
+  "genus": "coordinate-image genus <= 7800545 (multihomogeneous bound only)",
+  "upper": 7800545,
+  "axes": [
+   3,
+   4
+  ],
+  "degrees": [
+   4952,
+   4256,
+   5248,
+   2616,
+   2984,
+   3208,
+   3776
+  ],
+  "search": ""
+ },
+ "0,560,601,608": {
+  "genus": "coordinate-image genus <= 8464705 (multihomogeneous bound only)",
+  "upper": 8464705,
+  "axes": [
+   3,
+   4
+  ],
+  "degrees": [
+   4992,
+   4288,
+   5376,
+   2816,
+   3008,
+   3008,
+   3840
+  ],
+  "search": ""
+ },
+ "0,564,565,572": {
+  "genus": "coordinate-image genus <= 872625 (multihomogeneous bound only)",
+  "upper": 872625,
+  "axes": [
+   3,
+   4
+  ],
+  "degrees": [
+   1680,
+   1344,
+   2880,
+   896,
+   976,
+   1152,
+   1200
+  ],
+  "search": ""
+ },
+ "0,564,565,599": {
+  "genus": "coordinate-image genus <= 1061361 (multihomogeneous bound only)",
+  "upper": 1061361,
+  "axes": [
+   3,
+   4
+  ],
+  "degrees": [
+   1808,
+   1344,
+   3840,
+   1072,
+   992,
+   1280,
+   1360
+  ],
+  "search": ""
+ },
+ "0,564,565,608": {
+  "genus": "coordinate-image genus <= 1881409 (multihomogeneous bound only)",
+  "upper": 1881409,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   2200,
+   2528,
+   2720,
+   1608,
+   1280,
+   1472,
+   1688
+  ],
+  "search": ""
+ },
+ "0,564,571,572": {
+  "genus": "coordinate-image genus <= 1259313 (multihomogeneous bound only)",
+  "upper": 1259313,
+  "axes": [
+   3,
+   5
+  ],
+  "degrees": [
+   1936,
+   2112,
+   2112,
+   1024,
+   1328,
+   1232,
+   1408
+  ],
+  "search": ""
+ },
+ "0,564,571,578": {
+  "genus": "6 (plane, certified dominated image)",
+  "upper": 1259313,
+  "axes": [
+   3,
+   5
+  ],
+  "degrees": [
+   1936,
+   2112,
+   2112,
+   1024,
+   1328,
+   1232,
+   1408
+  ],
+  "search": "H(r)<=1000000; every ordinary chart branch; 0 septuples; genus-3 eliminant ab94c62e27baeebc excluded at every height; genus-2 eliminant e51b15a343c67941 excluded at every height",
+  "g": 6,
+  "how": "plane",
+  "factor": "e85548686507a7a0",
+  "degree_r": 5,
+  "all_quotients": [
+   [
+    6,
+    5,
+    "e85548686507a7a0",
+    "plane"
+   ],
+   [
+    8,
+    6,
+    "d0f169646e77442c",
+    "plane"
+   ]
+  ]
+ },
+ "0,564,571,579": {
+  "genus": "4 (plane, certified dominated image)",
+  "upper": 2159745,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   2592,
+   2752,
+   3584,
+   1568,
+   1408,
+   1536,
+   1696
+  ],
+  "search": "H(r)<=1000000; every ordinary chart branch; 0 septuples",
+  "g": 4,
+  "how": "plane",
+  "factor": "7000ddf090b5d666",
+  "degree_r": 5,
+  "all_quotients": [
+   [
+    4,
+    5,
+    "7000ddf090b5d666",
+    "plane"
+   ],
+   [
+    4,
+    5,
+    "f639defd5381ccb8",
+    "plane"
+   ],
+   [
+    5,
+    5,
+    "b9a01899b4e65a90",
+    "plane"
+   ],
+   [
+    6,
+    5,
+    "0d9432296fd710ef",
+    "plane"
+   ]
+  ]
+ },
+ "0,564,571,599": {
+  "genus": "coordinate-image genus <= 6712257 (multihomogeneous bound only)",
+  "upper": 6712257,
+  "axes": [
+   3,
+   4
+  ],
+  "degrees": [
+   4032,
+   3712,
+   4352,
+   2560,
+   2624,
+   3072,
+   3136
+  ],
+  "search": ""
+ },
+ "0,564,571,602": {
+  "genus": "15 (plane, certified dominated image)",
+  "upper": 2855881,
+  "axes": [
+   3,
+   4
+  ],
+  "degrees": [
+   2488,
+   2240,
+   4992,
+   1632,
+   1752,
+   2600,
+   2400
+  ],
+  "search": "H(r)<=1000000; every ordinary chart branch; 0 septuples; genus-zero eliminant has no ordinary rational lifts at any height",
+  "g": 15,
+  "how": "plane",
+  "factor": "308598e0c7f2dcb1",
+  "degree_r": 11,
+  "all_quotients": [
+   [
+    15,
+    11,
+    "308598e0c7f2dcb1",
+    "plane"
+   ],
+   [
+    16,
+    13,
+    "cc72c85e724112e6",
+    "plane"
+   ]
+  ]
+ },
+ "0,564,571,603": {
+  "genus": "4 (plane, certified dominated image)",
+  "upper": 3935857,
+  "axes": [
+   3,
+   5
+  ],
+  "degrees": [
+   3120,
+   2720,
+   4992,
+   1824,
+   2640,
+   2160,
+   2400
+  ],
+  "search": "H(r)<=1000000; every ordinary chart branch; 0 septuples; genus-zero eliminant has no ordinary rational lifts at any height",
+  "g": 4,
+  "how": "plane",
+  "factor": "7000ddf090b5d666",
+  "degree_r": 5,
+  "all_quotients": [
+   [
+    4,
+    5,
+    "7000ddf090b5d666",
+    "plane"
+   ],
+   [
+    4,
+    5,
+    "f639defd5381ccb8",
+    "plane"
+   ],
+   [
+    7,
+    8,
+    "54c3bd7f041bd7ab",
+    "plane"
+   ],
+   [
+    11,
+    9,
+    "cf591132d26f5cc0",
+    "plane"
+   ]
+  ]
+ },
+ "0,564,571,604": {
+  "genus": "6 (plane, certified dominated image)",
+  "upper": 4583233,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   3216,
+   2816,
+   5120,
+   2368,
+   2048,
+   2240,
+   2480
+  ],
+  "search": "H(r)<=1000000; every ordinary chart branch; 0 septuples; genus-2 eliminant e51b15a343c67941 excluded at every height",
+  "g": 6,
+  "how": "plane",
+  "factor": "e85548686507a7a0",
+  "degree_r": 5,
+  "all_quotients": [
+   [
+    6,
+    5,
+    "e85548686507a7a0",
+    "plane"
+   ],
+   [
+    10,
+    8,
+    "e5214fba5802551d",
+    "plane"
+   ],
+   [
+    12,
+    10,
+    "c5c00dd2d2aa0e5d",
+    "plane"
+   ]
+  ]
+ },
+ "0,564,571,606": {
+  "genus": "4 (plane, certified dominated image)",
+  "upper": 3935857,
+  "axes": [
+   3,
+   4
+  ],
+  "degrees": [
+   3120,
+   4992,
+   2720,
+   1824,
+   2160,
+   2640,
+   2400
+  ],
+  "search": "H(r)<=1000000; every ordinary chart branch; 0 septuples",
+  "g": 4,
+  "how": "plane",
+  "factor": "f639defd5381ccb8",
+  "degree_r": 5,
+  "all_quotients": [
+   [
+    4,
+    5,
+    "f639defd5381ccb8",
+    "plane"
+   ],
+   [
+    6,
+    5,
+    "0d9432296fd710ef",
+    "plane"
+   ],
+   [
+    12,
+    10,
+    "7651f8d4fb106403",
+    "plane"
+   ],
+   [
+    14,
+    10,
+    "8e5e2da42a8caba5",
+    "plane"
+   ]
+  ]
+ },
+ "0,564,571,607": {
+  "genus": "15 (plane, certified dominated image)",
+  "upper": 2855881,
+  "axes": [
+   3,
+   5
+  ],
+  "degrees": [
+   2488,
+   4992,
+   2240,
+   1632,
+   2600,
+   1752,
+   2400
+  ],
+  "search": "H(r)<=1000000; every ordinary chart branch; 0 septuples; genus-zero eliminant has no ordinary rational lifts at any height",
+  "g": 15,
+  "how": "plane",
+  "factor": "ceccab605ad6071d",
+  "degree_r": 12,
+  "all_quotients": [
+   [
+    15,
+    12,
+    "ceccab605ad6071d",
+    "plane"
+   ],
+   [
+    19,
+    12,
+    "93c785f9eba62314",
+    "plane"
+   ]
+  ]
+ },
+ "0,564,571,608": {
+  "genus": "7 (plane, certified dominated image)",
+  "upper": 4583233,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   3216,
+   5120,
+   2816,
+   2368,
+   2240,
+   2048,
+   2480
+  ],
+  "search": "H(r)<=1000000; every ordinary chart branch; 0 septuples; genus-2 eliminant d584edec4f04c046 excluded at every height",
+  "g": 7,
+  "how": "plane",
+  "factor": "c910d5716e40b38f",
+  "degree_r": 5,
+  "all_quotients": [
+   [
+    7,
+    5,
+    "c910d5716e40b38f",
+    "plane"
+   ],
+   [
+    11,
+    10,
+    "787b575d50fde290",
+    "plane"
+   ],
+   [
+    16,
+    10,
+    "e885cf111a3b651f",
+    "plane"
+   ]
+  ]
+ },
+ "0,564,578,596": {
+  "genus": "coordinate-image genus <= 2587489 (multihomogeneous bound only)",
+  "upper": 2587489,
+  "axes": [
+   3,
+   5
+  ],
+  "degrees": [
+   2848,
+   2688,
+   5376,
+   1472,
+   1952,
+   1760,
+   1920
+  ],
+  "search": ""
+ },
+ "0,564,578,605": {
+  "genus": "4 (plane, certified dominated image)",
+  "upper": 2761473,
+  "axes": [
+   3,
+   5
+  ],
+  "degrees": [
+   2800,
+   3968,
+   3392,
+   1600,
+   1936,
+   1728,
+   2192
+  ],
+  "search": "H(r)<=1000000; every ordinary chart branch; 0 septuples",
+  "g": 4,
+  "how": "plane",
+  "factor": "c464a3e04661f446",
+  "degree_r": 5,
+  "all_quotients": [
+   [
+    4,
+    5,
+    "c464a3e04661f446",
+    "plane"
+   ],
+   [
+    6,
+    5,
+    "2ad6bc833bb82520",
+    "plane"
+   ],
+   [
+    8,
+    7,
+    "e154c6fa12730e7c",
+    "plane"
+   ],
+   [
+    11,
+    7,
+    "83763bda8b1ed72a",
+    "plane"
+   ]
+  ]
+ },
+ "0,564,596,602": {
+  "genus": "coordinate-image genus <= 3305161 (multihomogeneous bound only)",
+  "upper": 3305161,
+  "axes": [
+   3,
+   4
+  ],
+  "degrees": [
+   2632,
+   2240,
+   6816,
+   1760,
+   1880,
+   2936,
+   2624
+  ],
+  "search": ""
+ },
+ "0,564,596,604": {
+  "genus": "coordinate-image genus <= 5586305 (multihomogeneous bound only)",
+  "upper": 5586305,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   3504,
+   2816,
+   7040,
+   2704,
+   2240,
+   2496,
+   2736
+  ],
+  "search": ""
+ },
+ "0,564,596,606": {
+  "genus": "coordinate-image genus <= 8492337 (multihomogeneous bound only)",
+  "upper": 8492337,
+  "axes": [
+   3,
+   4
+  ],
+  "degrees": [
+   4464,
+   4992,
+   4576,
+   2752,
+   3088,
+   3776,
+   3584
+  ],
+  "search": ""
+ },
+ "0,564,596,608": {
+  "genus": "coordinate-image genus <= 10438337 (multihomogeneous bound only)",
+  "upper": 10438337,
+  "axes": [
+   3,
+   4
+  ],
+  "degrees": [
+   4848,
+   5120,
+   4800,
+   3264,
+   3200,
+   3264,
+   3696
+  ],
+  "search": ""
+ },
+ "0,564,601,607": {
+  "genus": "coordinate-image genus <= 3403125 (multihomogeneous bound only)",
+  "upper": 3403125,
+  "axes": [
+   3,
+   4
+  ],
+  "degrees": [
+   2812,
+   2456,
+   6272,
+   1816,
+   1876,
+   2368,
+   2852
+  ],
+  "search": ""
+ },
+ "0,564,603,605": {
+  "genus": "4 (plane, certified dominated image)",
+  "upper": 4872369,
+  "axes": [
+   3,
+   5
+  ],
+  "degrees": [
+   3592,
+   2992,
+   6272,
+   2032,
+   2616,
+   2400,
+   2520
+  ],
+  "search": "H(r)<=1000000; every ordinary chart branch; 0 septuples; genus-zero eliminant has no ordinary rational lifts at any height",
+  "g": 4,
+  "how": "plane",
+  "factor": "b611a1ddb6992c9a",
+  "degree_r": 5,
+  "all_quotients": [
+   [
+    4,
+    5,
+    "b611a1ddb6992c9a",
+    "plane"
+   ],
+   [
+    7,
+    10,
+    "6367142fba559595",
+    "plane"
+   ],
+   [
+    8,
+    7,
+    "a7d6d00d42197803",
+    "plane"
+   ],
+   [
+    13,
+    12,
+    "03a445912c5e404d",
+    "plane"
+   ]
+  ]
+ },
+ "0,564,605,607": {
+  "genus": "12 (plane, certified dominated image)",
+  "upper": 4952473,
+  "axes": [
+   3,
+   4
+  ],
+  "degrees": [
+   3720,
+   5888,
+   3216,
+   2144,
+   2312,
+   2336,
+   3264
+  ],
+  "search": "H(r)<=1000000; every ordinary chart branch; 0 septuples; genus-zero eliminant has no ordinary rational lifts at any height",
+  "g": 12,
+  "how": "plane",
+  "factor": "47e1f1fff9b02e28",
+  "degree_r": 10,
+  "all_quotients": [
+   [
+    12,
+    10,
+    "47e1f1fff9b02e28",
+    "plane"
+   ],
+   [
+    13,
+    10,
+    "d7663016006af268",
+    "plane"
+   ]
+  ]
+ },
+ "0,564,607,610": {
+  "genus": "coordinate-image genus <= 5013625 (multihomogeneous bound only)",
+  "upper": 5013625,
+  "axes": [
+   3,
+   5
+  ],
+  "degrees": [
+   5272,
+   4480,
+   3552,
+   2112,
+   2600,
+   2376,
+   2592
+  ],
+  "search": ""
+ },
+ "0,565,566,573": {
+  "genus": "coordinate-image genus <= 872625 (multihomogeneous bound only)",
+  "upper": 872625,
+  "axes": [
+   3,
+   5
+  ],
+  "degrees": [
+   1680,
+   1344,
+   2880,
+   976,
+   1200,
+   896,
+   1152
+  ],
+  "search": ""
+ },
+ "0,565,566,595": {
+  "genus": "coordinate-image genus <= 1061361 (multihomogeneous bound only)",
+  "upper": 1061361,
+  "axes": [
+   3,
+   5
+  ],
+  "degrees": [
+   1808,
+   1344,
+   3840,
+   992,
+   1360,
+   1072,
+   1280
+  ],
+  "search": ""
+ },
+ "0,565,566,608": {
+  "genus": "coordinate-image genus <= 1881409 (multihomogeneous bound only)",
+  "upper": 1881409,
+  "axes": [
+   5,
+   6
+  ],
+  "degrees": [
+   2200,
+   2528,
+   2720,
+   1608,
+   1688,
+   1280,
+   1472
+  ],
+  "search": ""
+ },
+ "0,565,568,572": {
+  "genus": "coordinate-image genus <= 3207681 (multihomogeneous bound only)",
+  "upper": 3207681,
+  "axes": [
+   3,
+   6
+  ],
+  "degrees": [
+   2816,
+   2176,
+   4352,
+   1792,
+   1984,
+   1984,
+   1792
+  ],
+  "search": ""
+ },
+ "0,565,568,595": {
+  "genus": "coordinate-image genus <= 3932289 (multihomogeneous bound only)",
+  "upper": 3932289,
+  "axes": [
+   3,
+   4
+  ],
+  "degrees": [
+   3072,
+   2176,
+   5888,
+   1984,
+   1984,
+   2176,
+   2176
+  ],
+  "search": ""
+ },
+ "0,565,568,596": {
+  "genus": "coordinate-image genus <= 5909761 (multihomogeneous bound only)",
+  "upper": 5909761,
+  "axes": [
+   3,
+   5
+  ],
+  "degrees": [
+   3584,
+   2816,
+   5888,
+   2432,
+   2816,
+   2432,
+   2816
+  ],
+  "search": ""
+ },
+ "0,565,568,605": {
+  "genus": "coordinate-image genus <= 5909761 (multihomogeneous bound only)",
+  "upper": 5909761,
+  "axes": [
+   3,
+   4
+  ],
+  "degrees": [
+   3392,
+   3200,
+   4640,
+   2432,
+   2432,
+   2432,
+   2816
+  ],
+  "search": ""
+ },
+ "0,565,572,576": {
+  "genus": "coordinate-image genus <= 872625 (multihomogeneous bound only)",
+  "upper": 872625,
+  "axes": [
+   3,
+   5
+  ],
+  "degrees": [
+   1680,
+   1344,
+   2880,
+   896,
+   1152,
+   976,
+   1200
+  ],
+  "search": ""
+ },
+ "0,565,572,595": {
+  "genus": "coordinate-image genus <= 6610881 (multihomogeneous bound only)",
+  "upper": 6610881,
+  "axes": [
+   3,
+   5
+  ],
+  "degrees": [
+   3968,
+   3648,
+   4224,
+   2272,
+   3104,
+   2912,
+   3040
+  ],
+  "search": ""
+ },
+ "0,565,572,604": {
+  "genus": "coordinate-image genus <= 4583233 (multihomogeneous bound only)",
+  "upper": 4583233,
+  "axes": [
+   5,
+   6
+  ],
+  "degrees": [
+   3216,
+   2816,
+   5120,
+   2368,
+   2480,
+   2048,
+   2240
+  ],
+  "search": ""
+ },
+ "0,565,574,576": {
+  "genus": "4 (plane, certified dominated image)",
+  "upper": 982081,
+  "axes": [
+   3,
+   5
+  ],
+  "degrees": [
+   1728,
+   1376,
+   2976,
+   992,
+   1056,
+   992,
+   1216
+  ],
+  "search": "H(r)<=1000000; every ordinary chart branch; 0 septuples; genus-one eliminant 6f89a274c2c3a59e, rank 1, 202 group points, 0 ordinary lifts; generic guard and all exceptional intersections exclude ordinary septuples on this factor",
+  "g": 4,
+  "how": "plane",
+  "factor": "a22b008ed5f9bfbb",
+  "degree_r": 5,
+  "all_quotients": [
+   [
+    4,
+    5,
+    "a22b008ed5f9bfbb",
+    "plane"
+   ],
+   [
+    6,
+    6,
+    "47281ed9e3f2414a",
+    "plane"
+   ],
+   [
+    8,
+    6,
+    "897006cabc3016eb",
+    "plane"
+   ],
+   [
+    10,
+    7,
+    "46036276afa61899",
+    "plane"
+   ]
+  ]
+ },
+ "0,565,574,595": {
+  "genus": "coordinate-image genus <= 7215873 (multihomogeneous bound only)",
+  "upper": 7215873,
+  "axes": [
+   3,
+   4
+  ],
+  "degrees": [
+   4224,
+   3712,
+   4352,
+   2624,
+   2752,
+   2944,
+   3072
+  ],
+  "search": ""
+ },
+ "0,565,574,596": {
+  "genus": "coordinate-image genus <= 7924225 (multihomogeneous bound only)",
+  "upper": 7924225,
+  "axes": [
+   3,
+   5
+  ],
+  "degrees": [
+   4352,
+   4352,
+   4352,
+   2816,
+   3200,
+   2816,
+   3200
+  ],
+  "search": ""
+ },
+ "0,565,574,601": {
+  "genus": "coordinate-image genus <= 4870849 (multihomogeneous bound only)",
+  "upper": 4870849,
+  "axes": [
+   3,
+   4
+  ],
+  "degrees": [
+   3408,
+   2976,
+   5120,
+   2208,
+   2208,
+   2208,
+   2816
+  ],
+  "search": ""
+ },
+ "0,565,574,602": {
+  "genus": "3 (diagonal quotient, certified dominated image)",
+  "upper": 4447105,
+  "axes": [
+   3,
+   4
+  ],
+  "degrees": [
+   3200,
+   2784,
+   5120,
+   2016,
+   2208,
+   2688,
+   2208
+  ],
+  "search": "H(r)<=1000000; every ordinary chart branch; 0 septuples; genus-one eliminant 509edd797d784c06, rank 1, 101 group points, 0 ordinary lifts; generic guard and all exceptional intersections exclude ordinary septuples on this factor; genus-3 eliminant d35c3171c83fa446 excluded at every height",
+  "g": 3,
+  "how": "diagonal quotient",
+  "factor": "c3249e79461916cc",
+  "degree_r": 10,
+  "all_quotients": [
+   [
+    3,
+    10,
+    "c3249e79461916cc",
+    "diagonal quotient"
+   ],
+   [
+    4,
+    5,
+    "016f48f9e0e1aeab",
+    "plane"
+   ],
+   [
+    5,
+    10,
+    "c3249e79461916cc",
+    "plane"
+   ],
+   [
+    6,
+    6,
+    "f0f8b32beef1f14d",
+    "plane"
+   ],
+   [
+    8,
+    10,
+    "e2d7edee409f952b",
+    "plane"
+   ],
+   [
+    10,
+    11,
+    "97c6b2d6060dfecd",
+    "plane"
+   ],
+   [
+    13,
+    11,
+    "048b6a12bf888bb8",
+    "plane"
+   ]
+  ]
+ },
+ "0,565,574,610": {
+  "genus": "coordinate-image genus <= 5303809 (multihomogeneous bound only)",
+  "upper": 5303809,
+  "axes": [
+   3,
+   4
+  ],
+  "degrees": [
+   5184,
+   3360,
+   3360,
+   2304,
+   2304,
+   2304,
+   2688
+  ],
+  "search": ""
+ },
+ "0,565,576,600": {
+  "genus": "coordinate-image genus <= 1061361 (multihomogeneous bound only)",
+  "upper": 1061361,
+  "axes": [
+   3,
+   5
+  ],
+  "degrees": [
+   1808,
+   1344,
+   3840,
+   1072,
+   1280,
+   992,
+   1360
+  ],
+  "search": ""
+ },
+ "0,565,576,606": {
+  "genus": "6 (plane, certified dominated image)",
+  "upper": 1881409,
+  "axes": [
+   3,
+   4
+  ],
+  "degrees": [
+   2200,
+   2528,
+   2720,
+   1280,
+   1472,
+   1608,
+   1688
+  ],
+  "search": "H(r)<=1000000; every ordinary chart branch; 0 septuples; genus-one eliminant 6f89a274c2c3a59e, rank 1, 202 group points, 0 ordinary lifts; generic guard and all exceptional intersections exclude ordinary septuples on this factor; genus-one eliminant 9db593c7866e869c, rank 2, 1089 group points, 0 ordinary lifts; generic guard and all exceptional intersections exclude ordinary septuples on this factor",
+  "g": 6,
+  "how": "plane",
+  "factor": "bbf240f47ad7cacd",
+  "degree_r": 5,
+  "all_quotients": [
+   [
+    6,
+    5,
+    "bbf240f47ad7cacd",
+    "plane"
+   ],
+   [
+    11,
+    9,
+    "1b40975be3664050",
+    "plane"
+   ],
+   [
+    14,
+    11,
+    "63be8335827f2e13",
+    "plane"
+   ]
+  ]
+ },
+ "0,565,576,607": {
+  "genus": "4 (plane, certified dominated image)",
+  "upper": 1535121,
+  "axes": [
+   3,
+   5
+  ],
+  "degrees": [
+   2032,
+   2368,
+   2592,
+   1240,
+   1840,
+   1240,
+   1648
+  ],
+  "search": "H(r)<=1000000; every ordinary chart branch; 0 septuples; genus-one eliminant 6f89a274c2c3a59e, rank 1, 202 group points, 0 ordinary lifts; generic guard and all exceptional intersections exclude ordinary septuples on this factor",
+  "g": 4,
+  "how": "plane",
+  "factor": "a22b008ed5f9bfbb",
+  "degree_r": 5,
+  "all_quotients": [
+   [
+    4,
+    5,
+    "a22b008ed5f9bfbb",
+    "plane"
+   ],
+   [
+    6,
+    6,
+    "47281ed9e3f2414a",
+    "plane"
+   ],
+   [
+    7,
+    9,
+    "ec85af9782d49bb2",
+    "plane"
+   ],
+   [
+    10,
+    9,
+    "0d1d263770e3a829",
+    "plane"
+   ]
+  ]
+ },
+ "0,565,576,608": {
+  "genus": "coordinate-image genus <= 1881409 (multihomogeneous bound only)",
+  "upper": 1881409,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   2200,
+   2528,
+   2720,
+   1608,
+   1472,
+   1280,
+   1688
+  ],
+  "search": ""
+ },
+ "0,565,577,595": {
+  "genus": "coordinate-image genus <= 2587489 (multihomogeneous bound only)",
+  "upper": 2587489,
+  "axes": [
+   3,
+   4
+  ],
+  "degrees": [
+   2848,
+   2688,
+   5376,
+   1472,
+   1760,
+   1952,
+   1920
+  ],
+  "search": ""
+ },
+ "0,565,577,600": {
+  "genus": "coordinate-image genus <= 2863809 (multihomogeneous bound only)",
+  "upper": 2863809,
+  "axes": [
+   3,
+   6
+  ],
+  "degrees": [
+   2912,
+   2752,
+   5504,
+   1600,
+   1952,
+   1824,
+   1792
+  ],
+  "search": ""
+ },
+ "0,565,577,605": {
+  "genus": "4 (plane, certified dominated image)",
+  "upper": 2761473,
+  "axes": [
+   3,
+   4
+  ],
+  "degrees": [
+   2800,
+   3968,
+   3392,
+   1600,
+   1728,
+   1936,
+   2192
+  ],
+  "search": "H(r)<=1000000; every ordinary chart branch; 0 septuples",
+  "g": 4,
+  "how": "plane",
+  "factor": "16092af65ddd4e27",
+  "degree_r": 5,
+  "all_quotients": [
+   [
+    4,
+    5,
+    "16092af65ddd4e27",
+    "plane"
+   ],
+   [
+    4,
+    5,
+    "6e1a145c3f553035",
+    "plane"
+   ],
+   [
+    5,
+    8,
+    "6b911b0aa392c14f",
+    "plane"
+   ],
+   [
+    8,
+    9,
+    "1434a725a8936d06",
+    "plane"
+   ],
+   [
+    8,
+    9,
+    "87b019850bc9d369",
+    "plane"
+   ],
+   [
+    13,
+    9,
+    "fc3d66584bd85435",
+    "plane"
+   ]
+  ]
+ },
+ "0,565,577,606": {
+  "genus": "coordinate-image genus <= 3191297 (multihomogeneous bound only)",
+  "upper": 3191297,
+  "axes": [
+   3,
+   4
+  ],
+  "degrees": [
+   3072,
+   3968,
+   3296,
+   1664,
+   1920,
+   2304,
+   1920
+  ],
+  "search": ""
+ },
+ "0,565,595,602": {
+  "genus": "coordinate-image genus <= 6757785 (multihomogeneous bound only)",
+  "upper": 6757785,
+  "axes": [
+   3,
+   4
+  ],
+  "degrees": [
+   3864,
+   3136,
+   6816,
+   2368,
+   2856,
+   3264,
+   3328
+  ],
+  "search": ""
+ },
+ "0,565,595,603": {
+  "genus": "coordinate-image genus <= 3305161 (multihomogeneous bound only)",
+  "upper": 3305161,
+  "axes": [
+   3,
+   5
+  ],
+  "degrees": [
+   2632,
+   2240,
+   6816,
+   1760,
+   2936,
+   1880,
+   2624
+  ],
+  "search": ""
+ },
+ "0,565,595,604": {
+  "genus": "coordinate-image genus <= 5586305 (multihomogeneous bound only)",
+  "upper": 5586305,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   3504,
+   2816,
+   7040,
+   2704,
+   2496,
+   2240,
+   2736
+  ],
+  "search": ""
+ },
+ "0,565,595,606": {
+  "genus": "coordinate-image genus <= 9185345 (multihomogeneous bound only)",
+  "upper": 9185345,
+  "axes": [
+   3,
+   4
+  ],
+  "degrees": [
+   4568,
+   4992,
+   4768,
+   2816,
+   3264,
+   3648,
+   3712
+  ],
+  "search": ""
+ },
+ "0,565,595,607": {
+  "genus": "7 (plane, certified dominated image)",
+  "upper": 8492337,
+  "axes": [
+   3,
+   5
+  ],
+  "degrees": [
+   4464,
+   4992,
+   4576,
+   2752,
+   3776,
+   3088,
+   3584
+  ],
+  "search": "H(r)<=1000000; every ordinary chart branch; 0 septuples",
+  "g": 7,
+  "how": "plane",
+  "factor": "dbc50eea957a9f86",
+  "degree_r": 9,
+  "all_quotients": [
+   [
+    7,
+    9,
+    "dbc50eea957a9f86",
+    "plane"
+   ],
+   [
+    9,
+    9,
+    "6a298965b7d05c40",
+    "plane"
+   ],
+   [
+    9,
+    10,
+    "14755a33e6f4a8a7",
+    "plane"
+   ],
+   [
+    10,
+    9,
+    "d44cbc343f585192",
+    "plane"
+   ],
+   [
+    12,
+    9,
+    "18304421dea383fb",
+    "plane"
+   ],
+   [
+    13,
+    9,
+    "3168223ef926dcec",
+    "plane"
+   ]
+  ]
+ },
+ "0,565,595,608": {
+  "genus": "coordinate-image genus <= 10438337 (multihomogeneous bound only)",
+  "upper": 10438337,
+  "axes": [
+   3,
+   5
+  ],
+  "degrees": [
+   4848,
+   5120,
+   4800,
+   3264,
+   3264,
+   3200,
+   3696
+  ],
+  "search": ""
+ },
+ "0,565,596,602": {
+  "genus": "coordinate-image genus <= 6843265 (multihomogeneous bound only)",
+  "upper": 6843265,
+  "axes": [
+   3,
+   5
+  ],
+  "degrees": [
+   4352,
+   3456,
+   6912,
+   2432,
+   3328,
+   2816,
+   3328
+  ],
+  "search": ""
+ },
+ "0,565,596,606": {
+  "genus": "coordinate-image genus <= 9005185 (multihomogeneous bound only)",
+  "upper": 9005185,
+  "axes": [
+   3,
+   5
+  ],
+  "degrees": [
+   5120,
+   4992,
+   4736,
+   2816,
+   3712,
+   3200,
+   3712
+  ],
+  "search": ""
+ },
+ "0,565,597,601": {
+  "genus": "coordinate-image genus <= 5241625 (multihomogeneous bound only)",
+  "upper": 5241625,
+  "axes": [
+   3,
+   5
+  ],
+  "degrees": [
+   3608,
+   2944,
+   6912,
+   2208,
+   2624,
+   2376,
+   3392
+  ],
+  "search": ""
+ },
+ "0,565,597,605": {
+  "genus": "coordinate-image genus <= 8492337 (multihomogeneous bound only)",
+  "upper": 8492337,
+  "axes": [
+   3,
+   5
+  ],
+  "degrees": [
+   4464,
+   4992,
+   4576,
+   2752,
+   3584,
+   3088,
+   3776
+  ],
+  "search": ""
+ },
+ "0,565,601,607": {
+  "genus": "7 (plane, certified dominated image)",
+  "upper": 4713241,
+  "axes": [
+   3,
+   5
+  ],
+  "degrees": [
+   3712,
+   3128,
+   6144,
+   2172,
+   2464,
+   2172,
+   3200
+  ],
+  "search": "H(r)<=1000000; every ordinary chart branch; 0 septuples",
+  "g": 7,
+  "how": "plane",
+  "factor": "98c35f7a34f70685",
+  "degree_r": 9,
+  "all_quotients": [
+   [
+    7,
+    9,
+    "98c35f7a34f70685",
+    "plane"
+   ],
+   [
+    9,
+    9,
+    "63244a5571eaeaf0",
+    "plane"
+   ],
+   [
+    12,
+    11,
+    "5ca16e6e7313d616",
+    "plane"
+   ],
+   [
+    14,
+    11,
+    "b906f027b146c7db",
+    "plane"
+   ]
+  ]
+ },
+ "0,565,601,608": {
+  "genus": "coordinate-image genus <= 4948861 (multihomogeneous bound only)",
+  "upper": 4948861,
+  "axes": [
+   3,
+   5
+  ],
+  "degrees": [
+   3732,
+   3144,
+   6272,
+   2268,
+   2368,
+   2184,
+   3264
+  ],
+  "search": ""
+ },
+ "0,565,602,607": {
+  "genus": "coordinate-image genus <= 4872369 (multihomogeneous bound only)",
+  "upper": 4872369,
+  "axes": [
+   3,
+   6
+  ],
+  "degrees": [
+   3592,
+   2992,
+   6272,
+   2032,
+   2520,
+   2616,
+   2400
+  ],
+  "search": ""
+ },
+ "0,565,602,608": {
+  "genus": "coordinate-image genus <= 5153721 (multihomogeneous bound only)",
+  "upper": 5153721,
+  "axes": [
+   3,
+   4
+  ],
+  "degrees": [
+   3632,
+   3024,
+   6400,
+   2128,
+   2424,
+   2640,
+   2424
+  ],
+  "search": ""
+ },
+ "0,565,605,607": {
+  "genus": "1 (reciprocal quotient, certified dominated image)",
+  "upper": 4490161,
+  "axes": [
+   3,
+   5
+  ],
+  "degrees": [
+   3680,
+   5760,
+   3184,
+   2120,
+   2528,
+   2120,
+   3200
+  ],
+  "search": "H(r)<=1000000; every ordinary chart branch; 0 septuples; rank-zero quotient excludes ordinary rational points on the reciprocal component; 18 rational points on its smooth projective model, all boundary; diagonal elliptic quotient rank 1, 147 group points, 9 split fibres",
+  "g": 1,
+  "how": "reciprocal quotient",
+  "factor": "a14f69d834d85649",
+  "degree_r": 3,
+  "all_quotients": [
+   [
+    1,
+    3,
+    "a14f69d834d85649",
+    "reciprocal quotient"
+   ],
+   [
+    1,
+    6,
+    "a14f69d834d85649",
+    "diagonal quotient"
+   ],
+   [
+    2,
+    6,
+    "a14f69d834d85649",
+    "pair-swap quotient"
+   ],
+   [
+    4,
+    6,
+    "a14f69d834d85649",
+    "plane"
+   ],
+   [
+    4,
+    7,
+    "4304196d06aca65a",
+    "pair-swap quotient"
+   ],
+   [
+    6,
+    7,
+    "5f28a83cada8d967",
+    "plane"
+   ],
+   [
+    6,
+    7,
+    "c1a385f0fb23beaf",
+    "plane"
+   ],
+   [
+    8,
+    7,
+    "4304196d06aca65a",
+    "plane"
+   ]
+  ]
+ },
+ "0,565,605,608": {
+  "genus": "12 (plane, certified dominated image)",
+  "upper": 4952473,
+  "axes": [
+   3,
+   5
+  ],
+  "degrees": [
+   3720,
+   5888,
+   3216,
+   2312,
+   2336,
+   2144,
+   3264
+  ],
+  "search": "H(r)<=1000000; every ordinary chart branch; 0 septuples; genus-3 eliminant 42fa696955a09f57 excluded at every height",
+  "g": 12,
+  "how": "plane",
+  "factor": "a98b67d2aa935e3d",
+  "degree_r": 7,
+  "all_quotients": [
+   [
+    12,
+    7,
+    "a98b67d2aa935e3d",
+    "plane"
+   ],
+   [
+    13,
+    10,
+    "f5298d6624a438ef",
+    "plane"
+   ]
+  ]
+ },
+ "0,565,606,608": {
+  "genus": "coordinate-image genus <= 5890185 (multihomogeneous bound only)",
+  "upper": 5890185,
+  "axes": [
+   3,
+   4
+  ],
+  "degrees": [
+   3952,
+   6016,
+   3408,
+   2416,
+   2440,
+   2816,
+   2440
+  ],
+  "search": ""
+ },
+ "0,565,606,610": {
+  "genus": "coordinate-image genus <= 5013625 (multihomogeneous bound only)",
+  "upper": 5013625,
+  "axes": [
+   3,
+   4
+  ],
+  "degrees": [
+   5272,
+   4480,
+   3552,
+   2112,
+   2376,
+   2600,
+   2592
+  ],
+  "search": ""
+ },
+ "0,565,606,612": {
+  "genus": "coordinate-image genus <= 5013625 (multihomogeneous bound only)",
+  "upper": 5013625,
+  "axes": [
+   3,
+   6
+  ],
+  "degrees": [
+   5272,
+   4480,
+   3552,
+   2112,
+   2592,
+   2600,
+   2376
+  ],
+  "search": ""
+ },
+ "0,576,595,603": {
+  "genus": "coordinate-image genus <= 3678465 (multihomogeneous bound only)",
+  "upper": 3678465,
+  "axes": [
+   3,
+   5
+  ],
+  "degrees": [
+   3152,
+   3456,
+   6272,
+   1856,
+   2352,
+   1984,
+   2480
+  ],
+  "search": ""
+ },
+ "0,576,596,600": {
+  "genus": "coordinate-image genus <= 6100657 (multihomogeneous bound only)",
+  "upper": 6100657,
+  "axes": [
+   3,
+   5
+  ],
+  "degrees": [
+   4592,
+   4544,
+   5376,
+   2544,
+   3040,
+   2400,
+   3472
+  ],
+  "search": ""
+ },
+ "0,576,596,602": {
+  "genus": "coordinate-image genus <= 3678465 (multihomogeneous bound only)",
+  "upper": 3678465,
+  "axes": [
+   3,
+   4
+  ],
+  "degrees": [
+   3152,
+   3456,
+   6272,
+   1856,
+   1984,
+   2352,
+   2480
+  ],
+  "search": ""
+ },
+ "0,576,600,603": {
+  "genus": "coordinate-image genus <= 5287425 (multihomogeneous bound only)",
+  "upper": 5287425,
+  "axes": [
+   3,
+   5
+  ],
+  "degrees": [
+   3864,
+   4032,
+   6272,
+   2432,
+   2880,
+   2176,
+   2624
+  ],
+  "search": ""
+ },
+ "0,576,601,607": {
+  "genus": "coordinate-image genus <= 3682561 (multihomogeneous bound only)",
+  "upper": 3682561,
+  "axes": [
+   3,
+   5
+  ],
+  "degrees": [
+   3456,
+   3488,
+   4864,
+   1920,
+   2104,
+   1920,
+   2688
+  ],
+  "search": ""
+ },
+ "0,576,602,607": {
+  "genus": "coordinate-image genus <= 3121265 (multihomogeneous bound only)",
+  "upper": 3121265,
+  "axes": [
+   3,
+   4
+  ],
+  "degrees": [
+   3160,
+   3712,
+   4992,
+   1736,
+   1800,
+   2152,
+   2104
+  ],
+  "search": ""
+ },
+ "0,595,601,603": {
+  "genus": "coordinate-image genus <= 8847645 (multihomogeneous bound only)",
+  "upper": 8847645,
+  "axes": [
+   3,
+   4
+  ],
+  "degrees": [
+   4796,
+   3832,
+   8088,
+   2856,
+   3100,
+   3328,
+   3904
+  ],
+  "search": ""
+ },
+ "0,595,601,607": {
+  "genus": "coordinate-image genus <= 11120685 (multihomogeneous bound only)",
+  "upper": 11120685,
+  "axes": [
+   3,
+   4
+  ],
+  "degrees": [
+   6316,
+   5400,
+   6272,
+   3216,
+   3460,
+   3712,
+   4288
+  ],
+  "search": ""
+ },
+ "0,596,601,604": {
+  "genus": "coordinate-image genus <= 8847645 (multihomogeneous bound only)",
+  "upper": 8847645,
+  "axes": [
+   3,
+   5
+  ],
+  "degrees": [
+   4796,
+   3832,
+   8088,
+   3100,
+   3328,
+   2856,
+   3904
+  ],
+  "search": ""
+ },
+ "0,596,601,608": {
+  "genus": "coordinate-image genus <= 11120685 (multihomogeneous bound only)",
+  "upper": 11120685,
+  "axes": [
+   3,
+   5
+  ],
+  "degrees": [
+   6316,
+   5400,
+   6272,
+   3460,
+   3712,
+   3216,
+   4288
+  ],
+  "search": ""
+ },
+ "0,601,602,607": {
+  "genus": "coordinate-image genus <= 5965945 (multihomogeneous bound only)",
+  "upper": 5965945,
+  "axes": [
+   3,
+   4
+  ],
+  "degrees": [
+   4372,
+   3600,
+   7296,
+   2396,
+   2492,
+   2580,
+   3264
+  ],
+  "search": ""
+ },
+ "0,601,603,606": {
+  "genus": "coordinate-image genus <= 5965945 (multihomogeneous bound only)",
+  "upper": 5965945,
+  "axes": [
+   3,
+   5
+  ],
+  "degrees": [
+   4372,
+   3600,
+   7296,
+   2396,
+   2580,
+   2492,
+   3264
+  ],
+  "search": ""
+ },
+ "0,601,607,611": {
+  "genus": "coordinate-image genus <= 5089693 (multihomogeneous bound only)",
+  "upper": 5089693,
+  "axes": [
+   3,
+   4
+  ],
+  "degrees": [
+   6332,
+   3752,
+   5248,
+   2192,
+   2324,
+   2376,
+   2596
+  ],
+  "search": ""
+ },
+ "315,560,567,568": {
+  "genus": "coordinate-image genus <= 1889601 (multihomogeneous bound only)",
+  "upper": 1889601,
+  "axes": [
+   1,
+   4
+  ],
+  "degrees": [
+   2112,
+   1344,
+   2048,
+   3328,
+   1408,
+   1408,
+   1760
+  ],
+  "search": ""
+ },
+ "315,560,567,574": {
+  "genus": "coordinate-image genus <= 6460945 (multihomogeneous bound only)",
+  "upper": 6460945,
+  "axes": [
+   1,
+   4
+  ],
+  "degrees": [
+   3664,
+   2768,
+   2768,
+   4800,
+   2336,
+   2944,
+   2944
+  ],
+  "search": ""
+ },
+ "315,560,567,579": {
+  "genus": "coordinate-image genus <= 1889601 (multihomogeneous bound only)",
+  "upper": 1889601,
+  "axes": [
+   1,
+   4
+  ],
+  "degrees": [
+   2112,
+   1344,
+   2048,
+   3328,
+   1408,
+   1408,
+   1760
+  ],
+  "search": ""
+ },
+ "315,560,567,599": {
+  "genus": "coordinate-image genus <= 8055825 (multihomogeneous bound only)",
+  "upper": 8055825,
+  "axes": [
+   1,
+   4
+  ],
+  "degrees": [
+   4088,
+   2776,
+   3416,
+   5696,
+   2904,
+   3976,
+   3648
+  ],
+  "search": ""
+ },
+ "315,560,567,606": {
+  "genus": "coordinate-image genus <= 15330337 (multihomogeneous bound only)",
+  "upper": 15330337,
+  "axes": [
+   2,
+   4
+  ],
+  "degrees": [
+   4760,
+   4416,
+   4088,
+   4088,
+   3752,
+   4672,
+   4496
+  ],
+  "search": ""
+ },
+ "315,560,579,610": {
+  "genus": "coordinate-image genus <= 7969329 (multihomogeneous bound only)",
+  "upper": 7969329,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   6288,
+   3120,
+   3120,
+   3120,
+   2824,
+   2824,
+   4096
+  ],
+  "search": ""
+ },
+ "315,560,598,599": {
+  "genus": "coordinate-image genus <= 10569001 (multihomogeneous bound only)",
+  "upper": 10569001,
+  "axes": [
+   1,
+   2
+  ],
+  "degrees": [
+   4772,
+   3252,
+   3252,
+   6976,
+   3440,
+   3812,
+   5532
+  ],
+  "search": ""
+ },
+ "315,560,598,602": {
+  "genus": "coordinate-image genus <= 16593029 (multihomogeneous bound only)",
+  "upper": 16593029,
+  "axes": [
+   1,
+   4
+  ],
+  "degrees": [
+   6388,
+   3908,
+   4548,
+   5696,
+   4248,
+   4620,
+   5708
+  ],
+  "search": ""
+ },
+ "315,561,562,566": {
+  "genus": "coordinate-image genus <= 2069697 (multihomogeneous bound only)",
+  "upper": 2069697,
+  "axes": [
+   1,
+   4
+  ],
+  "degrees": [
+   2240,
+   1408,
+   1600,
+   3392,
+   1472,
+   1824,
+   1856
+  ],
+  "search": ""
+ },
+ "315,561,562,577": {
+  "genus": "coordinate-image genus <= 2047617 (multihomogeneous bound only)",
+  "upper": 2047617,
+  "axes": [
+   1,
+   4
+  ],
+  "degrees": [
+   2232,
+   1592,
+   1592,
+   3304,
+   1288,
+   1808,
+   1832
+  ],
+  "search": ""
+ },
+ "315,561,562,597": {
+  "genus": "coordinate-image genus <= 2556801 (multihomogeneous bound only)",
+  "upper": 2556801,
+  "axes": [
+   1,
+   2
+  ],
+  "degrees": [
+   2488,
+   1600,
+   1600,
+   4256,
+   1656,
+   2064,
+   2152
+  ],
+  "search": ""
+ },
+ "315,561,565,568": {
+  "genus": "coordinate-image genus <= 2069697 (multihomogeneous bound only)",
+  "upper": 2069697,
+  "axes": [
+   1,
+   4
+  ],
+  "degrees": [
+   2240,
+   1408,
+   1600,
+   3392,
+   1472,
+   1856,
+   1824
+  ],
+  "search": ""
+ },
+ "315,561,565,572": {
+  "genus": "coordinate-image genus <= 10751841 (multihomogeneous bound only)",
+  "upper": 10751841,
+  "axes": [
+   1,
+   2
+  ],
+  "degrees": [
+   4160,
+   3280,
+   3280,
+   3776,
+   3616,
+   3776,
+   3776
+  ],
+  "search": ""
+ },
+ "315,561,565,574": {
+  "genus": "coordinate-image genus <= 2069697 (multihomogeneous bound only)",
+  "upper": 2069697,
+  "axes": [
+   1,
+   4
+  ],
+  "degrees": [
+   2240,
+   1408,
+   1600,
+   3392,
+   1472,
+   1856,
+   1824
+  ],
+  "search": ""
+ },
+ "315,561,565,575": {
+  "genus": "coordinate-image genus <= 6507537 (multihomogeneous bound only)",
+  "upper": 6507537,
+  "axes": [
+   2,
+   5
+  ],
+  "degrees": [
+   3696,
+   2816,
+   2560,
+   4736,
+   2992,
+   2544,
+   2976
+  ],
+  "search": ""
+ },
+ "315,561,565,597": {
+  "genus": "coordinate-image genus <= 12850401 (multihomogeneous bound only)",
+  "upper": 12850401,
+  "axes": [
+   1,
+   2
+  ],
+  "degrees": [
+   5104,
+   3280,
+   3920,
+   4672,
+   4176,
+   4336,
+   4448
+  ],
+  "search": ""
+ },
+ "315,561,567,577": {
+  "genus": "coordinate-image genus <= 2047617 (multihomogeneous bound only)",
+  "upper": 2047617,
+  "axes": [
+   1,
+   4
+  ],
+  "degrees": [
+   2232,
+   1592,
+   1592,
+   3304,
+   1288,
+   1808,
+   1832
+  ],
+  "search": ""
+ },
+ "315,561,567,578": {
+  "genus": "coordinate-image genus <= 2391913 (multihomogeneous bound only)",
+  "upper": 2391913,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   2344,
+   1648,
+   1648,
+   3440,
+   1512,
+   1584,
+   1880
+  ],
+  "search": ""
+ },
+ "315,561,567,597": {
+  "genus": "coordinate-image genus <= 2556801 (multihomogeneous bound only)",
+  "upper": 2556801,
+  "axes": [
+   1,
+   2
+  ],
+  "degrees": [
+   2488,
+   1600,
+   1600,
+   4256,
+   1656,
+   2064,
+   2152
+  ],
+  "search": ""
+ },
+ "315,561,567,602": {
+  "genus": "coordinate-image genus <= 3458421 (multihomogeneous bound only)",
+  "upper": 3458421,
+  "axes": [
+   1,
+   4
+  ],
+  "degrees": [
+   2752,
+   1932,
+   3060,
+   2796,
+   1792,
+   2912,
+   2488
+  ],
+  "search": ""
+ },
+ "315,561,567,603": {
+  "genus": "coordinate-image genus <= 4619057 (multihomogeneous bound only)",
+  "upper": 4619057,
+  "axes": [
+   1,
+   5
+  ],
+  "degrees": [
+   3040,
+   2064,
+   3312,
+   2960,
+   2464,
+   2240,
+   2624
+  ],
+  "search": ""
+ },
+ "315,561,567,606": {
+  "genus": "coordinate-image genus <= 3458421 (multihomogeneous bound only)",
+  "upper": 3458421,
+  "axes": [
+   2,
+   4
+  ],
+  "degrees": [
+   2752,
+   3060,
+   1932,
+   2796,
+   1792,
+   2912,
+   2488
+  ],
+  "search": ""
+ },
+ "315,561,567,607": {
+  "genus": "coordinate-image genus <= 4619057 (multihomogeneous bound only)",
+  "upper": 4619057,
+  "axes": [
+   2,
+   5
+  ],
+  "degrees": [
+   3040,
+   3312,
+   2064,
+   2960,
+   2464,
+   2240,
+   2624
+  ],
+  "search": ""
+ },
+ "315,561,569,576": {
+  "genus": "coordinate-image genus <= 6264945 (multihomogeneous bound only)",
+  "upper": 6264945,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   3664,
+   2528,
+   3296,
+   4352,
+   2512,
+   2496,
+   2928
+  ],
+  "search": ""
+ },
+ "315,561,569,596": {
+  "genus": "coordinate-image genus <= 7408305 (multihomogeneous bound only)",
+  "upper": 7408305,
+  "axes": [
+   1,
+   5
+  ],
+  "degrees": [
+   4176,
+   2560,
+   3200,
+   5888,
+   3344,
+   2896,
+   3328
+  ],
+  "search": ""
+ },
+ "315,561,569,601": {
+  "genus": "coordinate-image genus <= 7830305 (multihomogeneous bound only)",
+  "upper": 7830305,
+  "axes": [
+   1,
+   5
+  ],
+  "degrees": [
+   4040,
+   2736,
+   5248,
+   4016,
+   3048,
+   2864,
+   3896
+  ],
+  "search": ""
+ },
+ "315,561,569,605": {
+  "genus": "coordinate-image genus <= 13329657 (multihomogeneous bound only)",
+  "upper": 13329657,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   4632,
+   4096,
+   3984,
+   4944,
+   3640,
+   3664,
+   4416
+  ],
+  "search": ""
+ },
+ "315,561,569,607": {
+  "genus": "coordinate-image genus <= 13068225 (multihomogeneous bound only)",
+  "upper": 13068225,
+  "axes": [
+   5,
+   6
+  ],
+  "degrees": [
+   4608,
+   4096,
+   4032,
+   4928,
+   4480,
+   3616,
+   3616
+  ],
+  "search": ""
+ },
+ "315,561,576,577": {
+  "genus": "coordinate-image genus <= 2505681 (multihomogeneous bound only)",
+  "upper": 2505681,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   2504,
+   2216,
+   2216,
+   2552,
+   1432,
+   1752,
+   2096
+  ],
+  "search": ""
+ },
+ "315,561,576,578": {
+  "genus": "coordinate-image genus <= 2505681 (multihomogeneous bound only)",
+  "upper": 2505681,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   2504,
+   2216,
+   2216,
+   2552,
+   1432,
+   1752,
+   2096
+  ],
+  "search": ""
+ },
+ "315,561,576,579": {
+  "genus": "coordinate-image genus <= 2505681 (multihomogeneous bound only)",
+  "upper": 2505681,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   2504,
+   2216,
+   2216,
+   2552,
+   1432,
+   1752,
+   2096
+  ],
+  "search": ""
+ },
+ "315,561,576,597": {
+  "genus": "coordinate-image genus <= 13832929 (multihomogeneous bound only)",
+  "upper": 13832929,
+  "axes": [
+   1,
+   4
+  ],
+  "degrees": [
+   5152,
+   3968,
+   3968,
+   4608,
+   3488,
+   4352,
+   4480
+  ],
+  "search": ""
+ },
+ "315,561,576,599": {
+  "genus": "coordinate-image genus <= 5982081 (multihomogeneous bound only)",
+  "upper": 5982081,
+  "axes": [
+   1,
+   4
+  ],
+  "degrees": [
+   3260,
+   2668,
+   2668,
+   5312,
+   2244,
+   3796,
+   3632
+  ],
+  "search": ""
+ },
+ "315,561,576,600": {
+  "genus": "coordinate-image genus <= 11067905 (multihomogeneous bound only)",
+  "upper": 11067905,
+  "axes": [
+   1,
+   5
+  ],
+  "degrees": [
+   4304,
+   3360,
+   3360,
+   5504,
+   3504,
+   3296,
+   3856
+  ],
+  "search": ""
+ },
+ "315,561,576,602": {
+  "genus": "coordinate-image genus <= 7976977 (multihomogeneous bound only)",
+  "upper": 7976977,
+  "axes": [
+   3,
+   4
+  ],
+  "degrees": [
+   4056,
+   3384,
+   5440,
+   3128,
+   2552,
+   3944,
+   3616
+  ],
+  "search": ""
+ },
+ "315,561,576,603": {
+  "genus": "coordinate-image genus <= 10013505 (multihomogeneous bound only)",
+  "upper": 10013505,
+  "axes": [
+   3,
+   5
+  ],
+  "degrees": [
+   4224,
+   3616,
+   5632,
+   3296,
+   3456,
+   3040,
+   3808
+  ],
+  "search": ""
+ },
+ "315,561,578,579": {
+  "genus": "coordinate-image genus <= 3106873 (multihomogeneous bound only)",
+  "upper": 3106873,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   2688,
+   2272,
+   2272,
+   2688,
+   1728,
+   1800,
+   1800
+  ],
+  "search": ""
+ },
+ "315,561,578,581": {
+  "genus": "coordinate-image genus <= 7032641 (multihomogeneous bound only)",
+  "upper": 7032641,
+  "axes": [
+   1,
+   5
+  ],
+  "degrees": [
+   5424,
+   2784,
+   2784,
+   3200,
+   3120,
+   2528,
+   3120
+  ],
+  "search": ""
+ },
+ "315,561,578,583": {
+  "genus": "coordinate-image genus <= 1764797 (multihomogeneous bound only)",
+  "upper": 1764797,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   2036,
+   1396,
+   1396,
+   3076,
+   1292,
+   1368,
+   1880
+  ],
+  "search": ""
+ },
+ "315,561,578,586": {
+  "genus": "coordinate-image genus <= 6225025 (multihomogeneous bound only)",
+  "upper": 6225025,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   5440,
+   2944,
+   3792,
+   2944,
+   2496,
+   2496,
+   3040
+  ],
+  "search": ""
+ },
+ "315,561,578,596": {
+  "genus": "coordinate-image genus <= 14911953 (multihomogeneous bound only)",
+  "upper": 14911953,
+  "axes": [
+   1,
+   5
+  ],
+  "degrees": [
+   5424,
+   3968,
+   3968,
+   4608,
+   4208,
+   3760,
+   4352
+  ],
+  "search": ""
+ },
+ "315,561,578,598": {
+  "genus": "coordinate-image genus <= 7570173 (multihomogeneous bound only)",
+  "upper": 7570173,
+  "axes": [
+   1,
+   4
+  ],
+  "degrees": [
+   3524,
+   2848,
+   2848,
+   5504,
+   2660,
+   3216,
+   4012
+  ],
+  "search": ""
+ },
+ "315,561,578,600": {
+  "genus": "coordinate-image genus <= 10233601 (multihomogeneous bound only)",
+  "upper": 10233601,
+  "axes": [
+   5,
+   6
+  ],
+  "degrees": [
+   4288,
+   3296,
+   3296,
+   5504,
+   4160,
+   3200,
+   3200
+  ],
+  "search": ""
+ },
+ "315,561,578,601": {
+  "genus": "coordinate-image genus <= 9496425 (multihomogeneous bound only)",
+  "upper": 9496425,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   4232,
+   3504,
+   5632,
+   3248,
+   3176,
+   2992,
+   4088
+  ],
+  "search": ""
+ },
+ "315,561,578,603": {
+  "genus": "coordinate-image genus <= 10751841 (multihomogeneous bound only)",
+  "upper": 10751841,
+  "axes": [
+   5,
+   6
+  ],
+  "degrees": [
+   4576,
+   3520,
+   5632,
+   3552,
+   4480,
+   3280,
+   3280
+  ],
+  "search": ""
+ },
+ "315,561,578,610": {
+  "genus": "coordinate-image genus <= 7969329 (multihomogeneous bound only)",
+  "upper": 7969329,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   6216,
+   3120,
+   3120,
+   3120,
+   2824,
+   2824,
+   4096
+  ],
+  "search": ""
+ },
+ "315,561,578,612": {
+  "genus": "coordinate-image genus <= 7969329 (multihomogeneous bound only)",
+  "upper": 7969329,
+  "axes": [
+   5,
+   6
+  ],
+  "degrees": [
+   6128,
+   3120,
+   3120,
+   3120,
+   4096,
+   2824,
+   2824
+  ],
+  "search": ""
+ },
+ "315,561,579,596": {
+  "genus": "coordinate-image genus <= 7771185 (multihomogeneous bound only)",
+  "upper": 7771185,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   4224,
+   3248,
+   3248,
+   5824,
+   2656,
+   2928,
+   3344
+  ],
+  "search": ""
+ },
+ "315,561,596,597": {
+  "genus": "coordinate-image genus <= 14922769 (multihomogeneous bound only)",
+  "upper": 14922769,
+  "axes": [
+   1,
+   2
+  ],
+  "degrees": [
+   6016,
+   3864,
+   3864,
+   5952,
+   4816,
+   4728,
+   5544
+  ],
+  "search": ""
+ },
+ "315,561,596,599": {
+  "genus": "coordinate-image genus <= 7134241 (multihomogeneous bound only)",
+  "upper": 7134241,
+  "axes": [
+   1,
+   2
+  ],
+  "degrees": [
+   3548,
+   2672,
+   2672,
+   7168,
+   2748,
+   4468,
+   4080
+  ],
+  "search": ""
+ },
+ "315,561,596,600": {
+  "genus": "coordinate-image genus <= 12047841 (multihomogeneous bound only)",
+  "upper": 12047841,
+  "axes": [
+   1,
+   2
+  ],
+  "degrees": [
+   4984,
+   3472,
+   3472,
+   7168,
+   4968,
+   3928,
+   5136
+  ],
+  "search": ""
+ },
+ "315,561,596,602": {
+  "genus": "coordinate-image genus <= 17385577 (multihomogeneous bound only)",
+  "upper": 17385577,
+  "axes": [
+   1,
+   4
+  ],
+  "degrees": [
+   5784,
+   4064,
+   5632,
+   4896,
+   4280,
+   5824,
+   5168
+  ],
+  "search": ""
+ },
+ "315,561,596,603": {
+  "genus": "coordinate-image genus <= 18610497 (multihomogeneous bound only)",
+  "upper": 18610497,
+  "axes": [
+   1,
+   5
+  ],
+  "degrees": [
+   5792,
+   4112,
+   5632,
+   4976,
+   5632,
+   4528,
+   5760
+  ],
+  "search": ""
+ },
+ "315,561,598,602": {
+  "genus": "coordinate-image genus <= 7025183 (multihomogeneous bound only)",
+  "upper": 7025183,
+  "axes": [
+   1,
+   4
+  ],
+  "degrees": [
+   3816,
+   2742,
+   2998,
+   6848,
+   2564,
+   3792,
+   4392
+  ],
+  "search": ""
+ },
+ "315,561,601,602": {
+  "genus": "coordinate-image genus <= 9626141 (multihomogeneous bound only)",
+  "upper": 9626141,
+  "axes": [
+   1,
+   4
+  ],
+  "degrees": [
+   4744,
+   3228,
+   6592,
+   3708,
+   2984,
+   3784,
+   5376
+  ],
+  "search": ""
+ },
+ "315,561,601,606": {
+  "genus": "coordinate-image genus <= 15769893 (multihomogeneous bound only)",
+  "upper": 15769893,
+  "axes": [
+   1,
+   4
+  ],
+  "degrees": [
+   6264,
+   4452,
+   5440,
+   4612,
+   3544,
+   4536,
+   5608
+  ],
+  "search": ""
+ },
+ "315,561,603,610": {
+  "genus": "coordinate-image genus <= 12597057 (multihomogeneous bound only)",
+  "upper": 12597057,
+  "axes": [
+   1,
+   5
+  ],
+  "degrees": [
+   7104,
+   3440,
+   4992,
+   4048,
+   4032,
+   3664,
+   4048
+  ],
+  "search": ""
+ },
+ "315,567,568,595": {
+  "genus": "coordinate-image genus <= 2125977 (multihomogeneous bound only)",
+  "upper": 2125977,
+  "axes": [
+   1,
+   4
+  ],
+  "degrees": [
+   2328,
+   1512,
+   2344,
+   4056,
+   1408,
+   1568,
+   1968
+  ],
+  "search": ""
+ },
+ "315,567,568,596": {
+  "genus": "coordinate-image genus <= 2125977 (multihomogeneous bound only)",
+  "upper": 2125977,
+  "axes": [
+   1,
+   5
+  ],
+  "degrees": [
+   2328,
+   1512,
+   2344,
+   4056,
+   1568,
+   1408,
+   1968
+  ],
+  "search": ""
+ },
+ "315,567,568,605": {
+  "genus": "coordinate-image genus <= 2941225 (multihomogeneous bound only)",
+  "upper": 2941225,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   2640,
+   2880,
+   2704,
+   2704,
+   1716,
+   1716,
+   2784
+  ],
+  "search": ""
+ },
+ "315,567,574,578": {
+  "genus": "coordinate-image genus <= 5520801 (multihomogeneous bound only)",
+  "upper": 5520801,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   3600,
+   3184,
+   3184,
+   4160,
+   2272,
+   2432,
+   2432
+  ],
+  "search": ""
+ },
+ "315,567,574,595": {
+  "genus": "coordinate-image genus <= 7282865 (multihomogeneous bound only)",
+  "upper": 7282865,
+  "axes": [
+   1,
+   4
+  ],
+  "degrees": [
+   4112,
+   3120,
+   3120,
+   5696,
+   2336,
+   3264,
+   3264
+  ],
+  "search": ""
+ },
+ "315,567,574,596": {
+  "genus": "coordinate-image genus <= 7813665 (multihomogeneous bound only)",
+  "upper": 7813665,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   4224,
+   3232,
+   3232,
+   5888,
+   2656,
+   2944,
+   3360
+  ],
+  "search": ""
+ },
+ "315,567,574,601": {
+  "genus": "coordinate-image genus <= 9016445 (multihomogeneous bound only)",
+  "upper": 9016445,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   4468,
+   3472,
+   4992,
+   3952,
+   2816,
+   3204,
+   4032
+  ],
+  "search": ""
+ },
+ "315,567,574,602": {
+  "genus": "coordinate-image genus <= 7570665 (multihomogeneous bound only)",
+  "upper": 7570665,
+  "axes": [
+   4,
+   6
+  ],
+  "degrees": [
+   4008,
+   3088,
+   4992,
+   3984,
+   2512,
+   3864,
+   3016
+  ],
+  "search": ""
+ },
+ "315,567,579,595": {
+  "genus": "coordinate-image genus <= 2125977 (multihomogeneous bound only)",
+  "upper": 2125977,
+  "axes": [
+   1,
+   4
+  ],
+  "degrees": [
+   2328,
+   1512,
+   2344,
+   4056,
+   1408,
+   1568,
+   1968
+  ],
+  "search": ""
+ },
+ "315,567,579,597": {
+  "genus": "coordinate-image genus <= 2530705 (multihomogeneous bound only)",
+  "upper": 2530705,
+  "axes": [
+   1,
+   4
+  ],
+  "degrees": [
+   2432,
+   1568,
+   2400,
+   4192,
+   1616,
+   1616,
+   1760
+  ],
+  "search": ""
+ },
+ "315,567,579,605": {
+  "genus": "coordinate-image genus <= 2941225 (multihomogeneous bound only)",
+  "upper": 2941225,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   2640,
+   2880,
+   2704,
+   2704,
+   1716,
+   1716,
+   2784
+  ],
+  "search": ""
+ },
+ "315,567,579,606": {
+  "genus": "coordinate-image genus <= 3929877 (multihomogeneous bound only)",
+  "upper": 3929877,
+  "axes": [
+   4,
+   6
+  ],
+  "degrees": [
+   2916,
+   3124,
+   2860,
+   2860,
+   1828,
+   2348,
+   2152
+  ],
+  "search": ""
+ },
+ "315,567,580,597": {
+  "genus": "coordinate-image genus <= 8279425 (multihomogeneous bound only)",
+  "upper": 8279425,
+  "axes": [
+   1,
+   4
+  ],
+  "degrees": [
+   6432,
+   2784,
+   3296,
+   3840,
+   2976,
+   3680,
+   3680
+  ],
+  "search": ""
+ },
+ "315,567,580,606": {
+  "genus": "coordinate-image genus <= 9088065 (multihomogeneous bound only)",
+  "upper": 9088065,
+  "axes": [
+   2,
+   4
+  ],
+  "degrees": [
+   5856,
+   3712,
+   3424,
+   3424,
+   2656,
+   3968,
+   3872
+  ],
+  "search": ""
+ },
+ "315,567,580,607": {
+  "genus": "coordinate-image genus <= 11038729 (multihomogeneous bound only)",
+  "upper": 11038729,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   6264,
+   3904,
+   3688,
+   3688,
+   3264,
+   3384,
+   4096
+  ],
+  "search": ""
+ },
+ "315,567,582,606": {
+  "genus": "coordinate-image genus <= 10645569 (multihomogeneous bound only)",
+  "upper": 10645569,
+  "axes": [
+   4,
+   6
+  ],
+  "degrees": [
+   6032,
+   3904,
+   3544,
+   3544,
+   3304,
+   4096,
+   3224
+  ],
+  "search": ""
+ },
+ "315,567,583,606": {
+  "genus": "coordinate-image genus <= 1627087 (multihomogeneous bound only)",
+  "upper": 1627087,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   2254,
+   1480,
+   1632,
+   3452,
+   1244,
+   1310,
+   2020
+  ],
+  "search": ""
+ },
+ "315,567,584,597": {
+  "genus": "coordinate-image genus <= 6183569 (multihomogeneous bound only)",
+  "upper": 6183569,
+  "axes": [
+   1,
+   4
+  ],
+  "degrees": [
+   5920,
+   2448,
+   2768,
+   4992,
+   2528,
+   2880,
+   2528
+  ],
+  "search": ""
+ },
+ "315,567,584,606": {
+  "genus": "coordinate-image genus <= 7183105 (multihomogeneous bound only)",
+  "upper": 7183105,
+  "axes": [
+   4,
+   6
+  ],
+  "degrees": [
+   6400,
+   3392,
+   3392,
+   4780,
+   2496,
+   3712,
+   2880
+  ],
+  "search": ""
+ },
+ "315,567,584,607": {
+  "genus": "coordinate-image genus <= 9042049 (multihomogeneous bound only)",
+  "upper": 9042049,
+  "axes": [
+   4,
+   6
+  ],
+  "degrees": [
+   6592,
+   3584,
+   3584,
+   4912,
+   3008,
+   3200,
+   3008
+  ],
+  "search": ""
+ },
+ "315,567,591,597": {
+  "genus": "coordinate-image genus <= 10233601 (multihomogeneous bound only)",
+  "upper": 10233601,
+  "axes": [
+   4,
+   6
+  ],
+  "degrees": [
+   7168,
+   3792,
+   3728,
+   3840,
+   3200,
+   3712,
+   3200
+  ],
+  "search": ""
+ },
+ "315,567,595,597": {
+  "genus": "coordinate-image genus <= 14311025 (multihomogeneous bound only)",
+  "upper": 14311025,
+  "axes": [
+   1,
+   4
+  ],
+  "degrees": [
+   6080,
+   3792,
+   4816,
+   5888,
+   3776,
+   4736,
+   5472
+  ],
+  "search": ""
+ },
+ "315,567,595,599": {
+  "genus": "coordinate-image genus <= 10658889 (multihomogeneous bound only)",
+  "upper": 10658889,
+  "axes": [
+   1,
+   4
+  ],
+  "degrees": [
+   4888,
+   3388,
+   4252,
+   6848,
+   3148,
+   4824,
+   5036
+  ],
+  "search": ""
+ },
+ "315,567,595,600": {
+  "genus": "coordinate-image genus <= 11173345 (multihomogeneous bound only)",
+  "upper": 11173345,
+  "axes": [
+   1,
+   5
+  ],
+  "degrees": [
+   4760,
+   3296,
+   4128,
+   7040,
+   3976,
+   3392,
+   4280
+  ],
+  "search": ""
+ },
+ "315,567,595,606": {
+  "genus": "coordinate-image genus <= 18326577 (multihomogeneous bound only)",
+  "upper": 18326577,
+  "axes": [
+   2,
+   4
+  ],
+  "degrees": [
+   5696,
+   5312,
+   4892,
+   4892,
+   3748,
+   5376,
+   5568
+  ],
+  "search": ""
+ },
+ "315,567,595,607": {
+  "genus": "coordinate-image genus <= 20921409 (multihomogeneous bound only)",
+  "upper": 20921409,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   6264,
+   5504,
+   5088,
+   5088,
+   4672,
+   4480,
+   5368
+  ],
+  "search": ""
+ },
+ "315,567,597,598": {
+  "genus": "coordinate-image genus <= 12950497 (multihomogeneous bound only)",
+  "upper": 12950497,
+  "axes": [
+   1,
+   4
+  ],
+  "degrees": [
+   5040,
+   3552,
+   3968,
+   7040,
+   3648,
+   3648,
+   5504
+  ],
+  "search": ""
+ },
+ "315,567,597,599": {
+  "genus": "coordinate-image genus <= 14658825 (multihomogeneous bound only)",
+  "upper": 14658825,
+  "axes": [
+   1,
+   6
+  ],
+  "degrees": [
+   5384,
+   3616,
+   4480,
+   7040,
+   4128,
+   5080,
+   4056
+  ],
+  "search": ""
+ },
+ "315,567,597,606": {
+  "genus": "coordinate-image genus <= 21445585 (multihomogeneous bound only)",
+  "upper": 21445585,
+  "axes": [
+   4,
+   6
+  ],
+  "degrees": [
+   6192,
+   5504,
+   5120,
+   5120,
+   4608,
+   5504,
+   4656
+  ],
+  "search": ""
+ },
+ "315,567,597,610": {
+  "genus": "coordinate-image genus <= 10227201 (multihomogeneous bound only)",
+  "upper": 10227201,
+  "axes": [
+   1,
+   4
+  ],
+  "degrees": [
+   7040,
+   3120,
+   3632,
+   3632,
+   3280,
+   3280,
+   4992
+  ],
+  "search": ""
+ },
+ "315,567,597,611": {
+  "genus": "coordinate-image genus <= 12597057 (multihomogeneous bound only)",
+  "upper": 12597057,
+  "axes": [
+   1,
+   6
+  ],
+  "degrees": [
+   7104,
+   3440,
+   4048,
+   4048,
+   4032,
+   4992,
+   3664
+  ],
+  "search": ""
+ },
+ "315,567,598,602": {
+  "genus": "coordinate-image genus <= 10593615 (multihomogeneous bound only)",
+  "upper": 10593615,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   5158,
+   3424,
+   4336,
+   6400,
+   3168,
+   3346,
+   5056
+  ],
+  "search": ""
+ },
+ "315,567,598,606": {
+  "genus": "coordinate-image genus <= 11014479 (multihomogeneous bound only)",
+  "upper": 11014479,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   5254,
+   3872,
+   3888,
+   6784,
+   3232,
+   3410,
+   5258
+  ],
+  "search": ""
+ },
+ "315,567,599,603": {
+  "genus": "coordinate-image genus <= 9802137 (multihomogeneous bound only)",
+  "upper": 9802137,
+  "axes": [
+   1,
+   4
+  ],
+  "degrees": [
+   4964,
+   3164,
+   4604,
+   6592,
+   3100,
+   3804,
+   3560
+  ],
+  "search": ""
+ },
+ "315,567,599,605": {
+  "genus": "coordinate-image genus <= 10870305 (multihomogeneous bound only)",
+  "upper": 10870305,
+  "axes": [
+   1,
+   4
+  ],
+  "degrees": [
+   5068,
+   3616,
+   4032,
+   6784,
+   3008,
+   3924,
+   3908
+  ],
+  "search": ""
+ },
+ "315,567,599,607": {
+  "genus": "coordinate-image genus <= 11859225 (multihomogeneous bound only)",
+  "upper": 11859225,
+  "axes": [
+   1,
+   4
+  ],
+  "degrees": [
+   5156,
+   3676,
+   4092,
+   6976,
+   3228,
+   3996,
+   3688
+  ],
+  "search": ""
+ },
+ "315,567,605,606": {
+  "genus": "coordinate-image genus <= 9850005 (multihomogeneous bound only)",
+  "upper": 9850005,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   4804,
+   6400,
+   3744,
+   3744,
+   3016,
+   3268,
+   5312
+  ],
+  "search": ""
+ },
+ "315,567,606,607": {
+  "genus": "coordinate-image genus <= 13396197 (multihomogeneous bound only)",
+  "upper": 13396197,
+  "axes": [
+   4,
+   6
+  ],
+  "degrees": [
+   5372,
+   6592,
+   4084,
+   4084,
+   3580,
+   4416,
+   3744
+  ],
+  "search": ""
+ },
+ "315,567,606,610": {
+  "genus": "coordinate-image genus <= 12332285 (multihomogeneous bound only)",
+  "upper": 12332285,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   7016,
+   4800,
+   3988,
+   3988,
+   3116,
+   3960,
+   3988
+  ],
+  "search": ""
+ },
+ "315,567,606,612": {
+  "genus": "coordinate-image genus <= 12597057 (multihomogeneous bound only)",
+  "upper": 12597057,
+  "axes": [
+   4,
+   6
+  ],
+  "degrees": [
+   7104,
+   4992,
+   4048,
+   4048,
+   3440,
+   4032,
+   3664
+  ],
+  "search": ""
+ },
+ "315,579,580,596": {
+  "genus": "coordinate-image genus <= 9428737 (multihomogeneous bound only)",
+  "upper": 9428737,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   6688,
+   3344,
+   3344,
+   3904,
+   3024,
+   3120,
+   3712
+  ],
+  "search": ""
+ },
+ "315,579,583,595": {
+  "genus": "coordinate-image genus <= 2974785 (multihomogeneous bound only)",
+  "upper": 2974785,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   4672,
+   1960,
+   1960,
+   4800,
+   1640,
+   1816,
+   2848
+  ],
+  "search": ""
+ },
+ "315,579,595,596": {
+  "genus": "coordinate-image genus <= 16812705 (multihomogeneous bound only)",
+  "upper": 16812705,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   6640,
+   4856,
+   4856,
+   5824,
+   3816,
+   4408,
+   4752
+  ],
+  "search": ""
+ },
+ "315,579,595,598": {
+  "genus": "coordinate-image genus <= 13188425 (multihomogeneous bound only)",
+  "upper": 13188425,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   5288,
+   4396,
+   4396,
+   6720,
+   3276,
+   4028,
+   4936
+  ],
+  "search": ""
+ },
+ "315,579,595,610": {
+  "genus": "coordinate-image genus <= 12332285 (multihomogeneous bound only)",
+  "upper": 12332285,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   7016,
+   3988,
+   3988,
+   3988,
+   3116,
+   3960,
+   4800
+  ],
+  "search": ""
+ },
+ "315,579,595,612": {
+  "genus": "coordinate-image genus <= 14984641 (multihomogeneous bound only)",
+  "upper": 14984641,
+  "axes": [
+   5,
+   6
+  ],
+  "degrees": [
+   8320,
+   4304,
+   4304,
+   4304,
+   4096,
+   3872,
+   3872
+  ],
+  "search": ""
+ },
+ "315,580,596,599": {
+  "genus": "coordinate-image genus <= 12159169 (multihomogeneous bound only)",
+  "upper": 12159169,
+  "axes": [
+   1,
+   2
+  ],
+  "degrees": [
+   7192,
+   3488,
+   3488,
+   4480,
+   3680,
+   4800,
+   4568
+  ],
+  "search": ""
+ },
+ "315,580,598,603": {
+  "genus": "coordinate-image genus <= 10055177 (multihomogeneous bound only)",
+  "upper": 10055177,
+  "axes": [
+   1,
+   4
+  ],
+  "degrees": [
+   7844,
+   3180,
+   3756,
+   4544,
+   3164,
+   3560,
+   4572
+  ],
+  "search": ""
+ },
+ "315,583,595,603": {
+  "genus": "coordinate-image genus <= 13300609 (multihomogeneous bound only)",
+  "upper": 13300609,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   8404,
+   3840,
+   4352,
+   4944,
+   3648,
+   3648,
+   4736
+  ],
+  "search": ""
+ },
+ "315,583,599,601": {
+  "genus": "coordinate-image genus <= 7837043 (multihomogeneous bound only)",
+  "upper": 7837043,
+  "axes": [
+   1,
+   4
+  ],
+  "degrees": [
+   7288,
+   2922,
+   3306,
+   5696,
+   2684,
+   3256,
+   3216
+  ],
+  "search": ""
+ },
+ "315,583,601,606": {
+  "genus": "coordinate-image genus <= 11257281 (multihomogeneous bound only)",
+  "upper": 11257281,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   8704,
+   4210,
+   4288,
+   4338,
+   3200,
+   3520,
+   4472
+  ],
+  "search": ""
+ },
+ "0,315,562,577": {
+  "genus": "coordinate-image genus <= 5303809 (multihomogeneous bound only)",
+  "upper": 5303809,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   5120,
+   3360,
+   3360,
+   2688,
+   2304,
+   2304,
+   2304
+  ],
+  "search": ""
+ },
+ "0,315,565,574": {
+  "genus": "coordinate-image genus <= 5303809 (multihomogeneous bound only)",
+  "upper": 5303809,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   5184,
+   3360,
+   3360,
+   2688,
+   2304,
+   2304,
+   2304
+  ],
+  "search": ""
+ },
+ "0,315,567,606": {
+  "genus": "coordinate-image genus <= 5013625 (multihomogeneous bound only)",
+  "upper": 5013625,
+  "axes": [
+   4,
+   6
+  ],
+  "degrees": [
+   5272,
+   4480,
+   3552,
+   2592,
+   2112,
+   2600,
+   2376
+  ],
+  "search": ""
+ },
+ "0,315,567,607": {
+  "genus": "coordinate-image genus <= 5013625 (multihomogeneous bound only)",
+  "upper": 5013625,
+  "axes": [
+   5,
+   6
+  ],
+  "degrees": [
+   5272,
+   4480,
+   3552,
+   2592,
+   2600,
+   2112,
+   2376
+  ],
+  "search": ""
+ },
+ "0,315,569,605": {
+  "genus": "coordinate-image genus <= 5013625 (multihomogeneous bound only)",
+  "upper": 5013625,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   5272,
+   4480,
+   3552,
+   2592,
+   2376,
+   2112,
+   2600
+  ],
+  "search": ""
+ },
+ "0,315,601,607": {
+  "genus": "coordinate-image genus <= 5089693 (multihomogeneous bound only)",
+  "upper": 5089693,
+  "axes": [
+   4,
+   5
+  ],
+  "degrees": [
+   6332,
+   3752,
+   5248,
+   2376,
+   2324,
+   2192,
+   2596
+  ],
+  "search": ""
+ },
+ "315,316,560,579": {
+  "genus": "coordinate-image genus <= 7969329 (multihomogeneous bound only)",
+  "upper": 7969329,
+  "axes": [
+   5,
+   6
+  ],
+  "degrees": [
+   6288,
+   3120,
+   3120,
+   3120,
+   4096,
+   2824,
+   2824
+  ],
+  "search": ""
+ },
+ "315,316,562,577": {
+  "genus": "coordinate-image genus <= 7969329 (multihomogeneous bound only)",
+  "upper": 7969329,
+  "axes": [
+   5,
+   6
+  ],
+  "degrees": [
+   6216,
+   3120,
+   3120,
+   3120,
+   4096,
+   2824,
+   2824
+  ],
+  "search": ""
+ },
+ "315,316,562,602": {
+  "genus": "coordinate-image genus <= 12597057 (multihomogeneous bound only)",
+  "upper": 12597057,
+  "axes": [
+   1,
+   6
+  ],
+  "degrees": [
+   7104,
+   3440,
+   4992,
+   4048,
+   4048,
+   4032,
+   3664
+  ],
+  "search": ""
+ },
+ "315,316,564,575": {
+  "genus": "coordinate-image genus <= 7969329 (multihomogeneous bound only)",
+  "upper": 7969329,
+  "axes": [
+   5,
+   6
+  ],
+  "degrees": [
+   6128,
+   3120,
+   3120,
+   3120,
+   4096,
+   2824,
+   2824
+  ],
+  "search": ""
+ },
+ "315,316,565,574": {
+  "genus": "coordinate-image genus <= 7969329 (multihomogeneous bound only)",
+  "upper": 7969329,
+  "axes": [
+   5,
+   6
+  ],
+  "degrees": [
+   6216,
+   3120,
+   3120,
+   3120,
+   4096,
+   2824,
+   2824
+  ],
+  "search": ""
+ },
+ "315,316,565,599": {
+  "genus": "coordinate-image genus <= 12597057 (multihomogeneous bound only)",
+  "upper": 12597057,
+  "axes": [
+   1,
+   6
+  ],
+  "degrees": [
+   7104,
+   3440,
+   4048,
+   4992,
+   4048,
+   4032,
+   3664
+  ],
+  "search": ""
+ },
+ "315,316,565,606": {
+  "genus": "coordinate-image genus <= 12597057 (multihomogeneous bound only)",
+  "upper": 12597057,
+  "axes": [
+   3,
+   6
+  ],
+  "degrees": [
+   7104,
+   4992,
+   4048,
+   3440,
+   4048,
+   4032,
+   3664
+  ],
+  "search": ""
+ },
+ "315,316,569,595": {
+  "genus": "coordinate-image genus <= 10227201 (multihomogeneous bound only)",
+  "upper": 10227201,
+  "axes": [
+   1,
+   5
+  ],
+  "degrees": [
+   7040,
+   3120,
+   3632,
+   3632,
+   4992,
+   3280,
+   3280
+  ],
+  "search": ""
+ },
+ "315,316,569,605": {
+  "genus": "coordinate-image genus <= 12332285 (multihomogeneous bound only)",
+  "upper": 12332285,
+  "axes": [
+   5,
+   6
+  ],
+  "degrees": [
+   7016,
+   4800,
+   3988,
+   3988,
+   3988,
+   3116,
+   3960
+  ],
+  "search": ""
+ },
+ "315,316,576,597": {
+  "genus": "coordinate-image genus <= 12597057 (multihomogeneous bound only)",
+  "upper": 12597057,
+  "axes": [
+   3,
+   6
+  ],
+  "degrees": [
+   7104,
+   4048,
+   4048,
+   3440,
+   4992,
+   4032,
+   3664
+  ],
+  "search": ""
+ },
+ "315,316,578,595": {
+  "genus": "coordinate-image genus <= 10227201 (multihomogeneous bound only)",
+  "upper": 10227201,
+  "axes": [
+   3,
+   5
+  ],
+  "degrees": [
+   7040,
+   3632,
+   3632,
+   3120,
+   4992,
+   3280,
+   3280
+  ],
+  "search": ""
+ },
+ "315,316,578,598": {
+  "genus": "coordinate-image genus <= 12332285 (multihomogeneous bound only)",
+  "upper": 12332285,
+  "axes": [
+   5,
+   6
+  ],
+  "degrees": [
+   7016,
+   3988,
+   3988,
+   4800,
+   3988,
+   3116,
+   3960
+  ],
+  "search": ""
+ }
+}

@@ -1,0 +1,215 @@
+/lean/Septuple/C0Census.lean:1195:5: warning: Variable name `hD1_34` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_34
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/lean/Septuple/C0Census.lean:1299:5: warning: Variable name `hD1_34` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_34
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/lean/Septuple/C0Census.lean:1403:5: warning: Variable name `hD1_34` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_34
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/lean/Septuple/C0Census.lean:1507:5: warning: Variable name `hD1_35` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_35
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/lean/Septuple/C0Census.lean:1611:5: warning: Variable name `hD1_35` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_35
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/lean/Septuple/C0Census.lean:1715:5: warning: Variable name `hD1_35` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_35
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/lean/Septuple/C0Census.lean:1819:5: warning: Variable name `hD1_35` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_35
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/lean/Septuple/C0Census.lean:1923:5: warning: Variable name `hD1_35` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_35
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/lean/Septuple/C0Census.lean:2027:5: warning: Variable name `hD1_35` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_35
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/lean/Septuple/C0Census.lean:2131:5: warning: Variable name `hD1_35` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_35
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/lean/Septuple/C0Census.lean:2235:5: warning: Variable name `hD1_35` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_35
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/lean/Septuple/C0Census.lean:2339:5: warning: Variable name `hD1_35` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_35
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/lean/Septuple/C0Census.lean:2544:5: warning: Variable name `hD1_45` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_45
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/lean/Septuple/C0Census.lean:2654:5: warning: Variable name `hD1_45` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_45
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/tmp.LUbaLWuGDE.lean:14:5: warning: Variable name `hD1_14` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_14
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/tmp.LUbaLWuGDE.lean:15:5: warning: Variable name `hD1_24` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_24
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/tmp.LUbaLWuGDE.lean:125:5: warning: Variable name `hD1_14` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_14
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/tmp.LUbaLWuGDE.lean:126:5: warning: Variable name `hD1_24` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_24
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/tmp.LUbaLWuGDE.lean:236:5: warning: Variable name `hD1_14` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_14
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/tmp.LUbaLWuGDE.lean:237:5: warning: Variable name `hD1_24` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_24
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/tmp.LUbaLWuGDE.lean:347:5: warning: Variable name `hD1_14` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_14
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/tmp.LUbaLWuGDE.lean:348:5: warning: Variable name `hD1_24` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_24
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/tmp.LUbaLWuGDE.lean:458:5: warning: Variable name `hD1_14` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_14
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/tmp.LUbaLWuGDE.lean:459:5: warning: Variable name `hD1_24` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_24
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/tmp.LUbaLWuGDE.lean:569:5: warning: Variable name `hD1_14` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_14
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/tmp.LUbaLWuGDE.lean:570:5: warning: Variable name `hD1_24` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_24
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/tmp.LUbaLWuGDE.lean:680:5: warning: Variable name `hD1_14` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_14
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/tmp.LUbaLWuGDE.lean:681:5: warning: Variable name `hD1_24` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_24
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/tmp.LUbaLWuGDE.lean:791:5: warning: Variable name `hD1_14` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_14
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/tmp.LUbaLWuGDE.lean:792:5: warning: Variable name `hD1_24` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_24
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/tmp.LUbaLWuGDE.lean:902:5: warning: Variable name `hD1_14` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_14
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/tmp.LUbaLWuGDE.lean:903:5: warning: Variable name `hD1_24` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_24
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/tmp.LUbaLWuGDE.lean:1013:5: warning: Variable name `hD1_14` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_14
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/tmp.LUbaLWuGDE.lean:1014:5: warning: Variable name `hD1_24` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD1_24
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ExceptionalRows.c0_row_315_316_562_602' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_316_564_575' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_316_565_574' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_316_565_599' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_316_565_606' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_316_569_595' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_316_569_605' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_316_576_597' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_316_578_595' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionalRows.c0_row_315_316_578_598' depends on axioms: [propext, Classical.choice, Quot.sound]
+CHECK: OK

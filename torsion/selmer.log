@@ -1,0 +1,35 @@
+root 4820/6713 digits 18 primes 26 617 [-578213026570240000, -217312587441952324, -5514269128515625, -2779266601562500, 0] [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 53, 71, 83, 89, 137, 193, 233, 241, 271, 281, 467, 617]
+root -6713/4820 digits 20 primes 26 617 [-18165558329841565696, -9155688340234240000, -232324000000000000, -87315448191015625, 0] [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 53, 71, 83, 89, 137, 193, 233, 241, 271, 281, 467, 617]
+root -12404587884/9588301885 digits 24 primes 26 617 [-735814583150544606927504, 0, 3553884109969943750000, 9532434811906982421875, 747723219901796898760000] [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 53, 71, 83, 89, 137, 193, 233, 241, 271, 281, 467, 617]
+root 3431235/6471332 digits 21 primes 26 617 [0, 134374844640063592719, 135023856817970233344, 135668682015855673344, 215287312484034560000] [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 53, 71, 83, 89, 137, 193, 233, 241, 271, 281, 467, 617]
+root 283285860/1002165649 digits 33 primes 26 617 [-511220380975533346360889357065536, -504703029599435185030023462143661, -498248252679309447391012475815536, 0, 300015198761462681326511860824464] [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 53, 71, 83, 89, 137, 193, 233, 241, 271, 281, 467, 617]
+root -9747036/8089165 digits 17 primes 26 617 [-249816363671875, -92388336844375, 0, 9595230932648361, 19345753867300861] [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 53, 71, 83, 89, 137, 193, 233, 241, 271, 281, 467, 617]
+roots [-249816363671875, -92388336844375, 0, 9595230932648361, 19345753867300861] S [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 53, 71, 83, 89, 137, 193, 233, 241, 271, 281, 467, 617]
+place 0 local independent found 2 of 2
+place 2 local independent found 6 of 6
+place 3 local independent found 4 of 4
+place 5 local independent found 4 of 4
+place 7 local independent found 4 of 4
+place 11 local independent found 4 of 4
+place 13 local independent found 4 of 4
+place 17 local independent found 4 of 4
+place 19 local independent found 4 of 4
+place 23 local independent found 4 of 4
+place 29 local independent found 4 of 4
+place 31 local independent found 4 of 4
+place 37 local independent found 4 of 4
+place 41 local independent found 4 of 4
+place 43 local independent found 4 of 4
+place 53 local independent found 4 of 4
+place 71 local independent found 4 of 4
+place 83 local independent found 4 of 4
+place 89 local independent found 4 of 4
+place 137 local independent found 4 of 4
+place 193 local independent found 4 of 4
+place 233 local independent found 4 of 4
+place 241 local independent found 4 of 4
+place 271 local independent found 4 of 4
+place 281 local independent found 4 of 4
+place 467 local independent found 4 of 4
+place 617 local independent found 4 of 4
+ambient 108 independent constraints 101 Selmer dimension bound 7 rank bound 3

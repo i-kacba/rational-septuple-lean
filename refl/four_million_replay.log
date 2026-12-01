@@ -1,0 +1,6 @@
+old pair -3/2 441/500 excluded at []
+old pair 1/6 128/125 excluded at [17, 23, 29, 31, 37, 53, 67, 73, 101, 107, 109, 113]
+old pair 11/10 128/7 excluded at [41, 53, 59, 89, 103, 107, 109, 113, 127]
+old pair -2 16/27 excluded at []
+rows 28 factors 91 sieves {'mixed prime powers': 89, 'odd-prime baseline': 2} stats {'projective survivors': 472, 'affine pairs': 111} exact pairs 2
+original tuples [('0,565,595,607', '-3/2', '441/500', 21, 6, False), ('0,565,601,607', '-2', '16/27', 21, 4, False)] ordinary septuples 0

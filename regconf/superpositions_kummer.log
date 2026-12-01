@@ -1,0 +1,7 @@
+I indices at infinity / -1: {1: 8, 2: 1} {2: 5}
+I independent root characters 1+u and 1+M/u, full genus 39
+II indices at infinity / -1: {1: 6, 2: 2} {1: 2, 2: 4}
+II branch counts 8 12 intersection 2
+II independently rooted construction before the last edge: genus 43
+H25 indices at -1/Q, -P, 0, infinity [Counter({2: 8}), Counter({2: 8}), Counter({1: 16}), Counter({1: 16})]
+H25 full genus 57

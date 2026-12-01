@@ -1,0 +1,2784 @@
+arXiv:1609.09356v2 [math.NT] 31 Jan 2018
+
+Diophantine m-tuples in finite fields and modular
+forms
+Andrej Dujella and Matija Kazalicki
+Abstract
+For a prime p, a Diophantine m-tuple in Fp is a set of m nonzero elements of Fp with
+the property that the product of any two of its distinct elements is one less than a
+square.
+In this paper, we present formulas for the number N (m) (p) of Diophantine m-tuples
+in Fp for m = 2, 3 and 4. Fourier coefficients of certain modular forms appear in the
+formula for the number of Diophantine quadruples.
+1 pm
++ o(pm ), and also show that if
+We prove that asymptotically N (m) (p) = m
+(
+)
+m!
+2
+2
+p > 22m−2 m2 , then there is at least one Diophantine m-tuple in Fp .
+1. Introduction
+A Diophantine m-tuple is a set of m positive integers with the property that the product of
+any two of its distinct elements is one less than a square. If a set of nonzero rationals has the
+same property, then it is called a rational Diophantine m-tuple. Diophantus of Alexandria found
+the first example of a rational Diophantine quadruple {1/16, 33/16, 17/4, 105/16}, while the
+first Diophantine quadruple in integers was found by Fermat, and it was the set {1, 3, 8, 120}.
+It was proved in [Duj04] that an integer Diophantine sextuple does not exist and that there
+are only finitely many such quintuples. A folklore conjecture is that there does not exist an
+integer Diophantine quintuple. On the other hand, it was shown in [DKMS16] that there are
+infinitely many rational Diophantine sextuples (for another construction see [DujKaz]), and it
+is not known if there are rational Diophantine septuples. For a short survey on Diophantine
+m-tuples see [Duj16].
+One can study Diophantine m-tuples over any commutative ring with unity. In this paper,
+we consider Diophantine m-tuples in finite fields Fp , where p is an odd prime. In this setting, it
+is natural to ask about the number N (m) (p) of Diophantine m-tuples with elements in Fp (we
+consider 0 to be a square in Fp ).
+Since half of the elements of F×
+p are squares, heuristically, one expects that a randomly chosen
+1
+, i.e.
+m-tuple of different elements in F×
+p will have the Diophantine property with probability
+(m2 )
+2
+1 pm
++ o(pm ). We prove this asymptotic formula at the end of Section
+we expect N (m) (p) = m
+(
+)
+m!
+2 2
+6.
+2010 Mathematics Subject Classification 11G25, 11F80 (primary), 11T24 (secondary)
+Keywords: Diophantine m-tuples, modular forms, finite fields, elliptic curves
+
+Andrej Dujella and Matija Kazalicki
+The main theorem of the paper gives an exact formula for the number of Diophantine quadruples N (4) (p) given in terms of the Fourier coefficients of the following modular forms.
+Let
+∞
+X
+a(n)q n ∈ S2 (Γ0 (32)) ,
+f1 (τ ) =
+n=1
+∞
+X
+
+
+
+
+
+
+−2
+b(n)q ∈ S3 Γ0 (8),
+f2 (τ ) =
+,
+•
+n=1
+
+
+
+∞
+X
+−4
+n
+c(n)q ∈ S3 Γ0 (16),
+f3 (τ ) =
+,
+•
+f4 (τ ) =
+f5 (τ ) =
+
+n=1
+∞
+X
+
+n=1
+∞
+X
+
+n=1
+
+n
+
+d(n)q n ∈ S4 (Γ0 (8)) ,
+
+
+n
+
+e(n)q ∈ S5 Γ0 (4),
+
+
+
+−4
+•
+
+
+
+,
+
+be (the unique rational) newforms in the corresponding spaces of modular forms. Here Sk (Γ0 (N ), χ)
+denotes the space of cusp forms of weight k, level N and nebentypus χ. Note that all modular
+forms except f4 (τ ) are CM forms so we have explicit formulas for their Fourier coefficients which
+are given in Section 4.2.
+Theorem 1. Let p be an odd prime. Denote by q(p) = e(p) − 6d(p) + 24b(p) − 24c(p). Then, the
+number N (4) (p) of Diophantine quadruples over Fp is given by the following formula:
+
+
+1
+4
+3
+2
+
+
+24·64 p − 24p + 206p − 650p + 477 + q(p) , if p ≡ 1 (mod 8),
+
+
+ 1 p4 − 24p3 + 236p2 − 1098p + 1761 + q(p) , if p ≡ 3 (mod 8),
+(4)
+
+N (p) = 24·64
+1
+4 − 24p3 + 206p2 − 698p + 573 + q(p) , if p ≡ 5 (mod 8),
+
+p
+
+24·64
+
+
+ 1 p4 − 24p3 + 236p2 − 1050p + 1761 + q(p) , if p ≡ 7 (mod 8).
+24·64
+
+An elementary upper bound for the Fourier coefficients of cusp forms (see Chapter 5 of
+1
+[Iwa97]) implies that q(p) = O(p5/2 ), so we have N (4) (p) = 24·64
+p4 + O(p3 ), which is consistent
+with the heuristics mentioned earlier.
+In addition to this, using a more elementary approach of character sums, in Propositions
+18 and 19 we derive formulas for the number of Diophantine pairs N (2) (p) and the number of
+Diophantine triples N (3) (p) in Fp . Already for m = 4 this method becomes too involved.
+For a general m it is natural to ask how large p must be so that there is at least one
+Diophantine m-tuple in Fp . In Theorem 17, we prove that this is the case if p > 22m−2 m2 .
+The rest of the paper is organized as follows. In Section 2, we construct a correspondence
+between the set of Diophantine quadruples {a, b, c, d} and the set of admissible triples (Q1 , Q2 , Q3 )
+of Fp -points on the curve Dt : (x2 − 1)(y 2 − 1) = t, for some t ∈ F×
+p such that each admissible
+triple corresponds to one or two Diophantine quadruples. If t 6= 0, 1, the curve Dt is birationally
+equivalent to the elliptic curve Et : V 2 = U 3 − 2(t − 2)U 2 + t2 U , with the distinguished point
+R = (t, 2t) of order 4. Hence we identify Dt (Fp ) with Ẽt (Fp ) := Et (Fp ) \ {O, R, 2R, 3R}.
+If t 6= 0, 1 we say that the triple (Q1 , Q2 , Q3 ) of points on Ẽt (Fp ) is admissible if and only
+if x(Q1 + Q2 + Q3 + R) is a square, and if for no two Qi and Qj with i 6= j, we have that
+2
+
+Diophantine m-tuples in finite fields and modular forms
+Qi = ±Qj + kR, where k ∈ {0, 1, 2, 3}. For the definition of admissibility when t = 1 see the end
+of Section 2.
+In Section 3, we find a formula for N (4) (p) by counting admissible triples on Ẽt (Fp ) for each
+t (seeP
+Propositions 5 and 6). The formula can be written as a linear combination of sums of the
+form t∈X(Fp ) P (t)k , where X is one of the modular curves (for definitions see Section 4.1 )
+X1 (4), X1 (8), X(2, 4), X(2, 8), X(4, 8)
+
+and P (t) is the number of Fp -rational points on the fiber above t of the universal elliptic curve
+over the modular curve X, and k ∈ {0, 1, 2, 3}.
+In Section 4, using universal elliptic curves over the modular curves introduced above, we
+define certain compatible families of ℓ-adic Galois representations such that the trace of Frobenius
+F robp under these representations is essentially equal to the sums above. On the other hand,
+these representations are isomorphic to the ℓ-adic realisations of the motives associated to the
+spaces of cusps forms of weight k + 2 on the corresponding groups, which enables us to express
+the traces of Frobenius in terms of the coefficients of the Hecke eigenforms in those spaces.
+In Section 5, using the methods from the previous section we calculate in Propositions 11-16
+the sums from the formula for N (4) (p), and prove Theorem 1.
+By using character sums (Weil’s estimates), in Section 6 we obtain formulas for N (2) (p) and
+(3)
+N (p), and prove Theorem 17 together with an asymptotic formula for N (m) (p).
+2. Correspondence
+Let {a, b, c, d} be a Diophantine quadruple with elements in Fp , and let
+ab + 1 = t212 ,
+
+ac + 1 = t213 ,
+
+ad + 1 = t214 ,
+
+bc + 1 = t223 ,
+
+bd + 1 = t224 ,
+
+cd + 1 = t234 .
+
+It follows that (t12 , t34 , t13 , t24 , t14 , t23 , t = abcd) ∈ Fp 7 defines a point on an algebraic variety
+C over Fp defined by the following equations:
+(t212 − 1)(t234 − 1) = t
+
+(t213 − 1)(t224 − 1) = t
+
+(t214 − 1)(t223 − 1) = t.
+Conversely, the points (±t12 , ±t34 , ±t13 , ±t24 , ±t14 , ±t23 , t) ∈ F7p on C determine two Diophantine quadruples ±{a, b, c, d} (or one if {a, b, c, d} = {−a, −b, −c, −d}),
+pprovided that the elements
+a, b, c and d are Fp -rational, distinct and non-zero. Here, we take a = (t212 − 1)(t213 − 1)/(t223 − 1)
+to be any square root, while b, c and d are defined using identities ab + 1 = t212 , ac + 1 = t213
+and ad + 1 = t214 . It follows from this definition and the equations defining C that bc + 1 = t223 ,
+bd + 1 = t224 and cd + 1 = t234 . Also, if only one element of quadruple is Fp -rational, then all the
+elements are Fp -rational.
+The projection (t12 , t34 , t13 , t24 , t14 , t23 , t) 7→ t defines a fibration of C over the projective line,
+and the generic fiber is a cube of Dt : (x2 − 1)(y 2 − 1) = t. Any point on C corresponds to
+the three points Q1 = (t12 , t34 ), Q2 = (t13 , t24 ) and Q3 = (t14 , t23 ) on Dt . The elements of a
+quadruple corresponding to these three points are distinct if and only if no two of these points
+can be transformed from one to another by changing signs and switching coordinates (e.g. for
+the points (t12 , t34 ), (−t34 , t12 ) and (t14 , t23 ), we have that a = d).
+
+3
+
+Andrej Dujella and Matija Kazalicki
+The curve Dt for t ∈ Fp is birationally equivalent to the curve
+Et : V 2 = U 3 − 2(t − 2)U 2 + t2 U.
+
+The map is given by U = 2(x2 − 1)y + 2x2 − (2 − t), and V = 2U x. The family Et over the t-line
+together with R = (t, 2t), the point of order 4, is the universal elliptic curve over the modular
+curve X1 (4)(we identify P1 with X1 (4) such that cusps of X1 (4) correspond to t = 0, 1 and ∞).
+It is easy to see that the affine Fp -points on the curve Dt are in 1 − 1 correspondence with the
+set Ẽt (Fp ) := Et (Fp ) \ {O, R, 2R, 3R}.
+If t 6= 0, 1 the curve Et is an elliptic curve, so in our analysis of Diophantine quadruples we
+will naturally distinguish two cases t = 1 and t 6= 0, 1 (note that t = 0 would imply that one of
+the elements in quadruple {a, b, c, d} is zero).
+If t = 1 then there is a singular point (−1, 0) on the curve E1 : V 2 = U (U + 1)2 which
+corresponds to the point (0, 0) on D1 .
+If Q ∈ Ẽt (Fp ) is the nonsingular point that corresponds to the point (x, y) ∈ Dt (Fp ), then
+a direct calculation shows that the points −Q and Q + R correspond to the points (−x, y) and
+(y, −x) respectively. Hence the following lemma follows.
+3
+Lemma 2. Let t ∈ F×
+p . The triple (Q1 , Q2 , Q3 ) ∈ Ẽt (Fp ) corresponds to the quadruple whose
+elements are not distinct if and only if there are two nonsingular points, Qi and Qj with i 6= j
+such that Qi = ±Qj + kR, where k ∈ {0, 1, 2, 3} or if at least two points in the triple are singular.
+
+A short calculation shows that for the point (U, V ) ∈ Ẽt (Fp ) corresponding to (x, y) ∈ Dt we
+have
+
+
+
+
+U −t 2
+V 2
+2
+−1=T
+=: f ((U, V )).
+x −1 =
+2U
+2U
+Since
+f (Q1 )f (Q2 )f (Q3 )
+a2 =
+≡ x(Q1 )x(Q2 )x(Q3 )t ≡ x(Q1 )x(Q2 )x(Q3 )x(R) (mod F×2
+p )
+t
+for the rationality of a it is enough to prove that x(Q1 )x(Q2 )x(Q3 )x(R) is a square in Fp .
+2
+
+If t = 1 and Q = (U, V ) ∈ Ẽ1 (Fp ) is a nonsingular point, then x(Q) = (UV+1)2 is always a square
+
+in Fp , hence the triple (Q1 , Q2 , Q3 ) ∈ Ẽ1 (Fp )3 of distinct points corresponds to the quadruple
+whose elements are Fp -rational if and only if −1 is a square in Fp (since −1 is x-coordinate of
+the singular point) or if all the points Qi are nonsingular.
+Lemma 3. If t 6= 0, 1 then the triple (Q1 , Q2 , Q3 ) ∈ Ẽt (Fp )3 corresponds to the quadruple whose
+elements are Fp -rational, if and only if
+Q1 + Q2 + Q3 + R ∈ {O, 2R} or x(Q1 + Q2 + Q3 + R) is a square.
+′
+
+Proof. Since (0, 0) ∈ Et (Fp ) is a point of order two, there is an elliptic curve Et defined over Fp
+′
+′
+′
+and 2-isogeny φ′ : Et → Et such that ker φ = h(0, 0)i. Denote by φ : Et → Et the dual isogeny
+′
+′
+′
+×2
+of φ . Then there is a descent homomorphism δφ : Et (Fp )/φ(Et (Fp ) → H 1 (Fp , Et [φ]) ∼
+= F×
+p /Fp
+(see Section 2 of [MS10]), which maps point (U, V ) 7→ U if U 6= 0, and points 2R = (0, 0), O 7→ 1.
+It follows that
+x(Q1 )x(Q2 )x(Q3 )x(R) ≡ δφ (Q1 + Q2 + Q3 + R) (mod F×2
+p ),
+hence the claim follows.
+
+4
+
+Diophantine m-tuples in finite fields and modular forms
+We call a triple (Q1 , Q2 , Q3 ) ∈ Ẽt (Fp )3 admissible if it corresponds to a Diophantine quadruple. It follows from Lemma 2 and Lemma 3 that this holds if and only if the following is true
+a) t 6= 0,
+
+b) there are no two nonsingular points Qi and Qj with i 6= j such that Qi = ±Qj + kR for
+some k ∈ {0, 1, 2, 3},
+
+c) if t 6= 0, 1 then x(Q1 + Q2 + Q3 + R) is a square in Fp or if t = 1 then all Qi ’s are nonsingular
+or −1 is a square in Fp .
+3. Counting admissible triples
+
+The main idea of this paper is to count the number N (4) (p) of Diophantine quadruples over Fp ,
+by counting the admissible triples (Q1 , Q2 , Q3 ).
+Since one Diophantine quadruple {a, b, c, d} corresponds to several admissible triples, we count
+each admissible triple with weight w = w(Q1 , Q2 , Q3 ) where 48/w (or 24/w if {−a, −b, −c, −d} =
+{a, b, c, d}) is equal to the number of admissible triples that correspond to the same Diophantine
+quadruple(s) as (Q1 , Q2 , Q3 ). More precisely, if some Qi or Qi ± R has order 2 then the weight is
+w = 214 (because one tij will be equal to 0), otherwise it is w = 215 . Note that if there are two Qi
+and Qj such that 2Qi = ±R and 2Qj = ±R, then the corresponding Diophantine quadruple has
+the property that {−a, −b, −c, −d} = {a, b, c, d} and we count such a triple with weight w = 215
+(unless the third element Qk or Qk ± R has order 2, in which case the weight is w = 214 ). For
+t ∈ Fp \{0, 1}, denote by
+X
+1
+W (t) =
+w(Q1 , Q2 , Q3 ),
+24
+(Q1 ,Q2 ,Q3 )
+
+where the sum is over all admissible triples (Q1 , Q2 , Q3 ) ∈ Et (Fp )3 . Thus W (t) is equal to
+the number of Diophantine quadruples {a, b, c, d} with abcd = t. Also for the correct count,
+Diophantine quadruples corresponding to the singular fiber D1 will be counted separately, we
+denote their number by W (1). For t ∈ Fp , t 6= 0, 1, denote by P (t) = #Et (Fp ).
+For every Q ∈ Ẽt (Fp ), denote by [Q] the set {Q + kR, −Q + kR : k ∈ {0, 1, 2, 3}}. We call
+such a set the class of Q. Note that #[Q] = 8, unless [Q] contains a point of order 2 (different
+than 2R = (0, 0)) or a point Q′ such that 2Q′ = ±R, in which case #[Q] = 4.
+Proposition 4. Let t 6= 0, 1 in Fp be such that Et (Fp )[2] ∼
+= Z/2Z × Z/2Z.
+
+a) Let T ∈ Et (Fp ) be a point of order two, T 6= 2R. Then x(T ) is a square if and only if p ≡ 1
+(mod 4).
+b) Let Q ∈ Et (Fp ) satisfy 2Q = ±R, and let P ∈ Et (Fp ) be such that 2P = Q. Then x(Q) is
+a square if and only if the subgroup hP i ⩽ Et (Fp ) generated by P is Fp -rational.
+
+c) Let T ∈ Et (Fp ) satisfy 2T = O (T 6= 2R), and let P ∈ Et (Fp ) be such that 2P = T . Then
+x(T ) is a square if and only if P σ − P ∈ {O, 2R}, for all σ ∈ Gal(Fp /Fp ).
+
+Proof. a) The x-coordinates of the points of order two satisfy x(x2 + (4 − 2t)x + t2) =0. In
+√
+√
+=1
+particular, x(T ) = t − 2 ± 2 1 − t = −(± 1 − t − 1)2 is a square if and only if −1
+p
+ 
+(since 1−t
+= 1). Hence the claim follows.
+p
+
+b) It follows from the explicit two-descent theory (see Theorem 1.1. in Chapter X of [Sil09]) that
+
+5
+
+Andrej Dujella and Matija Kazalicki
+there is a bilinear pairing
+×
+b : Et (Fp )/2Et (Fp ) × Et [2] → F×
+p /Fp
+
+2
+
+satisfying
+e2 (P σ − P, 2R) = δFp (b(Q, 2R))(σ) for every σ ∈ Gal(Fp /Fp ),
+
+where e2 is the Weil pairing, and δFp is the connecting homomorphism for the Kummer
+2
+sequence associated to the group variety Gm /Fp . Moreover, b(Q, 2R) ≡ x(Q) (mod F×
+p ).
+In particular, x(Q) is square if and only if e2 (P σ − P, 2R) = 1 for all σ, or equivalently if
+and only if P σ − P ∈ {O, 2R} for all σ (since e2 (2R, 2R) = e2 (O, 2R) = 1 and e2 (T, 2R) =
+e2 (T +2R, 2R) = −1 where T 6= 2R is a point of order two). The claim follows since 4P = ±R.
+c) Same as in b), x(T ) is square if and only if e2 (P σ − P, 2R) = 1 for all σ. Hence, the claim
+follows.
+Remark. Note that half of the points in Et (Fp ) will have a x-coordinate equal to a square.
+For the rest of the section fix t 6= 0, 1 in Fp . We calculate W (t) in the following three cases.
+3.1 R is not divisible by 2 in Ẽt (Fp )
+a) In the case where x(R) 6= , we can count triples (Q1 , Q2 , Q3 ) by first choosing three
+different classes ([Q1 ], [Q2 ], [Q3 ]), and then choosing all possible elements from these classes.
+Half of these triples will be admissible since for every P ∈ Ẽt (Fp ) precisely one of x(P ) and
+x(P + R) is a square since by two-isogeny descent homomorphism we have that x(P + R) ≡
+2
+x(P )x(R) (mod F×
+p )(see the proof of Lemma 3). We consider two cases:
+i) Et (Fp )[2] ∼
+= Z/2Z (2R is the only point of order two and x(R) 6= )
+All the classes in Ẽt (Fp ) (note that we don’t consider class [R] which has order 4)
+have eight elements and weight w = 215 . Denote by b the total number of classes. Then
+and
+b = P (t)−4
+8
+
+24W (t) = w · b(b − 1)(b − 2)28 =
+
+(P (t) − 20)(P (t) − 12)(P (t) − 4)
+.
+64
+
+ii) Et (Fp )[2] ∼
+= Z/2Z × Z/2Z and x(R) 6= 
+Let T ∈ Et (Fp ) be a point of order two different than 2R. The class [T ] contains
+four elements (and triples containing its elements have weight w = 214 ), while other
+b = P (t)−8
+classes different from [T ] and [R] contain eight elements. Hence,
+8
+1
+1
+P (t)(P (t) − 8)(P (t) − 16)
+.
+b(b − 1)(b − 2)28 + 4 3 · b(b − 1)27 =
+5
+2
+2
+64
+b) In the case where x(R) = , we consider two cases:
+i) Et (Fp )[2] ∼
+= Z/2Z × Z/2Z and p ≡ 1 (mod 4)
+Proposition 4 implies that x(T ) = , hence there are b1 = P (t)−16
+eight-element classes
+16
+P (t)
+[Qi ] for which x(Qi ) is a square, and b2 = 16 eight-element classes [Qi ] for which x(Qi )
+is not a square. Hence,
+1
+3
+3
+24W (t) = 5 b1 (b1 − 1)(b1 − 2)29 + 5 b1 b2 (b2 − 1)29 + 4 (b1 (b1 − 1) + b2 (b2 − 1))28
+2
+2
+2
+P (t)(P (t) − 8)(P (t) − 16)
+.
+=
+64
+24W (t) =
+
+6
+
+Diophantine m-tuples in finite fields and modular forms
+Note that in this case W (t) is equal to the W (t) from the b).
+ii) Et [2](Fp ) ∼
+= Z/2Z × Z/2Z and p ≡ 3 (mod 4)
+Proposition 4 implies that x(T ) 6= , hence there are b = P (t)−8
+classes [Qi ] for which
+16
+x(Qi ) is a square, and b classes [Qi ] for which x(Qi ) is not a square. Hence
+6
+1
+(b(b − 1)(b − 2)29 + 3b(b − 1)b · 29 ) + 4 (b · b)28
+5
+2
+2
+1
+2
+=
+(P (t) − 8)(P (t) − 16P (t) + 192).
+64
+
+24W (t) =
+
+3.2 2Q = R and x(Q) 6= 
+
+2
+
+Since 2Q = R for some Q ∈ Et (Fp ), we have that x(P ) ≡ x(P + R) (mod F×
+p ) for all P ∈ E,
+so for any class [Q1 ] in Ẽt (Fp ) the x-coordinates of the points in [Q1 ] are either all squares or
+non-squares. We consider two cases:
+a) Et (Fp )[2] ∼
+= Z/2Z (2R is the only point of order two)
+classes contain eight points.
+The class [Q] contains four points, while the other b = P (l)−8
+8
+b
+1
+All triples have weight w = 25 . There are precisely 2 classes [Q1 ] for which x(Q1 ) is equal
+to a square (since x(Q) is not a square, and half of the points in Et (Fp ) have a x-coordinate
+which is a square). Hence
+
+
+ 2 
+
+ 2 !
+
+b
+b
+b
+b
+1 b b
+−1
+− 2 29 + 3
+− 1 29 + 3!
+28
+24W (t) = 5
+2
+2 2
+2
+2
+2
+2
+=
+
+(P (t) − 8)(P (t)2 − 28P (t) + 288)
+.
+64
+
+b) Et (Fp )[2] ∼
+= Z/2Z × Z/2Z (T ∈ Et (Fp ) is a point of order two different than 2R)
+There are three classes with four elements: [Q], [T ], and [T + Q].
+i) p ≡ 1 (mod 4)
+In this case Proposition 4 implies that x(T ) is a square, and x(Q + T ) is not a square.
+classes with eight elements, half of which have x-coordinate equal
+There are b = P (t)−16
+8
+to a square. We calculate
+
+
+ 2 
+ !
+
+1 b b
+b
+b
+b
+9
+24W (t) = 5
+−1
+−2 2 +3
+− 1 29
+2
+2 2
+2
+2
+2
+
+ 
+ 2 !
+2·3 b
+b
+3! b
+b
+2
++ 4
+28 + 4 27
+− 1 28 + 5 3!
+2
+2
+2
+2
+2
+2 2
+3! b 7 3! b 7 3! 6
+2 + 5 2 + 42
+24 2
+2 2
+2
+P (t)(P (t)2 − 24P (t) + 224)
+=
+.
+64
+
++
+
+ii) p ≡ 3 (mod 4)
+In this case Proposition 4 implies that x(T ) is not a square, and x(Q + T ) is a square.
+classes with eight elements, half of which have x-coordinate equal
+There are b = P (t)−16
+8
+
+7
+
+Andrej Dujella and Matija Kazalicki
+to a square. We calculate W (t) as in i).
+
+
+ 2 
+ !
+b
+b
+b
+b
+−1
+− 2 29 + 3
+− 1 29
+2
+2
+2
+2
+!
+ 
+ 2
+
+3! b 2 8
+3! b
+1
+b
+b b
++ 4
+28 + 4 27
+2 + 5 3!
++3·2·
+−1
+2
+2
+2
+2
+2 2
+2 2
+
+1
+24W (t) = 5
+2
+
+b
+2
+
+
+
+3! b 7 3! b 7 3! 6
+2 + 5 2 + 42
+24 2
+2 2
+2
+3
+2
+P (t) − 24P (t) + 416P (t) − 3072
+=
+.
+64
++
+
+3.3 2Q = R and x(Q) = 
+We consider two cases.
+a) Et (Fp ) ∼
+= Z/2Z (2R is the only point of order two)
+The class [Q] contains four points, while the other b = P (t)−8
+classes contain eight points. All
+8
+b+1
+classes
+[Q
+]
+triples have weight w = 215 . There are b1 = b−1
+1 with x(Q1 ) = , and b2 = 2
+2
+classes [Q1 ] with x(Q1 ) 6= . We have
+1
+1
+(b1 (b1 − 1)(b1 − 2) + 3b1 b2 (b2 − 1)) 29 + 5 (3b1 (b1 − 1) + 3b2 (b2 − 1)) 28
+25
+2
+(P (t) − 16)(P (t)2 − 20P (t) + 192)
+.
+=
+64
+
+24W (t) =
+
+b) Et (Fp ) ∼
+= Z/2Z × Z/2Z (T ∈ Et (Fp ) is a point of order two different than 2R)
+classes
+There are three classes with four elements: [Q], [T ], and [T + Q], and b = P (t)−16
+8
+with eight elements.
+i) p ≡ 1 (mod 4)
+Proposition 4 implies that x(T ) and x(T + Q) are both squares. Then b1 = b−2
+2 and
+b+2
+b2 = 2 .
+1
+1
+(b1 (b1 − 1)(b1 − 2) + 3b1 b2 (b2 − 1)) 29 + (2 + 2) 5 (3b1 (b1 − 1) + 3b2 (b2 − 1)) 28
+5
+2
+2
+1
+1
+2
+7
+7
+6
++ 4 3!b1 2 + 5 3!b1 2 + 4 3!2
+2
+2
+2
+2
+(P (t) − 16)(P (t) − 8P (t) + 96)
+=
+.
+64
+
+24W (t) =
+
+ii) p ≡ 3 (mod 4)
+Proposition 4 implies that x(T ) and x(T + Q) are not squares. Then b1 = b2 = 2b , and
+we calculate
+1
+1
+(b1 (b1 − 1)(b1 − 2) + 3b1 b2 (b2 − 1)) 29 + 5 (3b1 (b1 − 1) + 3b2 (b2 − 1)) 28
+5
+2
+2
+1
+1
+1
+1
+1
+8
+7
+7
++ (1 + 2) 5 (3!b1 b2 ) 2 + 4 3!b1 2 + 4 3!b2 2 + 5 3!b1 27 + 4 3!26
+2
+2
+2
+2
+2
+P (t)3 − 24P (t)2 + 416P (t) − 3072
+=
+.
+64
+
+24W (t) =
+
+8
+
+Diophantine m-tuples in finite fields and modular forms
+3.4 Putting everything together
+For the fixed prime p we define the following sets:
+
+
+Z
+Z
+×
+T0 = t ∈ Fp \ {1} : Et [2](Fp ) =
+×
+and x(R) = 
+2Z 2Z
+
+
+Z
+Z
+×
+T1 = t ∈ F×
+p \ {1} : Et [2](Fp ) =
+2Z 2Z
+
+
+Z
+Z
+×
+T2 = t ∈ Fp \ {1} : Et [2](Fp ) =
+×
+and 2Q = R for some Q ∈ Et (Fp )
+2Z 2Z
+
+T3 = t ∈ F×
+p \ {1} : 2Q = R for some Q ∈ Et (Fp )
+
+T4 = {t ∈ T3 : hSi is Fp -rational, where 2S ∈ Et (Fp ) and 4S = R for some S ∈ Et }
+
+
+Z
+Z
+T5 = t ∈ T4 : Et [2](Fp ) =
+×
+.
+2Z 2Z
+
+Remark. Note that it follows from Proposition 4 that
+T4 = {t ∈ F×
+p \ {1} : 2Q = R and x(Q) =  for some Q ∈ Et (Fp )}.
+Also, if p ≡ 3 (mod 4), then T2 = T5 .
+We have the following proposition.
+Proposition 5.
+
+a) If p ≡ 1 (mod 4), then
+
+X
+X1
+9
+23
+3
+2
+P (t) − P (t) + P (t) − 15
+24
+W (t) =
+64
+16
+4
+t6=0,1
+t6=0,1
+
+
+
+X 3
+X 3
+15
+2
++
+P (t) − P (t) + 15 −
+P (t) − 21
+16
+4
+4
+t∈T1
+t∈T2
+
+X
+X
+X 9
+1.
+1 − 12
+P (t) − 21 − 12
++
+4
+t∈T4
+
+t∈T3
+
+t∈T5
+
+b) If p ≡ 3 (mod 4) then
+
+9
+23
+2
+P (t) − P (t) + P (t) − 15
+24
+W (t) =
+64
+16
+4
+t6=0,1
+t6=0,1
+ X
+
+X 3
+3
+15
+2
++
+P (t) − P (t) + 15 −
+P (t) + 3
+16
+4
+4
+t∈T1
+t∈T2
+ X
+X
+X
+X 9
+1.
+1 + 12
+(3P (t) − 24) − 12
++
+P (t) − 21 +
+4
+X
+
+X1
+
+3
+
+t∈T3
+
+t∈T0
+
+t∈T4
+
+t∈T5
+
+3.5 Calculating W (1)
+The curve D1 : (x2 − 1)(y 2 − 1) = 1 is birationally equivalent to the genus zero curve E1 : S 2 =
+T (T + 1)2 . Analysis similar (but easier) to the one in Section 2 yields the following proposition.
+
+9
+
+Andrej Dujella and Matija Kazalicki
+Proposition 6.
+
+(p−9)(p2 −18p+113)
+
+, if p ≡ 1 (mod 8),
+
+32
+
+
+ (p−3)(p−11)(p−19) , if p ≡ 3 (mod 8),
+32
+24 · W (1) = (p−5)(p−9)(p−13)
+
+, if p ≡ 5 (mod 8),
+
+32
+
+
+ (p−7)(p−11)(p−15) , if p ≡ 7 (mod 8).
+32
+
+4. Families of universal elliptic curves and ℓ-adic representations
+4.1 Modular curves and cusps
+For M, N ⩾ 1, M |N , we denote by Y (M, N ) thequotient
+ plane by the congru of the upper half
+a b ∈ SL (Z) : a b ≡ ( ∗ 0 ) (mod M ) . As
+ence subgroup Γ1 (N ) ∩ Γ0 (M ). Here Γ0 (M ) =
+2
+∗∗
+c d
+c d
+a modular curve (irreducible, connected and defined over Q(ζM )) Y (M, N ) parametrizes elliptic
+curves E together with the points P and Q of order M and N , such that P and Q generate
+N
+subgroup of order M N and the Weil pairing eN/M between the points P and M
+Q is equal to
+N
+2πi/M
+the fixed primitive M -th root of unity, i.e. eN/M (P, M Q) = e
+. We denote by X(M, N ) the
+compactification of Y (M, N ). For more information on modular curves Y (M, N ) see Section 2
+in [Kato04].
+In Section 5, we will need to know the number of Fp -rational cusps on modular curves
+X1 (8)Fp , X(2, 4)Fp , X(2, 8)Fp and X(4, 8)Fp . Following [BN16, Section 2], we briefly explain how
+to calculate the field of definition of cusps on X(M, N ).
+Let r be a divisor of N . The cusps of X(M, N ) represented by the points (a : b) ∈ P1 (Q),
+where a, b are co-prime integers with gcd(b, N ) = r, all have the same field of definition, Q(ζM ) ⩽
+Fr ⩽ Q(ζN ). If we canonically identify Gal(Q(ζN )/Q) with (Z/N Z)× , then Fr is the fixed field of
+the group Hr acting on Q(ζN ), where Hr = Hr0 := {s ∈ (Z/N Z)× : s ≡ 1 (mod lcm(M, N/r))},
+if gcd(M r, N ) > 2, and Hr = Hr0 · {±1} otherwise.
+It follows immediately that all four cusps of X(2, 4) are Q-rational (i.e. c(2, 4) = 4), and that
+the number c(2, 8) of Fp -rational cusps of X(2, 8)Fp is equal to
+
+
+10, if p ≡ 1 (mod 8),
+
+
+
+4, if p ≡ 3 (mod 8),
+c(2, 8) =
+
+6, if p ≡ 5 (mod 8),
+
+
+
+8, if p ≡ 7 (mod 8).
+
+Moreover, the curve X(4, 8)Q(i) has eight cusps defined over Q(i) and eight cusps defined over
+Q(ζ8 ), hence the number of Fp -rational cusps is equal to
+(
+16, if p ≡ 1 (mod 8),
+c(4, 8) =
+8, if p ≡ 5 (mod 8).
+The number of Fp -rational cusps on modular curve X1 (8)Fp is equal to
+(
+6, if p ≡ 1, 7 (mod 8),
+c(8) =
+4, if p ≡ 3, 5 (mod 8).
+
+The curves X1 (4), X(2, 4), X1 (8) and X(2, 8) have genus zero, while the curve X(4, 8) has
+genus one.
+
+10
+
+Diophantine m-tuples in finite fields and modular forms
+4.2 Modular forms
+Here we collect some facts about the spaces of modular forms related to the modular curves
+from the previous subsection. They can be checked using Sage [SAGE] and LMFDB database
+[LMFDB].
+Proposition 7. Denote by Tp the p-th Hecke operator acting on the space of cusp forms
+S3 (Γ1 (8) ∩ Γ0 (2)). We have
+a) dim S3 (Γ1 (4)) = dim S4 (Γ1 (4)) = 0 and S5 (Γ1 (4)) = C · f5 (τ ),
+b) dim S3 (Γ1 (8) ∩ Γ0 (2)) = 3 and Trace(Tp ) = 2b(p) + c(p),
+c) S3 (Γ1 (8)) = C · f2 (τ ),
+d) S3 (Γ1 (4) ∩ Γ0 (2)) = 0 and S4 (Γ1 (4) ∩ Γ0 (2)) = C · f4 (τ ).
+Modular forms f1 (τ ), f2 (τ ), f3 (τ ) and f5 (τ ) are CM forms, and their Fourier coefficients are
+given in the following proposition. For some standard facts about CM modular forms see [Ono03,
+p.9].
+Proposition 8. Let p be an odd prime and q = e2πiτ . We have
+a) f1 (τ ) = η 2 (4τ )η 2 (8τ ) = q
+
+Q∞
+
+n=1 (1 − q
+
+4n )2 (1 − q 8n )2 , and
+
+(
+±2x, if p ≡ 1 (mod 4) and p = x2 + 4y 2
+a(p) =
+0, if p ≡ 3 (mod 4),
+Q
+n 2
+2n
+4n
+8n 2
+b) f2 (τ ) = η 2 (τ )η(2τ )η(4τ )η 2 (8τ ) = q ∞
+n=1 (1 − q ) (1 − q )(1 − q )(1 − q ) , and
+(
+2(x2 − 2y 2 ), if p ≡ 1, 3 (mod 8) and p = x2 + 2y 2
+b(p) =
+0, if p ≡ 5, 7 (mod 8),
+c) f3 (τ ) = η 6 (4τ ) = q
+
+Q∞
+
+n=1 (1 − q
+
+4n )6 , and
+
+(
+±2(x2 − 4y 2 ), if p ≡ 1 (mod 4) and p = x2 + 4y 2
+c(p) =
+0, if p ≡ 3 (mod 4),
+d) f4 (τ ) = η 4 (2τ )η 4 (4τ ) = q
+
+Q∞
+
+n=1 (1 − q
+
+2n )4 (1 − q 4n )4 ,
+
+Q
+n 4
+2n 2
+4n 4
+e) f5 (τ ) = η 4 (τ )η 2 (2τ )η 4 (4τ ) = q ∞
+n=1 (1 − q ) (1 − q ) (1 − q ) , and
+(
+2p2 − 16x2 y 2 , if p ≡ 1 (mod 4) and p = x2 + y 2
+e(p) =
+0, if p ≡ 3 (mod 4).
+4.3 Families of universal elliptic curves
+Let E 1 , E 2 , E 3 , E 4 and E 5 be elliptic surfaces fibered over the modular curves X1 (4), X(2, 4),
+X1 (8), X(2, 8) and X(4) defined by affine equations (given with the sections of the corresponding
+
+11
+
+Andrej Dujella and Matija Kazalicki
+orders):
+E 1 : Y 2 = X(X 2 − 2(t1 − 2)X + t21 ),
+
+P1 = [t1 , 2t1 ]; 4P1 = O
+2
+2
+E : Y = X(X + t2 − 2t2 + 1)(X + t2 + 2t2 + 1),
+P2 = [1 − t22 , 2(1 − t22 )], T2 = [−t22 + 2t2 − 1, 0]; 4P2 = 2T2 = O
+
+E 3 : Y 2 = X X 2 − 2(t43 − 2t23 − 1) + (t3 − 1)4 (t3 + 1)4 ,
+Q3 = [(t3 − 1)(t3 + 1)3 , 2t3 (t3 − 1)(t3 + 1)3 ]; 8Q3 = O
+
+
+
+64t44
+4(t4 − 1)4 (t4 + 1)4
+4
+2
+E :Y =X X+ 2
+X+
+,
+(t4 + 1)4
+(t24 + 1)4
+
+
+
+
+−16t4 (t4 − 1)(t4 + 1)3 32t4 (t4 − 1)(t4 + 1)3 (t24 − 2t4 − 1)
+64t44
+,
+,0 ;
+Q4 =
+, T4 = − 2
+(t24 + 1)4
+(t24 + 1)5
+(t4 + 1)4
+2
+
+5
+
+2
+
+8Q4 = 2T4 = O
+
+E : Y 2 = X(X + t45 − 2t25 + 1)(X + t45 + 2t25 + 1),
+Q5 = [1 − t45 , 2 − 2t45 ],
+′
+
+′
+
+Q5 = [−t45 + 2it35 + 2t25 − 2it5 − 1, 2t55 − 4it45 − 4t35 + 4it25 + 2t5 ];
+
+4Q5 = 4Q5 = O
+together with the maps
+h1 : E 1 → X1 (4)
+
+(X, Y, t1 ) 7→ t1 ,
+
+2
+
+h2 : E → X(2, 4)
+
+(X, Y, t2 ) 7→ t2 ,
+
+3
+
+h3 : E → X1 (8)
+
+h4 : E 4 → X(2, 8)
+5
+
+h5 : E → X(4)
+
+(X, Y, t3 ) 7→ t3 ,
+
+(X, Y, t4 ) 7→ t4 ,
+
+(X, Y, t5 ) 7→ t5 .
+
+Here we identify modular curves X1 (4), X(2, 4), X1 (8), X(2, 8) and X(4) with P1 using
+parameters t1 , t2 , t3 , t4 and t5 .
+We have the natural maps
+g2 : X(2, 4) → X1 (4),
+
+(E, T2 , P2 ) 7→ (E, P2 ),
+
+t1 = 1 − t22
+
+t1 = (t23 − 1)2
+
+g3 : X1 (8) → X1 (4),
+
+(E, Q3 )) 7→ (E, 2Q3 ),
+
+g4 : X(2, 8) → X1 (4),
+
+(E, T4 , Q4 ) 7→ (E, 2Q4 ),
+
+g5 : X(4) → X1 (4),
+
+′
+
+(E, Q5 , Q5 ) 7→ (E, Q5 ),
+
+t1 =
+
+16t24 (t4 − 1)2 (t4 + 1)2
+,
+(t24 + 1)4
+
+t1 = 1 − t45 .
+
+Elliptic surfaces E 1 , E 2 , E 3 , E 4 and E 5 are universal elliptic curves over the modular curves
+X1 (4), X(2, 4), X1 (8), X(2, 8) and X(4) respectively (for the universality, it is enough to check
+that for each i the degree of j-invariant j(E i ) is equal to the index of the corresponding subgroup
+in SL2 (Z)). Note that X(4) is defined over Q(i).
+
+12
+
+Diophantine m-tuples in finite fields and modular forms
+4.4 Model for X(4, 8)
+In this section we calculate #X(4, 8)(Fp ), where p ≡ 1 (mod 4). Denote by t′5 and t′4 pullbacks of
+function t4 and t5 on X(2, 8) and X(4) along the natural maps X(4, 8) → X(2, 8), (E, P, Q) 7→
+(E, 2P, Q) and X(4, 8) → X(4), (E, P, Q) 7→ (E, P, 2Q). Then we have
+1 − t′4
+5 =
+
+2
+2 ′
+′
+16t′2
+4 (t4 − 1) (t4 + 1)
+,
+4
+(t′2
+4 + 1)
+
+which implies
+2
+′2
+′
+′2
+′
+(t′5 (t′2
+4 + 1)) = ±(t4 − 2t4 − 1)(t4 + 2t4 − 1).
+
+The two genus one curves y 2 = ±(x2 − 2x − 1)(x2 + 2x − 1) are isomorphic to the conductor 32
+elliptic curve C : y 2 = x3 − x, hence, over Q(i) the modular curve X(4, 8) is isomorphic to C
+(since X(4, 8) is connected). For a different proof see Lemma 13 in [Naj12].
+Therefore, for prime a p ≡ 1 (mod 4) (which splits in Q(i)) we have that
+#X(4, 8)(Fp ) = #C(Fp ) = p + 1 − a(p),
+P
+n
+since the modular form f1 (τ ) = ∞
+n=1 a(n)q corresponds to C by the modularity theorem (as
+it is the only newform in S2 (Γ0 (32))).
+4.5 Compatible families of ℓ-adic Galois representations of Gal(Q/Q)
+To each of these elliptic surfaces and to every positive integer k, we can associate two compatible
+families of ℓ-adic Galois representations of Gal(Q/Q). To ease notation, we denote by Γj , for
+j = 1, 2, 3, 4, groups Γ1 (4), Γ(2, 4), Γ1 (8) and Γ(2, 8) respectively, and by X(Γj ) the corresponding
+modular curve.
+We define the representation ρkj,ℓ of Gal(Q/Q) as follows. Let X(Γj )0 be the complement in
+X(Γj ) of the cusps. Denote by i the inclusion of X(Γj )0 into X(Γj ), and by h′j : E j,0 → X(Γj )0
+the restriction of elliptic surface hj to X(Γj )0 . For a prime ℓ we obtain a sheaf
+Fℓj = R1 h′j ∗ Qℓ
+on X(Γj )0 , and also a sheaf i∗ Symk Fℓ on X(Γj ) (here Qℓ is the constant sheaf on the elliptic
+surface E j,0 , and R1 is derived functor). The action of Gal(Q/Q) on the Qℓ -space
+j
+1
+Wk,ℓ
+= Het
+(X(Γj ) ⊗ Q, i∗ Symk Fℓj )
+
+defines ℓ-adic representation ρkj,ℓ which is pure of weight k + 1.
+The second family, ρ̃kj,ℓ , is ℓ-adic realization of the motive associated to the spaces of cusp
+forms Sk+2 (Γj ). For the construction see [Sch85, Section 5].
+Similarly as in [ALL08, Section 3], since the elliptic surface E j is the universal elliptic curve
+over the modular curve X(Γj ), we can argue that these two representations are isomorphic, i.e.
+ρkj,ℓ ∼ ρ̃kj,ℓ . In particular, we will frequently use the following proposition.
+Proposition 9. Let k ⩾ 1 be an integer and j ∈ {1, 2, 3, 4}. Denote by B the set of normalized
+Hecke eigenforms in Sk+2 (Γj ). For every odd prime ℓ 6= p we have
+X
+T race(ρkj,ℓ (F robp )) =
+af (p),
+f ∈B
+
+where af (p) is the p-th Fourier coefficient of the eigenform f , and F robp is a geometric Frobenius
+at p.
+
+13
+
+Andrej Dujella and Matija Kazalicki
+4.6 Traces of Frobenius
+1 (X(Γ ) ⊗ Q, i F). We denote by
+To simplify notation, denote F = R1 h′j ∗ Qℓ and W = Het
+j
+∗
+F robp ∈ Gal(Q/Q) a geometric Frobenius at p. We have the following well known result.
+Theorem 10. The following are true:
+(1) We have that
+T race(F robp |W ) = −
+(2)
+
+If the fiber Etj := h−1
+j (t) is smooth, then
+
+X
+
+t∈X(Γj )(Fp )
+
+T race(F robp |(i∗ F)t ).
+
+T race(F robp |(i∗ F)t ) = T race(F robp |H 1 (Etj , Qℓ )) = p + 1 − #Etj (Fp ).
+Furthermore,
+and
+
+T race(F robp |(i∗ Sym2 F)t ) = T race(F robp |(i∗ F)t )2 − p,
+T race(F robp |(i∗ Sym3 F)t ) = T race(F robp |(i∗ F)t )3 − 2p · T race(F robp |(i∗ F)t ).
+
+(3) If the fiber Etj is singular, then
+
+
+if the fiber is split multiplicative,
+
+1
+T race(F robp |(i∗ F)t ) = −1 if the fiber is nonsplit multiplicative,
+
+
+0
+if the fiber is additive.
+
+Furthermore, T race(F robp |(i∗ Sym2 F)t ) = 1 if the fiber is multiplicative or potentially
+1 ), and
+multiplicative (e.g. fiber E∞
+
+
+if the fiber is split multiplicative,
+1
+3
+T race(F robp |(i∗ Sym F)t ) = −1 if the fiber is nonsplit multiplicative,
+
+
+0
+if the fiber is potentially multiplicative.
+
+Proof. (1) is the consequence of the Lefschetz fixed point formula ([Del77], Rapport 3.2).
+For good t, (i∗ F)t = H 1 (Etj , Qℓ ), hence the first formula in (2) follows. Note that if λ1
+and λ2 are eigenvalues of F robp acting on (i∗ F)t , then λk1 , λ1k−1 λ2 , . . . , λ1 λ2k−1 , λk2 are the
+eigenvalues of Symk F robp acting on Symk (i∗ F)t . Since (i∗ Symk F)t = Symk (i∗ F)t , the
+second part of (2) follows (note that determinant of F robp is equal to p).
+In order to calculate trace of F robp at bad fibers, we follow 3.7 of [Sch88]. If t ∈ X(Γj )(Fp ),
+let K be the function field of the connected component of X(Γj ) ⊗ Fp containing t. Let v
+be the discrete valuation of K corresponding to t, and Kv the completion. Let Gv be the
+absolute Galois group Gal(Kvsep /Kv ), Iv the inertia group, and Fv a geometric Frobenius.
+Write Hv = H 1 (E j ⊗ Kvsep , Qℓ ). Then Hv is a Gv -module and
+T race(F robp |(i∗ Symk F)t ) = T race(Fv |(Symk Hv )Iv ).
+
+In the case of multiplicative reduction HvIv is one dimensional and Fv acts on it as 1 if the
+reduction is split multiplicative, and as −1 if the reduction is nonsplit multiplicative. If the
+reduction is additive, then HvIv = {0}. The first formula in (3) follows (see Section 10 of
+Chapter IV in [Sil94]).
+In our situation (see Lemma
+5.2 and Exercises 5.11, 5.13 in [Sil94]), inertia subgroup
+χ ∗
+Iv acts on Hv as 0 χ , where ∗ is not identically zero, and χ is the character associ14
+
+Diophantine m-tuples in finite fields and modular forms
+q
+
+−c4 (E j ⊗Kv )
+ated to Lv = Kv
+/Kv . If reduction at v is multiplicative this character
+c6 (E j ⊗Kv )
+is unramified (or trivial), and if the reduction is additive it is ramified. Denote by Y
+I(K sep /Lv )
+a generator of Hv v
+. Then a direct computation shows that Y 2 and Y 3 generate
+sep
+sep
+(Sym2 Hv )I(Kv /Lv ) and (Sym3 Hv )I(Kv /Lv ) respectively. If the reduction is multiplicative,
+then Iv = I(Kvsep /Lv ). If the reduction is potentially multiplicative then Iv acts on Y as
+±1. Hence (Sym3 Hv )Iv = {0}, and (Sym2 Hv )Iv is generated by Y 2 . The claim follows.
+
+5. Results
+5.1 X1 (4)
+The universal elliptic curve E 1 over X1 (4) has three singular fibers (over the cusps): additive
+t = ∞, split multiplicative t = 0, and fiber t = 1 which is split multiplicative if p ≡ 1 (mod 4)
+and nonsplit multiplicative if p ≡ 3 (mod 4). Moreover, the additive fiber t = ∞ becomes (split)
+multiplicative over quadratic extension of the base field. Denote by F = R1 h′1 ∗ Qℓ .
+Proposition 11.
+
+a)
+(
+p2 − p if p ≡ 1 (mod 4),
+P (t) =
+p2 − p − 2 if p ≡ 3 (mod 4).
+t6=0,1
+X
+
+b)
+(
+p3 + p2 − p − 1, if p ≡ 1 (mod 4),
+P (t)2 =
+p3 + p2 − 5p − 5, if p ≡ 3 (mod 4).
+t6=0,1
+X
+
+c)
+
+(
+p4 + 4p3 − 4p − 3 + e(p), if p ≡ 1 (mod 4),
+P (t)3 =
+p4 + 4p3 − 6p2 − 20p − 11 + e(p), if p ≡ 3 (mod 4).
+t6=0,1
+X
+
+Proof. a) Parts (1) and (2) of Theorem 10 imply that
+1
+)=−
+T race(F robp |W1,ℓ
+
+=
+
+X
+
+t∈ cusps
+
+X
+
+t6=0,1
+
+T race(F robp |(i∗ F)t ) −
+
+P (t) − (p2 − p − 2) −
+
+X
+
+X
+
+t6=0,1
+
+t∈ cusps
+
+(p + 1 − P (t)) ,
+
+T race(F robp |(i∗ F)t ).
+
+1 ) = 0. Claim now follows from
+Since dim(S3 (Γ1 (4))) = 0 it follows that T race(F robp |W1,ℓ
+Theorem 10 (3) and the description of reduction types of singular fibers for p ≡ 1 (mod 4) and
+p ≡ 1 (mod 4).
+b) Since by Theorem 10(3) the trace at every singular fiber is 1, we have that
+
+X
+X
+1
+)=−
+T race(F robp |W2,ℓ
+T race(F robp |(i∗ Sym2 F)t ) −
+(p + 1 − P (t))2 − p ,
+t∈ cusps
+
+= −3 −
+
+X
+
+t6=0,1
+
+t6=0,1
+
+P (t)2 − p3 + p2 + p + 2 + 2(p + 1)
+
+15
+
+X
+
+t6=0,1
+
+P (t).
+
+Andrej Dujella and Matija Kazalicki
+1 ) = 0).
+The claim follows from the part a) since dim(S4 (Γ1 (4))) = 0 (hence T race(F robp |W2,ℓ
+c) Theorem 10 implies that
+
+X
+X
+1
+T race(F robp |W3,ℓ
+)=−
+T race(F robp |(i∗ Sym3 F)t ) −
+(p + 1 − P (t))3 − 2p(p + 1 − P (t)) ,
+t∈ cusps
+
+=
+
+X
+
+t6=0,1
+
+t6=0,1
+
+3
+
+P (t) − 3(p + 1)
+
+X
+
+t6=0,1
+
+2
+
+P (t) + (3(p + 1)2 − 2p)
+
+− (p − 2)(p + 1)3 + 2p(p − 2)(p + 1) −
+
+X
+
+t∈ cusps
+
+X
+
+P (t)
+
+t6=0,1
+
+T race(F robp |(i∗ Sym3 F)t ).
+
+1 ) =
+The claim follows from the parts a) and b) and Proposition 7a) (hence T race(F robp |W3,ℓ
+e(p)). Note that
+(
+X
+0 + 1 + 1 = 2, if p ≡ 1 (mod 4),
+T race(F robp |(i∗ Sym3 F)t ) =
+0 + 1 + (−1) = 0, if p ≡ 3 (mod 4).
+t∈cusps
+
+5.2 X(2, 8)
+Universal elliptic curve E 4 over X(2, 8) has 10 singular fibers: t4 = ±i (two cusps above t1 = ∞)
+and t24 + 2t4 − 1 = 0 and t24 − 2t4 − 1 = 0 (four cusps above t1 = 1) which are split multiplicative if
+p ≡ 1 (mod 4) and nonsplit multiplicative otherwise, and split multiplicative t4 = ±1, 0, ∞(four
+cusps above t1 = 0). Denote F = R1 h′4 ∗ Qℓ .
+Proposition 12.
+
+b)
+
+a)
+
+p−9
+
+
+8 , if p ≡ 1
+
+
+ p−3 , if p ≡ 3
+X
+8
+1 = p−5
+
+
+8 , if p ≡ 5
+t∈T2
+
+
+ p−7 , if p ≡ 7
+8
+
+(mod 8),
+(mod 8),
+(mod 8),
+(mod 8).
+
+ 2
+p −8p+1+2b(p)+c(p)
+
+, if p ≡ 1
+
+8
+
+
+ p2 −2p+1+2b(p)+c(p) , if p ≡ 3
+X
+8
+P (t) = p2 −4p+1+2b(p)+c(p)
+
+, if p ≡ 5
+
+8
+t∈T2
+
+
+ p2 −6p−7+2b(p)+c(p)
+, if p ≡ 7
+8
+
+(mod 8),
+(mod 8),
+(mod 8),
+(mod 8).
+
+Proof. a) Since T2 is equal to the image of Fp -points (which are not cusps) on X(2, 8)Fp unP
+p+1−c(2,8)
+, since
+der the natural map g4 : X(2, 8) → X1 (4) of degree 8, we have
+t∈T2 1 =
+8
+#X(2, 8)(Fp ) = p + 1. The claim follows.
+X
+P
+1
+P (t). Theorem 10 implies that
+b) From the definition of T2 we have t∈T2 P (t) =
+8 t∈g (X(2,8)(F ))
+p
+3
+t6∈ cusps
+
+16
+
+Diophantine m-tuples in finite fields and modular forms
+(the sum is over X(2, 8)(Fp ))
+4
+)=−
+T race(F robp |W1,ℓ
+
+=−
+
+X
+
+t∈ cusps
+
+X
+
+t∈ cusps
+
+T race(F robp |(i∗ F)t ) −
+
+X
+
+t/
+∈cusps
+
+(p + 1 − P (t)) ,
+
+T race(F robp |(i∗ F)t ) − (p + 1)(p + 1 − c(2, 8)) +
+
+X
+
+P (t).
+
+t/
+∈cusps
+
+4 ) = 2b(p) + c(p). The claim follows since
+It follows from Proposition 7b) that T race(F robp |W1,ℓ
+Theorem 10(3) implies
+
+
+10, if p ≡ 1 (mod 8),
+
+
+
+
+X
+4, if p ≡ 3 (mod 8),
+T race(F robp |(i∗ F)t ) =
+
+6, if p ≡ 5 (mod 8),
+
+t∈cusps
+
+
+0, if p ≡ 7 (mod 8).
+
+5.3 X1 (8)
+Universal elliptic curve E 3 over X1 (8) has 6 singular
+fibers: split multiplicative t3 = ∞ and
+√
+t3 = ±1 (two cusps above t1 = 0) and t3 = 0, ± 2 (three cusps above t1 = 1) which are split
+multiplicative if p ≡ 1 (mod 4) and nonsplit multiplicative otherwise. Denote F = R1 h′3 ∗ Qℓ .
+Proposition 13.
+
+a)
+
+3p−11
+
+
+8 , if p ≡ 1 (mod 8),
+
+
+ 3p−9 , if p ≡ 3 (mod 8),
+X
+8
+1 = 3p−7
+
+
+8 , if p ≡ 5 (mod 8),
+t∈T3
+
+
+ 3p−13 , if p ≡ 7 (mod 8).
+8
+
+b)
+
+ 2
+3p −8p+2b(p)−c(p)+3
+
+, if p ≡ 1 (mod 8),
+
+8
+
+
+ 3p2 −6p+2b(p)−c(p)−5 , if p ≡ 3 (mod 8),
+X
+8
+P (t) = 3p2 −4p+2b(p)−c(p)+3
+
+, if p ≡ 5 (mod 8),
+
+8
+t∈T3
+
+
+ 3p2 −10p+2b(p)−c(p)−13
+, if p ≡ 7 (mod 8).
+8
+
+Proof. a) By definition, T3 is equal to the image of Fp -points (which are not cusps)
+P on X1 (8)
+P under
+the natural map g3 : X1 (8) → X1 (4) of degree 4. Since we have p+1−c(8) = 4 t∈T2 1+2 t∈T3 1,
+the claim follows.
+b) From the definition of T3 it follows that
+4
+
+X
+
+t∈T2
+
+P (t) + 2
+
+X
+
+P (t) =
+
+t∈T3 \T2
+
+X
+
+t∈g2 (X1 (8)(Fp ))
+t/
+∈cusps
+
+17
+
+P (t),
+
+hence
+
+P
+
+t∈T3 P (t) =
+
+Andrej Dujella and Matija Kazalicki
+X
+X
+P (t). Theorem 10 implies that
+P (t) −
+
+1
+2 t∈g (X (8)(F ))
+
+t∈T2
+
+p
+2
+1
+t/
+∈cusps
+
+3
+)=−
+T race(F robp |W1,ℓ
+
+=−
+
+X
+
+t∈ cusps
+
+X
+
+t∈cusps
+
+T race(F robp |(i∗ F)t ) −
+
+X
+
+t/
+∈cusps
+
+(p + 1 − P (t)) ,
+
+T race(F robp |(i∗ F)t ) − (p + 1)(p + 1 − c(8)) +
+
+X
+
+P (t),
+
+t/
+∈cusps
+
+3 ) = b(p),
+where the sums are over X1 (8)(Fp ). It follows from Proposition 7c) that T r(F robp |W1,ℓ
+and the claim follows. Note that Theorem 10 implies
+
+
+6, if p ≡ 1 (mod 8),
+
+
+
+2, if p ≡ 3 (mod 8),
+X
+T r(F robp |(i∗ F)t ) =
+
+4, if p ≡ 5 (mod 8),
+
+t∈cusps
+
+
+0, if p ≡ 7 (mod 8).
+
+5.4 X(2, 4)
+Universal elliptic curve E 2 over X(2, 4) has 4 singular fibers: t2 = 0 (the cusp above t1 = 1) and
+t2 = ∞ which are split multiplicative if p ≡ 1 (mod 4) and nonsplit multiplicative otherwise,
+and split multiplicative t2 = ±1 (two cusps above t1 = 0). Denote F = R1 h′2 ∗ Qℓ .
+Proposition 14.
+
+a)
+X
+
+1=
+
+t∈T1
+
+b)
+X
+
+P (t) =
+
+t∈T1
+
+c)
+
+X
+
+P (t)2 =
+
+t∈T1
+
+(
+
+p−3
+,
+2
+
+(p−1)2
+, if p ≡ 1 (mod 4),
+2
+p2 −2p−3
+, if p ≡ 3 (mod 4).
+2
+
+( 3
+
+p +1−d(p)
+, if p ≡ 1 (mod 4),
+2
+p3 −8p−7−d(p)
+, if p ≡ 3 (mod 4)
+2
+
+Proof. a) By definition, T1 is equal to the image of Fp -points (which are not cusps) on X(2,
+P 4)Fp
+under the natural map g2 : X(2, 4) → X1 (4) of degree 2. Since we have p + 1 − c(2, 4) = 2 t∈T1 1
+the claim follows.
+X
+X
+1
+P (t). Theorem 10 implies
+P (t) =
+b) We have
+2 t∈g (X(2,4)(F ))
+t∈T1
+
+1
+
+2
+)=−
+T race(F robp |W1,ℓ
+
+=−
+
+p
+
+t/
+∈cusps
+
+X
+
+t cusp
+
+X
+
+t cusp
+
+T race(F robp |(i∗ F)t ) −
+
+X
+
+t6= cusp
+
+(p + 1 − P (t)) ,
+
+T race(F robp |(i∗ F)t ) − (p + 1)(p + 1 − c(2, 4)) +
+
+X
+
+P (t).
+
+t6= cusp
+
+2 ) = 0, and the claim follows. Note
+Since dim S3 (Γ1 (4) ∩ Γ0 (2)) = 0, it follows T race(F robp |W1,ℓ
+
+18
+
+Diophantine m-tuples in finite fields and modular forms
+that we used
+(
+4, if p ≡ 1 (mod 4),
+T race(F robp |(i∗ F)t ) =
+0, if p ≡ 3 (mod 4).
+t∈cusps
+X
+X
+1
+P (t)2 =
+c) We have
+P (t)2 . Theorem 10 implies
+2 t∈g (X(2,4)(F ))
+X
+
+t∈T1
+
+1
+
+2
+)=−
+T race(F robp |W2,ℓ
+
+=−
+−
+
+p
+
+t/
+∈cusps
+
+X
+
+t∈ cusps
+
+X
+
+T race(F robp |(i∗ Sym2 F)t ) −
+2
+
+P (t) + 2(p + 1)
+
+t/
+∈cusps
+
+X
+
+t∈cusps
+
+X
+
+t/
+∈cusps
+
+
+X 
+(p + 1 − P (t))2 − p ,
+
+t/
+∈cusps
+
+P (t) − (p + 1 − c(2, 4))(p2 + p + 1)
+
+T race(F robp |(i∗ Sym2 F)t ).
+
+2 ) = d(p). The claim follows. Note that
+It follows from Proposition 7d) that T race(F robp |W2,ℓ
+we used
+X
+T race(F robp |(i∗ Sym2 F)t ) = 4.
+t∈cusps
+
+5.5 X(4, 8)
+For t ∈ Fp , t 6= 0, 1, denote by Et′ the elliptic curve Et /h2Ri. The curve Et′ is given by the equation
+Et′ : y 2 = (x − 2t)(x + 2t)(x − 2t + 4), and is isomorphic to the Legendre elliptic curve E1−t where
+Et : y 2 = x(x − 1)(x − t).
+Proposition 15. a) If p ≡ 1 (mod 4) and t ∈ T5 , then E1−t has full Fp -rational 4-torsion, and
+the point (1, 0) ∈ E1−t is divisible by 4.
+b) If p is an odd prime and t ∈ T4 , then the point (1, 0) ∈ E1−t is divisible by 4.
+
+c) If p ≡ 3 (mod 4) then there are no elliptic curves over Fp with full 4-torsion over Fp .
+
+Proof. a) and b) Let S ∈ Et be such that 2S ∈ Et (Fp ), 4S = R and hSi is Fp -rational. Then
+S + h2Ri ∈ Et /h2Ri is Fp -rational and has order 8. The point 4S + h2Ri maps to the point
+(1, 0) ∈ E1−t under Et /h2Ri ∼
+= E1−t .
+If p ≡ 1 (mod 4), and T ∈ Et (Fp ) of order 2, T 6= 2R, we have by Proposition 4a) and c),
+that x(T ) is a square in Fp and that P σ − P ∈ {O, 2R}, for all σ ∈ Gal(Fp /Fp ), where 2P = T .
+It follows that P + h2Ri is Fp -rational of order 4.
+c) If y 2 = (x − a)(x − b)(x − c) is an elliptic curve over Fp with a, b, c ∈ Fp , then it follows
+from the descent homomorphism that, for example, the point (a, 0) is divisible by 2 over Fp if
+and only if a − b and a − c are squares in Fp . If both (a, 0) and (b, 0) are divisible by 2 (i.e. if the
+elliptic curve has full Fp -rational 4-torsion), then both a − b and b − a are squares, hence −1 is
+a square in Fp , and p ≡ 1 (mod 4).
+Modular curve X(4, 8) is a moduli space for (generalized) elliptic curves with (linearly independent) points of order 8 and 4 with the fixed value of Weil pairing. We have a map
+g : X(4, 8) → X(2), given by the (E, Q, P ) 7→ (E, 2Q, 4P ), where Q and P are points on E
+of order 4 and 8 respectively. The degree of this map is 16 (note that we identify (E, Q, P )
+
+19
+
+Andrej Dujella and Matija Kazalicki
+with (E, −Q, −P ) and take into account only those pairs (Q, P ) which satisfy the Weil pairing
+condition). Denote by g̃ : X(2, 8) 7→ X(2) the map given by (E, Q, P ) 7→ (E, Q, 4P ).
+Proposition 16.
+
+b)
+
+a)
+
+p−a(p)−15
+
+, if p ≡ 1 (mod 8),
+
+16
+
+
+p−3
+
+X
+8 , if p ≡ 3 (mod 8),
+1 = p−a(p)−7
+
+, if p ≡ 5 (mod 8),
+
+16
+t∈T5
+
+
+ p−7 , if p ≡ 7 (mod 8).
+8
+
+
+3p+a(p)−21
+
+, if p ≡ 1 (mod 8),
+
+16
+
+
+p−3
+
+X
+4 , if p ≡ 3 (mod 8),
+1 = 3p+a(p)−13
+
+, if p ≡ 5 (mod 8),
+
+16
+t∈T4
+
+
+ p−7 , if p ≡ 7 (mod 8).
+4
+
+Proof. a) Let p ≡ 1 (mod 4). It follows from Proposition 4 that #T5 is equal to the number of
+t′ s for which the points (1, 0), (0, 0) ∈ Et are divisible by 4 and 2 (in Et (Fp )) respectively, which
+in turn, by Proposition 4 is equal to the number of the point in the image of Fp -point of X(4, 8)
+under the map g, i.e. #T4 = #g(X(4, 8)(Fp )).
+Note that f1 (τ ) is the modular form that corresponds under the modularity theorem to the
+elliptic curve X(4, 8), hence #X(4, 8)(Fp ) = p + 1 − a(p). Also, if one point in the preimage
+of g is Fp -rational, then the
+P same holds for all the points in the preimage, so we have that
+p + 1 − a(p) − c(4, 8) = 16 t∈T5 1, and the claim follows.
+If p ≡ 3 (mod 4) then #T5 = #T2 (by Proposition 4 a)), and the claim follows from Proposition
+12.
+b) Similarly as in part a), it follows from Proposition 4 that #T4 is equal to the number of
+elements in the image of Fp -rational points of X(2, 8) under the map g̃.
+Let p ≡ 1 (mod 4). There are #T5 points in the image of g̃ which are also in the image
+of g, hence each of these points have eight Fp -rational points in the preimage by the map g̃,
+while the remaining #T4 − #T5 points have four Fp -rational points in the preimage. Hence
+8#T5 + 4#(T4 − #T5 ) = p + 1 − c(2, 8), and the claim follows.
+If p ≡ 3 (mod 4) then by Proposition 15 there are no elliptic curves over Fp with full 4-torsion
+over Fp , hence 4#T4 = p + 1 − c(2, 8), and the claim follows.
+P
+P
+Next we prove that if p ≡ 3 (mod 4) then #T0 = 12 #T1 and t∈T0 P (t) = 21 t∈T1 P (t). By
+2
+definition, t ∈ T1 implies that 1 − t = u2 for some u ∈ Fp . Denote by t′ = 1 − u1 . It follows that
+2
+is a square, hence precisely
+t′ ∈ T1 and (t′ )′ = t. Moreover, only one of t = 1 − u2 and t′ = u u−1
+2
+one of them is an element of T0 . It follows that #T0 = 12 #T1 . The second equality now follows
+from the fact that P (t) = P (t′ ) (it is easy to check that Et and Et′ have the same j-invariants).
+Theorem 1 now follows from Proposition 5, Proposition 6, Propositions 11-16 and the previous
+discussion.
+6. Diophantine m-tuples in Fp and character sums
+In this section, we will use properties of character sums (sums of the Legendre symbols) to show
+that for arbitrary m ⩾ 2 there exist Diophantine m-tuples in Fp for sufficiently large p. We will
+
+20
+
+Diophantine m-tuples in finite fields and modular forms
+also derive formulas for the number of Diophantine pairs and triples in Fp .
+Theorem 17. Let m ⩾ 2 be an integer. If p > 22m−2 m2 is a prime, then there exists a Diophantine m-tuple in Fp .
+Proof. We prove the theorem by induction on m. For m = 2 and p > 16 (in fact, for p ⩾ 5), we
+may take the Diophantine pair {1, 3} in Fp .
+Let m ⩾ 2 be an integer such that the statement holds. Take a prime p > 22m (m + 1)2 . Since
+p > 22m−2 m2 , there exist a Diophantine m-tuple {a1 , . . . , am } in Fp . Let
+
+
+ai x + 1
+= 1, for i = 1, . . . , m}
+g := #{x ∈ Fp :
+p
+and denote by āi the multiplicative inverse of ai in Fp . Then, by [LN97, Exercise 5.64], we have
+
+  
+x + āi
+a¯i
+g=#{x ∈ Fp :
+=
+, for i = 1, . . . , m}
+p
+p
+
+
+p
+m−2
+1 √
+m
+⩾ m−
++ m
+p− .
+2
+2
+2
+2
+
+Since,
+
+
+
+1
+m−2
++ m
+2
+2
+
+
+
+√
+√
+m
++ (m + 1) ⩽ p
+p+
+2
+
+
+
+1
+3
+m
+− 1 + m + m+1
+2
+2
+2
+
+
+
+<
+
+m√
+p
+p < m,
+2
+2
+
+we get
+ that g > m + 1. Thus, we conclude that there exist x ∈ Fp , x 6∈ {0, a1 , a2 , . . . , am }, such
+
+that
+Fp .
+
+ai x+1
+p
+
+= 1 for i = 1, . . . , m. Hence, {a1 , . . . , am , x} is a Diophantine (m + 1)-tuple in
+
+In the proof of the next two propositions we will several times use the following well-known
+fact (see e.g. [Hua82, Section 7.8]):
+ 
+X  αx2 + βx + γ 
+α
+=−
+,
+p
+p
+x∈Fp
+
+provided β 2 − 4αγ 6≡ 0 (mod p).
+Proposition 18. Let p be an odd prime. The number of Diophantine pairs in Fp is equal to
+(
+(p−1)(p−2)
+, if p ≡ 1 (mod 4),
+(2)
+4
+N (p) = p2 −3p+4
+, if p ≡ 3 (mod 4).
+4
+Proof. We have
+4N
+
+(2)
+
+(p) =
+
+X
+
+a,b6=0,a6=b
+
+where
+
+ ′
+x
+p
+
+=
+
+ 
+x
+p
+
+for x 6= 0 and
+
+ ′
+
+
+
+1+
+
+
+
+ab + 1
+p
+
+′ 
+
+,
+
+0
+p
+
+= 1. Therefore, we have
+X
+X X
+X X  ab + 1 
+(2)
++
+1
+4N (p) =
+1+
+p
+b6=0 a6=0,b
+b6=0 a6=0,b
+b6=0,b2 6=−1
+
+ 2
+X
+X
+b +1
++
+= (p − 1)(p − 2) +
+−1 −
+p
+2
+b6=0
+
+21
+
+b6=0,b 6=−1
+
+1.
+
+Andrej Dujella and Matija Kazalicki
+If p ≡ 1 (mod 4), the last sum is equal to p − 3. Thus we get
+
+4N (2) (p) = (p − 1)(p − 2) − (p − 1) + 2 + (p − 3) = (p − 1)(p − 2).
+
+Similarly, for p ≡ 3 (mod 4), we get
+
+4N (2) (p) = (p − 1)(p − 2) − (p − 1) + 2 + (p − 1) = p2 − 3p + 4.
+
+Proposition 19. Let p be an odd prime. The number of Diophantine triples in Fp is equal to
+( (p−1)(p−3)(p−5)
+, if p ≡ 1 (mod 4),
+(3)
+N (p) = (p−3)(p48
+2 −6p+17)
+, if p ≡ 3 (mod 4).
+48
+
+Proof. We have
+
+48N
+
+(3)
+
+(p) =
+
+X
+
+1+
+
+S
+
+
+
+ab + 1
+p
+
+′  
+
+1+
+
+
+
+ac + 1
+p
+
+′  
+
+1+
+
+
+
+bc + 1
+p
+
+′ 
+
+,
+
+where the sum is taken over all triples a, b, c in Fp such that a, b, c 6= 0, a 6= b, a 6= c, b 6= c. Let
+us denote:
+X
+1,
+S1 =
+S
+
+S2 =
+
+X  ab + 1 
+p
+
+S
+
+S3 =
+
+X  ab + 1   ac + 1 
+p
+
+S
+
+S4 =
+
+p
+
+,
+
+X  ab + 1   ac + 1   bc + 1 
+p
+
+S
+
+S5 =
+
+,
+
+X
+
+p
+
+p
+
+,
+
+1,
+
+S′
+
+S6 =
+
+X  ab + 1 
+S′
+
+S7 =
+
+p
+
+,
+
+X  ab + 1   −a−1 b + 1 
+S′
+
+p
+
+p
+
+,
+
+where the sums S5 , S6 , S7 are taken over all pairs a, b in Fp such that a, b 6= 0, b 6= a, −a−1 ,
+a2 6= −1. Then we have
+48N (3) (p) = S1 + 3S2 + 3S3 + S4 + 3S5 + 6S6 + 3S7 .
+
+(1)
+
+Thus, it remains to compute the sums S1 , . . . , S7 . We will derive the formulas for the cases
+p ≡ 1, 3 (mod 4). When the formulas for these two cases differ, the upper sign will correspond
+to p ≡ 1 (mod 4), while the lower sign will correspond to p ≡ 3 (mod 4).
+We have
+S1 = (p − 1)(p − 2)(p − 3),
+X  ab + 1 
+S2 = (p − 3)
+= −(p − 3)2 ,
+p
+a,b6=0
+a6=b
+
+22
+
+Diophantine m-tuples in finite fields and modular forms
+X  ab + 1  X  ac + 1 
+S3 =
+p
+p
+c6=0,a,b
+
+a,b6=0
+a6=b
+
+=
+
+X 
+
+a,b6=0
+a6=b
+
+−1 −
+
+= (p − 3) −
+
+
+
+ab + 1
+p
+
+X
+
+a,b6=0
+a6=b
+ab+16=0
+
+1−
+
+
+
+ 2
+
+a +1
+−
+p
+
+X  ab + 1   a2 + 1 
+p
+
+a,b6=0
+a6=b
+
+2
+
+= (p − 3) − (p − 4p + 4 ± 1) −
+
+p
+
+X  a2 + 1  
+a6=0
+
+p
+
+ 2
+
+a +1
+−1 −
+p
+
+= (p − 3) − (p2 − 4p + 4 ± 1) − 2 + (p − 2 ∓ 1) = −p2 + 6p − 11 ∓ 2,
+
+X  ab + 1  X  ac + 1   bc + 1 
+S4 =
+p
+p
+p
+a,b6=0
+a6=b
+
+=
+
+c6=0,a,b
+
+ 2
+
+  2
+
+
+X  ab + 1    ab 
+a +1
+ab + 1
+b +1
+ab + 1
+−
+−1−
+−
+p
+p
+p
+p
+p
+p
+
+a,b6=0
+a6=b
+
+=−
+
+X X t + 1  t 
+a6=0 t6=0,a2
+
+p
+
+p
+
++
+
+X
+a6=0
+
+
+ 2
+X  a2 + 1 
+a +1
+−2
+1+
+p
+p
+a,b6=0
+a6=b
+ab+16=0
+
+ X 
+
+ 2
+ 2
+a +1
+a +1
++
+=−
+1+
+−1 −
+p
+p
+a6=0
+a6=0
+
+
+
+
+
+X
+a2 + 1
+a−2 + 1
+−2
+−1 − 1 −
+−
+p
+p
+X
+
+a6=0
+
+= (4p − 12) + 2((p − 1) − 2) = 6p − 18,
+
+S5 = p2 − 5p + 6 ∓ (p − 3),
+S6 =
+
+X 
+
+
+ 2
+a +1
+= −p + 4 ± 1,
+−1 −
+p
+
+X
+
+X
+
+a6=0
+a2 6=−1
+
+S7 =
+
+a6=0 c6=0,a,−a−1
+a2 6=−1
+
+=
+
+X
+
+
+
+ac + 1
+p
+
+
+
+−a−1 c + 1
+p
+
+(∓1 − 1) = −p + 3 ∓ (p − 3).
+
+a6=0
+a2 6=−1
+
+23
+
+
+
+Andrej Dujella and Matija Kazalicki
+Putting all these formulas together in (1), we get
+48N (3) (p) = p3 − 9p2 + 29p − 33 ∓ (6p − 18),
+
+and by writing separately the cases p ≡ 1, 3 (mod 4), we obtain the formula for N (3) (p) given in
+the statement of the proposition.
+For small values for m, the bound from Theorem 17 can be improved by using concrete
+examples of integer Diophantine m-tuples for m = 2, 3, 4 and rational Diophantine m-tuples for
+m = 5, 6. From the integer Diophantine pair {2, 4} we get N (2) (p) > 0 for p ⩾ 3; from the
+integer Diophantine triple {2, 4, 12} we get N (3) (p) > 0 for p ⩾ 7; from the integer Diophantine
+quadruples {1, 3, 8, 120} and {2, 24, 40, 7812} we get N (4) (p) > 0 for p ⩾ 11 (for any prime
+p ⩾ 11 at least one of these two quadruples gives, by the reduction modulo p, a Diophantine
+quadruple in Fp ); from the rational Diophantine quintuples {5/16, 21/16, 4, 285/16, 420} and
+{1/5, 21/20, 69/20, 25/4, 96/5} (see [Duj97]) we get N (5) (p) > 0 for p ⩾ 23; from the rational
+Diophantine sextuples {221/1260, 175/324, 203/180, 81/35, 265/28, 1120/9}, {377/1260, 119/180,
+297/140, 992/315, 175/9, 2275/4}, {5/36, 665/1521, 5/4, 32/9, 3213/676, 189/4} (see [Gibbs]) we
+get N (6) (p) > 0 for p ⩾ 43.
+We can follow the proof of Proposition 19 to sketch the proof of the asymptotic formula
+1 pm
+(m)
++ o(pm ). Indeed, we have
+N (p) = m
+(
+)
+m!
+2
+2
+
+
+X Y 
+m
+ai aj + 1 ′
+(m)
+(
+)
+2
+m!2 N (p) =
+1+
+,
+p
+1⩽i<j⩽m
+
+where the sum is taken
+P over all m-tuples a1 , . . . , am ofmdistinctmnon-zero elements of Fp . The main
+term comes from
+1 = (p − 1)(p − 2)...(p − m) = p + o(p ), while all other terms are of the
+form
+X X  f (am ) 
+,
+p
+a
+a ,...,a
+1
+
+m−1
+
+m
+
+where f (x) is a non-square polynomial of degree ⩽ m − 1 and the sums are taken over almost
+all m-tuples in Fp . By Weil’s estimate for character sums (see e.g. [LN97, Theorem 5.41]), we
+√
+conclude that the contribution of all these terms is O(pm−1 p) = o(pm ).
+
+Acknowledgements
+We would like to thank Ivica Gusić, Filip Najman and Anthony Scholl for some helpful comments.
+This work was supported by the QuantiXLie Centre of Excellence, a project cofinanced by the
+Croatian Government and European Union through the European Regional Development Fund
+- the Competitiveness and Cohesion Operational Programme (Grant KK.01.1.1.01.0004). A.D.
+was supported by the Croatian Science Foundation under the project no. 6422.
+References
+ALL08
+
+A. O. L. Atkin, W.-C. W. Li, L. Long, On Atkin-Swinnerton-Dyer congruence relations (2),
+Math. Ann. 340 (2008), no. 2, 335–358.
+
+BN16
+
+P. Bruin, F. Najman, A criterion to rule out torsion groups for elliptic curves over number fields,
+Res. Number Theory 2 (2016), no. 3, 1–13.
+
+24
+
+Diophantine m-tuples in finite fields and modular forms
+Del77
+
+P. Deligne, Cohomologie étale (SGA 4 21 ), Lect. Notes in Math. 569 (1977)
+
+Duj97
+Duj04
+
+A. Dujella, On Diophantine quintuples, Acta Arith. 81 (1997), 69–79.
+A. Dujella, There are only finitely many Diophantine quintuples, J. Reine Angew. Math. 566
+(2004), 183–214.
+A. Dujella, What is...a Diophantine m-tuple?, Notices of the AMS 63, 7 (2016), 772–774.
+
+Duj16
+
+DujKaz A. Dujella, M. Kazalicki, More on Diophantine sextuples, In:Number Theory Diophantine
+Problems, Uniform Distribution and Applications, Festschrift in honour of Robert F. Tichys
+60th birthday (C. Elsholtz, P. Grabner, Eds.), Springer-Verlag, Berlin, pp. (2017), 227–235.
+DKMS16 A. Dujella, M. Kazalicki, M. Mikić, M. Szikszai, There are infinitely many rational Diophantine
+sextuples, Int. Math. Res. Not. IMRN 2017 (2) (2017), 490–508.
+Gibbs
+Hua82
+
+P. E. Gibbs, A survey of rational Diophantine sextuples of low height, preprint, 2016.
+L. K. Hua, Introduction to Number Theory, Springer-Verlag, (1982).
+
+Kato04 K. Kato, p-adic Hodge theory and values of zeta functions of modular forms, Cohomologies
+p-adiques et applications arithmétiques. III. Astérisque 295 (2004), 117–290.
+Iwa97
+H. Iwaniec, Topics in Classical Automorphic Forms, American Mathematical Society, Providence, RI, (1997).
+LMFDB The LMFDB Collaboration, The L-functions and Modular Forms Database,
+http://www.lmfdb.org, (2016)[Online; accessed 20 September 2016].
+LN97
+MS10
+Naj12
+Ono03
+
+R. Lidl, H. Niederreiter, Finite Fields, Cambridge University Press, (1997).
+R. L. Miller, M. Stoll, Explicit isogeny descent on elliptic curves, Math. Comp. 82 (2013), 513–
+529.
+F. Najman, Exceptional elliptic curves over quartic fields, Int. J. Number Theory, 8 (2012),
+1231–1246.
+K. Ono, The Web of Modularity: Arithmetic of the Coefficients of Modular Forms and q-series,
+CBMS Regional Conference Series in Mathematics, 102 (2003).
+
+SAGE
+
+SageMath, the Sage Mathematics Software System (Version 7.2.), The Sage Developers, 2016,
+http://www.sagemath.org.
+
+Sch85
+
+A. J. Scholl, Modular forms and de Rham cohomology; Atkin-Swinnerton-Dyer congruences,
+Invent. Math. 79 (1985), 49–77.
+
+Sch88
+
+A. J. Scholl, The l-adic representations attached to a certain noncongurence subgroup, J. reine
+angew. Math. 392 (1988), 1–15.
+
+Sil09
+
+J. H. Silverman, The Arithmetic of Elliptic Curves, 2nd ed., Graduate Texts in Mathematics,
+vol. 106, Springer, Dordrecht, (2009).
+J. H. Silverman, Advanced Topics in the Arithmetics of Elliptic Curves, Graduate Texts in
+Mathematics, vol. 151, Springer-Verlag, New York, (1994).
+
+Sil94
+
+Andrej Dujella duje@math.hr
+Department of Mathematics, Faculty of Science, University of Zagreb, Bijenička cesta 30, 10000
+Zagreb, Croatia
+Matija Kazalicki matija.kazalicki@math.hr
+Department of Mathematics, Faculty of Science, University of Zagreb, Bijenička cesta 30, 10000
+Zagreb, Croatia
+
+25
+
+

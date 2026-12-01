@@ -1,0 +1,135 @@
+{
+ "key": [
+  455,
+  560,
+  565,
+  569,
+  577
+ ],
+ "orbits": [
+  {
+   "degree": 6,
+   "t_square": false,
+   "set_field_degree": 12,
+   "min_digits": 288,
+   "set_count_consistent": true,
+   "stabilizer_perms": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   ],
+   "minus_S_perms": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   ],
+   "real_conjugates": 0,
+   "conjugates": 12
+  },
+  {
+   "degree": 7,
+   "t_square": false,
+   "set_field_degree": 14,
+   "min_digits": 270,
+   "set_count_consistent": true,
+   "stabilizer_perms": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   ],
+   "minus_S_perms": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   ],
+   "real_conjugates": 0,
+   "conjugates": 14
+  },
+  {
+   "degree": 7,
+   "t_square": false,
+   "set_field_degree": 14,
+   "min_digits": 270,
+   "set_count_consistent": true,
+   "stabilizer_perms": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   ],
+   "minus_S_perms": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   ],
+   "real_conjugates": 2,
+   "conjugates": 14
+  },
+  {
+   "degree": 8,
+   "t_square": false,
+   "set_field_degree": 16,
+   "min_digits": 268,
+   "set_count_consistent": true,
+   "stabilizer_perms": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   ],
+   "minus_S_perms": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   ],
+   "real_conjugates": 2,
+   "conjugates": 16
+  }
+ ]
+}

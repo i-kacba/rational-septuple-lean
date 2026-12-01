@@ -1,0 +1,3 @@
+6f89a274c2c3a59e [0, 0, 0, -44, -48] [[-4, 8]] {'points': 202, 'edge or matching guard': 200, 'excluded chart value': 2} hits 0
+9db593c7866e869c [1, -1, 0, -4, 4] [[2, 0], [1, 0]] {'points': 1089, 'edge or matching guard': 1079, 'excluded chart value': 10} hits 0
+509edd797d784c06 [0, 0, 0, -1, 1] [[1, -1]] {'points': 101, 'edge or matching guard': 93, 'excluded chart value': 8} hits 0

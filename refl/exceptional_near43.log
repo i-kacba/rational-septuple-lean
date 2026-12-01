@@ -1,0 +1,4 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /refl/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /refl/../venv
+physical (Fraction(-29896, 7905), Fraction(-104321672, 29540985), Fraction(-36890, 11211), Fraction(-71003, 63240), Fraction(-23715, 29896), Fraction(411840, 1969399), Fraction(19961343, 78775960)) failed radicand 4084054408729/3878532421201
+all defining marks, forward map and inverse hold in Q(lambda,W); verified

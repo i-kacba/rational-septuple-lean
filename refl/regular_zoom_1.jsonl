@@ -1,0 +1,42 @@
+{"kind": "checkpoint", "fibres": 25, "populated": 0}
+{"kind": "checkpoint", "fibres": 50, "populated": 0}
+{"kind": "checkpoint", "fibres": 75, "populated": 0}
+{"kind": "checkpoint", "fibres": 100, "populated": 0}
+{"kind": "checkpoint", "fibres": 125, "populated": 0}
+{"kind": "checkpoint", "fibres": 150, "populated": 0}
+{"kind": "checkpoint", "fibres": 175, "populated": 0}
+{"kind": "checkpoint", "fibres": 200, "populated": 0}
+{"kind": "checkpoint", "fibres": 225, "populated": 0}
+{"kind": "checkpoint", "fibres": 250, "populated": 0}
+{"kind": "checkpoint", "fibres": 275, "populated": 0}
+{"kind": "checkpoint", "fibres": 300, "populated": 0}
+{"kind": "checkpoint", "fibres": 325, "populated": 0}
+{"kind": "checkpoint", "fibres": 350, "populated": 0}
+{"kind": "checkpoint", "fibres": 375, "populated": 0}
+{"kind": "checkpoint", "fibres": 400, "populated": 0}
+{"kind": "checkpoint", "fibres": 425, "populated": 0}
+{"kind": "checkpoint", "fibres": 450, "populated": 0}
+{"kind": "checkpoint", "fibres": 475, "populated": 0}
+{"kind": "checkpoint", "fibres": 500, "populated": 0}
+{"kind": "checkpoint", "fibres": 525, "populated": 0}
+{"kind": "checkpoint", "fibres": 550, "populated": 0}
+{"kind": "checkpoint", "fibres": 575, "populated": 0}
+{"kind": "checkpoint", "fibres": 600, "populated": 0}
+{"kind": "fibre", "t": "351446424/424566025", "rank": [1, 3], "n": 6, "seed": ["263322255336/315858104185", "2466754335367/2484320087545"]}
+{"kind": "checkpoint", "fibres": 625, "populated": 1, "positive_d_under_one": 3, "pairs": 6, "S": 0, "some_H": 0, "S_and_some_H": 0}
+{"kind": "checkpoint", "fibres": 650, "populated": 1, "positive_d_under_one": 3, "pairs": 6, "S": 0, "some_H": 0, "S_and_some_H": 0}
+{"kind": "checkpoint", "fibres": 675, "populated": 1, "positive_d_under_one": 3, "pairs": 6, "S": 0, "some_H": 0, "S_and_some_H": 0}
+{"kind": "checkpoint", "fibres": 700, "populated": 1, "positive_d_under_one": 3, "pairs": 6, "S": 0, "some_H": 0, "S_and_some_H": 0}
+{"kind": "checkpoint", "fibres": 725, "populated": 1, "positive_d_under_one": 3, "pairs": 6, "S": 0, "some_H": 0, "S_and_some_H": 0}
+{"kind": "checkpoint", "fibres": 750, "populated": 1, "positive_d_under_one": 3, "pairs": 6, "S": 0, "some_H": 0, "S_and_some_H": 0}
+{"kind": "checkpoint", "fibres": 775, "populated": 1, "positive_d_under_one": 3, "pairs": 6, "S": 0, "some_H": 0, "S_and_some_H": 0}
+{"kind": "fibre", "t": "470925336/629257225", "rank": [1, 3], "n": 5, "seed": ["2352803585824514417/3099980653699929745", "17143915470936/17386527869185"]}
+{"kind": "checkpoint", "fibres": 800, "populated": 2, "positive_d_under_one": 6, "pairs": 11, "S": 0, "some_H": 0, "S_and_some_H": 0}
+{"kind": "checkpoint", "fibres": 825, "populated": 2, "positive_d_under_one": 6, "pairs": 11, "S": 0, "some_H": 0, "S_and_some_H": 0}
+{"kind": "checkpoint", "fibres": 850, "populated": 2, "positive_d_under_one": 6, "pairs": 11, "S": 0, "some_H": 0, "S_and_some_H": 0}
+{"kind": "checkpoint", "fibres": 875, "populated": 2, "positive_d_under_one": 6, "pairs": 11, "S": 0, "some_H": 0, "S_and_some_H": 0}
+{"kind": "checkpoint", "fibres": 900, "populated": 2, "positive_d_under_one": 6, "pairs": 11, "S": 0, "some_H": 0, "S_and_some_H": 0}
+{"kind": "checkpoint", "fibres": 925, "populated": 2, "positive_d_under_one": 6, "pairs": 11, "S": 0, "some_H": 0, "S_and_some_H": 0}
+{"kind": "checkpoint", "fibres": 950, "populated": 2, "positive_d_under_one": 6, "pairs": 11, "S": 0, "some_H": 0, "S_and_some_H": 0}
+{"kind": "checkpoint", "fibres": 975, "populated": 2, "positive_d_under_one": 6, "pairs": 11, "S": 0, "some_H": 0, "S_and_some_H": 0}
+{"kind": "total", "fibres": 981, "populated": 2, "positive_d_under_one": 6, "pairs": 11, "S": 0, "some_H": 0, "S_and_some_H": 0}

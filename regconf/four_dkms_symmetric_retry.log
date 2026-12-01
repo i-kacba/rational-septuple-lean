@@ -1,0 +1,73 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /regconf/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /regconf/../venv
+ROWS ["315,567,583,606", "315,561,576,599", "315,561,578,598", "315,561,598,602", "315,561,567,602", "315,561,567,603", "315,561,567,606", "315,561,567,607", "315,560,567,599", "315,560,567,606", "315,561,569,601", "315,561,569,605", "315,561,569,607", "315,561,576,600", "315,561,576,602", "315,561,576,603", "315,561,578,600", "315,561,578,601"]
+START 315,561,576,599
+START 315,561,578,598
+START 315,567,583,606
+COMPLETE 315,561,578,598
+STATUS 315,561,578,598 searched(H=100000 in r on factor 1; H=100000 in r on factor 2; H=100000 in r on factor 3)
+START 315,561,598,602
+COMPLETE 315,561,598,602
+STATUS 315,561,598,602 searched(H=100000 in r on factor 0; H=100000 in r on factor 2; H=100000 in r on factor 3; H=100000 in r on factor 4)
+START 315,561,567,602
+INCOMPLETE 315,561,576,599 search 124
+STATUS 315,561,576,599 partial(dkms-ratio plane model; 2 of 9 factor sweeps checkpointed; completed factor bounds H(r)≤100000, H(r)≤1000000; search reached 1191-second limit)
+INCOMPLETE 315,567,583,606 search 124
+START 315,561,567,603
+STATUS 315,567,583,606 partial(dkms-ratio plane model; 1 of 11 factor sweeps checkpointed; completed factor bounds H(r)≤1000000; search reached 1198-second limit)
+START 315,561,567,606
+INCOMPLETE 315,561,567,602 search 124
+STATUS 315,561,567,602 partial(dkms-ratio plane model; 11 of 22 factor sweeps checkpointed; completed factor bounds H(r)≤100000, H(r)≤1000000; search reached 1155-second limit)
+START 315,561,567,607
+COMPLETE 315,561,567,607
+STATUS 315,561,567,607 searched(H=100000 in r on factor 0; H=100000 in r on factor 1; H=100000 in r on factor 2; H=1000000 in r on factor 6)
+START 315,560,567,599
+COMPLETE 315,560,567,599
+STATUS 315,560,567,599 searched(H=100000 in r on factor 0; H=100000 in r on factor 1; H=100000 in r on factor 2; H=100000 in r on factor 3)
+START 315,560,567,606
+COMPLETE 315,561,567,603
+STATUS 315,561,567,603 searched(H=100000 in r on factor 0; H=100000 in r on factor 1; H=100000 in r on factor 2; H=100000 in r on factor 3; H=100000 in r on factor 4; H=1000000 in r on factor 5; H=1000000 in r on factor 6; H=100000 in r on factor 11)
+START 315,561,569,601
+COMPLETE 315,561,567,606
+STATUS 315,561,567,606 searched(H=100000 in r on factor 0; H=100000 in r on factor 1; H=1000000 in r on factor 2; H=1000000 in r on factor 3; H=100000 in r on factor 4; H=100000 in r on factor 5; H=1000000 in r on factor 9)
+START 315,561,569,605
+COMPLETE 315,560,567,606
+STATUS 315,560,567,606 searched(H=100000 in r on factor 0; H=100000 in r on factor 1; H=100000 in r on factor 2; H=1000000 in r on factor 6)
+START 315,561,569,607
+COMPLETE 315,561,569,607
+STATUS 315,561,569,607 searched(H=100000 in r on factor 0; H=100000 in r on factor 1; H=1000000 in r on factor 5; H=100000 in r on factor 7)
+START 315,561,576,600
+COMPLETE 315,561,576,600
+STATUS 315,561,576,600 searched(H=100000 in r on factor 0; H=1000000 in r on factor 1; H=100000 in r on factor 2)
+START 315,561,576,602
+COMPLETE 315,561,569,601
+STATUS 315,561,569,601 searched(H=100000 in r on factor 0; H=100000 in r on factor 1; H=100000 in r on factor 2; H=100000 in r on factor 4; H=100000 in r on factor 5; H=100000 in r on factor 6; H=100000 in r on factor 7; H=1000000 in r on factor 8; H=100000 in r on factor 9; H=1000000 in r on factor 10; H=100000 in r on factor 11; H=1000000 in r on factor 12; H=100000 in r on factor 13; H=1000000 in r on factor 18)
+START 315,561,576,603
+COMPLETE 315,561,569,605
+STATUS 315,561,569,605 searched(H=100000 in r on factor 0; H=100000 in r on factor 1; H=1000000 in r on factor 2; H=1000000 in r on factor 3; H=100000 in r on factor 5; H=100000 in r on factor 6; H=1000000 in r on factor 9)
+START 315,561,578,600
+COMPLETE 315,561,578,600
+STATUS 315,561,578,600 searched(H=100000 in r on factor 0; H=1000000 in r on factor 1; H=100000 in r on factor 2)
+START 315,561,578,601
+COMPLETE 315,561,576,603
+STATUS 315,561,576,603 searched(H=100000 in r on factor 0; H=100000 in r on factor 1; H=100000 in r on factor 2; H=100000 in r on factor 3; H=100000 in r on factor 4; H=1000000 in r on factor 5; H=1000000 in r on factor 6; H=100000 in r on factor 11)
+COMPLETE 315,561,576,602
+STATUS 315,561,576,602 searched(H=100000 in r on factor 0; H=100000 in r on factor 1; H=100000 in r on factor 2; H=100000 in r on factor 3; H=1000000 in r on factor 4; H=100000 in r on factor 5; H=100000 in r on factor 6; H=100000 in r on factor 7; H=100000 in r on factor 8; H=100000 in r on factor 9; H=100000 in r on factor 10; H=1000000 in r on factor 11; H=1000000 in r on factor 16; H=1000000 in r on factor 17; H=1000000 in r on factor 18)
+COMPLETE 315,561,578,601
+STATUS 315,561,578,601 searched(H=100000 in r on factor 0; H=100000 in r on factor 1; H=100000 in r on factor 2; H=100000 in r on factor 4; H=100000 in r on factor 5; H=100000 in r on factor 6; H=100000 in r on factor 7; H=1000000 in r on factor 8; H=100000 in r on factor 9; H=1000000 in r on factor 10; H=100000 in r on factor 11; H=1000000 in r on factor 12; H=100000 in r on factor 13; H=1000000 in r on factor 18)
+{"0": {"searched": 211, "model_timeout": 5, "partial": 1}, "315": {"searched": 100, "model_timeout": 22, "partial": 3}}
+PASS_COMPLETE {"searched": 15, "partial": 3}
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /regconf/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /regconf/../venv
+RESUME_ROWS ["315,561,576,599", "315,567,583,606", "315,561,567,602"]
+START 315,561,567,602
+START 315,561,576,599
+START 315,567,583,606
+COMPLETE 315,561,576,599
+STATUS 315,561,576,599 searched(H=1000000 in r on factor 0; H=100000 in r on factor 1; H=1000000 in r on factor 2)
+COMPLETE 315,561,567,602
+STATUS 315,561,567,602 searched(H=100000 in r on factor 0; H=100000 in r on factor 1; H=100000 in r on factor 2; H=100000 in r on factor 3; H=1000000 in r on factor 4; H=100000 in r on factor 5; H=100000 in r on factor 6; H=100000 in r on factor 7; H=100000 in r on factor 8; H=100000 in r on factor 9; H=100000 in r on factor 10; H=1000000 in r on factor 11; H=1000000 in r on factor 16; H=1000000 in r on factor 17; H=1000000 in r on factor 18)
+COMPLETE 315,567,583,606
+STATUS 315,567,583,606 searched(H=1000000 in r on factor 0; H=1000000 in r on factor 1; H=100000 in r on factor 2; H=1000000 in r on factor 3; H=1000000 in r on factor 4; H=100000 in r on factor 5)
+{"0": {"searched": 211, "model_timeout": 5, "partial": 1}, "315": {"searched": 103, "model_timeout": 22}}
+RESUME_COMPLETE {"searched": 3}

@@ -1,0 +1,114 @@
+(568, 4, 4) excluded identically zero entries [] collisions [(2, 5), (4, 6)]
+(568, 5, 4) excluded identically zero entries [] collisions [(4, 6)]
+(568, 5, 5) ordinary over algebraic closure
+(568, 5, 5) smooth rational quotient point 1 1
+(568, 5, 5) real control at t -2 w in ('-3272263361490028668783076165381532867/2000000000000000000000000000000000000', '-3272263361490028668783072165381532867/2000000000000000000000000000000000000')
+(568, 5, 5) Hensel control p 2 t -2 scale 1/8 centre 1520772976039843 residual/derivative orders (51, 0)
+(568, 5, 5) Hensel control p 3 t 2 scale 1 centre 40540080601840740004502 residual/derivative orders (49, 1)
+(568, 5, 5) Hensel control p 5 t -2 scale 1 centre 1133113221278605022349655788766749 residual/derivative orders (48, 0)
+(568, 5, 5) Hensel control p 7 t -2 scale 1 centre 25618106858641138707608740441995219379086 residual/derivative orders (48, 0)
+(568, 5, 5) Hensel control p 11 t 2 scale 1 centre 30230919367490756476309059909805961610121589220101 residual/derivative orders (48, 0)
+(568, 5, 5) Hensel control p 13 t -2 scale 1 centre 244787775081181364760384092951894857987950744878371440 residual/derivative orders (48, 0)
+(568, 5, 5) Hensel control p 17 t -4 scale 1 centre 73496887426785882847265296736838794513026743487958873686138 residual/derivative orders (48, 0)
+(568, 5, 5) Hensel control p 19 t -4/3 scale 1 centre 21861911119956371121053159060218747002239657536775570259657907 residual/derivative orders (48, 0)
+(568, 5, 5) Hensel control p 23 t 2 scale 1 centre 148198317777372894941985034061107028538335479627757095825660507756 residual/derivative orders (48, 0)
+(568, 5, 5) Hensel control p 29 t -1/2 scale 1 centre 11048463299962633215915181178361065492095346097011470290560072686741559 residual/derivative orders (48, 0)
+(568, 5, 5) Hensel control p 31 t 2 scale 1 centre 155424199369561664610389214891821883353802215657453640515713693795326356 residual/derivative orders (48, 0)
+(568, 5, 5) Hensel control p 37 t -1/2 scale 1 centre 650155187646062610004039395053162921817481861736739255466440697549089423950 residual/derivative orders (48, 0)
+(568, 5, 5) Hensel control p 41 t -2 scale 1 centre 183706915578374614830142725183400715983254650578753933730251495080182025512077 residual/derivative orders (48, 0)
+(568, 5, 5) parameter fibres 1216763 exact fibres 3 quotient roots 3 guarded decodes 2
+(568, 6, 5) ordinary over algebraic closure
+(568, 6, 5) smooth rational quotient point 1 1
+(568, 6, 5) real control at t -2 w in ('-8844663961409617677967313640639393363/5000000000000000000000000000000000000', '-8844663961409617677967303640639393363/5000000000000000000000000000000000000')
+(568, 6, 5) Hensel control p 2 t -2 scale 1/8 centre 1565972483904091 residual/derivative orders (52, 0)
+(568, 6, 5) Hensel control p 3 t -2 scale 1 centre 106770746634796910083556 residual/derivative orders (51, 1)
+(568, 6, 5) Hensel control p 5 t 2 scale 1 centre 3534758656952860474124507998935824 residual/derivative orders (48, 0)
+(568, 6, 5) Hensel control p 7 t -2 scale 1 centre 10310094737460666683317332823856310851180 residual/derivative orders (48, 0)
+(568, 6, 5) Hensel control p 11 t 2 scale 1 centre 39577010319196080111298741385733801338310786007726 residual/derivative orders (48, 0)
+(568, 6, 5) Hensel control p 13 t -2 scale 1 centre 145837694330993323296741749994375896408931354881869157 residual/derivative orders (48, 0)
+(568, 6, 5) Hensel control p 17 t -2/3 scale 1 centre 32835066124631559094297473473396356041708854894170767437365 residual/derivative orders (48, 0)
+(568, 6, 5) Hensel control p 19 t -2/3 scale 1 centre 19097052193161781213583579021004865386159086480513709548842931 residual/derivative orders (48, 0)
+(568, 6, 5) Hensel control p 23 t -2/3 scale 1 centre 24018483120609360584073355578051029666581779054773430338600565981 residual/derivative orders (48, 0)
+(568, 6, 5) Hensel control p 29 t -2/3 scale 1 centre 9260807942225540431470937701080597480522149642567730934868212866065250 residual/derivative orders (48, 0)
+(568, 6, 5) Hensel control p 31 t 2 scale 1 centre 221421006959874622316243431544558712722944801371640887446381912873256486 residual/derivative orders (48, 0)
+(568, 6, 5) Hensel control p 37 t 2 scale 1 centre 775633914534584209776777705008275744744684905633046580461803882949318888038 residual/derivative orders (48, 0)
+(568, 6, 5) Hensel control p 41 t -3/2 scale 1 centre 175721596476706892925993910324479030203992951804680606728838399918259972197579 residual/derivative orders (48, 0)
+(568, 6, 5) parameter fibres 1216763 exact fibres 3 quotient roots 6 guarded decodes 5
+(562, 4, 4) excluded identically zero entries [] collisions [(2, 6), (3, 5)]
+(562, 5, 4) excluded identically zero entries [] collisions [(2, 6)]
+(562, 4, 5) excluded identically zero entries [] collisions [(3, 5)]
+(562, 5, 8) ordinary over algebraic closure
+(562, 5, 8) smooth rational quotient point 1 -1
+(562, 5, 8) real control at t -2 w in ('-26290428699499675162134725949040844949/10000000000000000000000000000000000000', '-26290428699499675162134705949040844949/10000000000000000000000000000000000000')
+(562, 5, 8) Hensel control p 2 t -3 scale 1 centre 924544322856227 residual/derivative orders (58, 5)
+(562, 5, 8) Hensel control p 3 t -2 scale 1 centre 506905964572626105346361 residual/derivative orders (50, 0)
+(562, 5, 8) Hensel control p 5 t -2 scale 1 centre 213778354750841378388432347218847 residual/derivative orders (48, 0)
+(562, 5, 8) Hensel control p 7 t -2 scale 1 centre 28378994838586484928209288756989012497504 residual/derivative orders (48, 0)
+(562, 5, 8) Hensel control p 11 t -3/2 scale 1 centre 94000761409617084678371218197083369343213016991257 residual/derivative orders (48, 0)
+(562, 5, 8) Hensel control p 13 t -1/2 scale 1 centre 11220523659831158206241726672233857881614635624806476 residual/derivative orders (48, 0)
+(562, 5, 8) Hensel control p 17 t -2/3 scale 1 centre 56095384307964752975761805130458776660456401590058150175889 residual/derivative orders (48, 0)
+(562, 5, 8) Hensel control p 19 t -1/3 scale 1 centre 21303240886386230583161989716961073842192501804111190093878941 residual/derivative orders (49, 1)
+(562, 5, 8) Hensel control p 23 t -2/3 scale 1 centre 77563220128843231701094669190962298496935534928711456450253441229 residual/derivative orders (49, 0)
+(562, 5, 8) Hensel control p 29 t -1/2 scale 1 centre 5310889717381409621391344814876323312009754677543103601344903169174101 residual/derivative orders (48, 0)
+(562, 5, 8) Hensel control p 31 t -2 scale 1 centre 39641230932291549357013238211839230023530729091509086423035902471888159 residual/derivative orders (48, 0)
+(562, 5, 8) Hensel control p 37 t 2/3 scale 1 centre 1220027091693457816839262035274423260099337360533684462894214824260128480044 residual/derivative orders (48, 0)
+(562, 5, 8) Hensel control p 41 t -2 scale 1 centre 40247223079768578839944342083468010125954172260410809820302164061553602993946 residual/derivative orders (48, 0)
+(562, 5, 8) parameter fibres 1216763 exact fibres 5 quotient roots 6 guarded decodes 5
+(563, 4, 2) excluded identically zero entries [6] collisions [(1, 5)]
+(563, 4, 2) degenerate genus-two sextic h27t^6 - 2*h27t^5 + 11*h27t^4 - 16*h27t^3 + 15*h27t^2 - 6*h27t + 1
+(563, 13, 11) ordinary over algebraic closure
+(563, 13, 11) smooth rational quotient point 1 -1
+(563, 13, 11) real control at t -2 w in ('-26190237978400574540335458462362630577/10000000000000000000000000000000000000', '-26190237978400574540335438462362630577/10000000000000000000000000000000000000')
+(563, 13, 11) Hensel control p 2 t -2 scale 2 centre 82575871100219 residual/derivative orders (50, 3)
+(563, 13, 11) Hensel control p 3 t -2 scale 1/3 centre 280035718591981825063205 residual/derivative orders (51, 0)
+(563, 13, 11) Hensel control p 5 t -2 scale 1/25 centre 3427429615722236123737678038243711 residual/derivative orders (48, 0)
+(563, 13, 11) Hensel control p 7 t -2 scale 1 centre 4839950123389302237940931531975732707626 residual/derivative orders (49, 1)
+(563, 13, 11) Hensel control p 11 t -3 scale 1 centre 54434213564536379975824778825857781674403275472685 residual/derivative orders (48, 0)
+(563, 13, 11) Hensel control p 13 t -1/2 scale 1 centre 218417580562805556304906630376191986986480085168794617 residual/derivative orders (50, 2)
+(563, 13, 11) Hensel control p 17 t -2/3 scale 1 centre 44820890965215102651957215579841729299566002593533304977379 residual/derivative orders (49, 0)
+(563, 13, 11) Hensel control p 19 t -2 scale 1 centre 14363254140655449943168722211425993912879421383360261841155565 residual/derivative orders (48, 0)
+(563, 13, 11) Hensel control p 23 t -2 scale 1 centre 49761992825027727831037792234285011656077867269031305593724954880 residual/derivative orders (48, 0)
+(563, 13, 11) Hensel control p 29 t -1/2 scale 1 centre 3008158305943233279368850151952739138610534950075692764644866027786265 residual/derivative orders (50, 2)
+(563, 13, 11) Hensel control p 31 t -2 scale 1 centre 76124245628777717805978224247336975268144573077313948628765487769145217 residual/derivative orders (48, 0)
+(563, 13, 11) Hensel control p 37 t -1/2 scale 1 centre 459679698825072240337745641121091990889708925980042607432820253446923946996 residual/derivative orders (48, 0)
+(563, 13, 11) Hensel control p 41 t -2 scale 1 centre 87255481511979224844036114391737812227221487356364116228387981348798945342722 residual/derivative orders (48, 0)
+(563, 13, 11) parameter fibres 1216763 exact fibres 2 quotient roots 3 guarded decodes 3
+(598, 4, 4) excluded identically zero entries [] collisions [(2, 5), (4, 6)]
+(598, 4, 4) excluded identically zero entries [] collisions [(2, 6), (3, 5)]
+(598, 5, 4) excluded identically zero entries [] collisions [(2, 6)]
+(598, 5, 5) ordinary over algebraic closure
+(598, 5, 5) same plane curve and recovered scale as (568, 5, 5)
+(598, 8, 8) ordinary over algebraic closure
+(598, 8, 8) smooth rational quotient point 1 -1
+(598, 8, 8) real control at t -2 w in ('-25973965855849099954538067385359060499/10000000000000000000000000000000000000', '-25973965855849099954538047385359060499/10000000000000000000000000000000000000')
+(598, 8, 8) Hensel control p 2 t -1/2 scale 1/8 centre 2626013950987 residual/derivative orders (48, 0)
+(598, 8, 8) Hensel control p 3 t -2 scale 1/3 centre 66044660365660803491996 residual/derivative orders (48, 0)
+(598, 8, 8) Hensel control p 5 t -2 scale 1/25 centre 3405832563297776467150983559338506 residual/derivative orders (48, 0)
+(598, 8, 8) Hensel control p 7 t -2 scale 1 centre 28951075546361558587973434008538220837676 residual/derivative orders (48, 0)
+(598, 8, 8) Hensel control p 11 t 2 scale 1 centre 3802936680861108436646524083741636193208787100334 residual/derivative orders (48, 0)
+(598, 8, 8) Hensel control p 13 t -3/2 scale 1/169 centre 25129367391366597245903021819216419177557020298473151 residual/derivative orders (48, 0)
+(598, 8, 8) Hensel control p 17 t 3/2 scale 1 centre 87139939475799309808839533387339661642464896555987498642271 residual/derivative orders (48, 0)
+(598, 8, 8) Hensel control p 19 t 2 scale 1 centre 13675093409145331504965888203686835724969649798460338774802035 residual/derivative orders (48, 0)
+(598, 8, 8) Hensel control p 23 t -2/3 scale 1 centre 44038842054084742660784796671918122892896626558125897486249280682 residual/derivative orders (48, 0)
+(598, 8, 8) Hensel control p 29 t 1/3 scale 1 centre 13813127684638424755994033780125656573292141973317489534526430863708013 residual/derivative orders (48, 0)
+(598, 8, 8) Hensel control p 31 t -1/3 scale 1 centre 302789448464088603706470803409161338392618536495009727623907169574182712 residual/derivative orders (48, 0)
+(598, 8, 8) Hensel control p 37 t -2 scale 1 centre 203098604583697207676112794549100054302050755571302629614223495044526369927 residual/derivative orders (48, 0)
+(598, 8, 8) Hensel control p 41 t -2 scale 1 centre 201890581812223710873322654070930628989651559831893477455777481602256380423843 residual/derivative orders (48, 0)
+(598, 8, 8) parameter fibres 1216763 exact fibres 0 quotient roots 0 guarded decodes 0
+(598, 9, 9) ordinary over algebraic closure
+(598, 9, 9) smooth rational quotient point 1 -1
+(598, 9, 9) real control at t -2 w in ('-2994044497845550392772960040032474141/5000000000000000000000000000000000000', '-2994044497845550392772950040032474141/5000000000000000000000000000000000000')
+(598, 9, 9) Hensel control p 2 t -2 scale 1/8 centre 1878650682772147 residual/derivative orders (51, 0)
+(598, 9, 9) Hensel control p 3 t -2 scale 1/3 centre 565152923192519743321166 residual/derivative orders (51, 0)
+(598, 9, 9) Hensel control p 5 t -2 scale 1 centre 1175360611078886878341388829508937 residual/derivative orders (49, 1)
+(598, 9, 9) Hensel control p 7 t -1/2 scale 1 centre 4882239719203037456452250907907105801113 residual/derivative orders (48, 0)
+(598, 9, 9) Hensel control p 11 t -2 scale 1 centre 40541076741707925321513389131668156156713550166669 residual/derivative orders (48, 0)
+(598, 9, 9) Hensel control p 13 t -2 scale 1 centre 204248626769733069295913564951774963869321058466401750 residual/derivative orders (49, 0)
+(598, 9, 9) Hensel control p 17 t 3/2 scale 1 centre 30833362044165048798657668597724261434968668106136400909002 residual/derivative orders (48, 0)
+(598, 9, 9) Hensel control p 19 t 3/2 scale 1 centre 23676635799931010557720436659518188449661201657046327451466436 residual/derivative orders (48, 0)
+(598, 9, 9) Hensel control p 23 t -2 scale 1 centre 117589911977000774054944583352468284696358275173035225743500489579 residual/derivative orders (48, 0)
+(598, 9, 9) Hensel control p 29 t -3/2 scale 1 centre 10683755178217132025101327477347020473530180344140502899269648079999753 residual/derivative orders (48, 0)
+(598, 9, 9) Hensel control p 31 t -2 scale 1 centre 43070799622999788482945431588575235675877276242016811900568124864391164 residual/derivative orders (48, 0)
+(598, 9, 9) Hensel control p 37 t -2 scale 1 centre 271925570202434876273039782720910869302683313551441938650346980410758257955 residual/derivative orders (48, 0)
+(598, 9, 9) Hensel control p 41 t -2 scale 1 centre 169577924493466464616630505473881106623854204805303861468786090657239951330883 residual/derivative orders (48, 0)
+(598, 9, 9) parameter fibres 1216763 exact fibres 3 quotient roots 3 guarded decodes 2

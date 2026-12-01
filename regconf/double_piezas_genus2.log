@@ -1,0 +1,66 @@
+rational 1 [(1, 1, True, ('pole', '2', '1', '2', 'x - 5')), (1, 1, True, ('pole', '2', '1', '1', '3*x + 4')), (2, 2, True, ('pole', '1', '3/2', '1/2', '2*x**2 - 3'))]
+rational 0 [(1, 1, True, ('-1', '2', '1', '1', 'x - 2')), (1, 1, True, ('-1', '2', '1', '1', 'x + 2')), (2, 1, True, ('-2', '2', '16*x**2 - 120*x + 241'))]
+rational -1 [(1, 1, True, ('pole', '2', '1', '2', 'x - 5')), (1, 1, True, ('pole', '2', '1', '1', '3*x - 4')), (2, 2, True, ('pole', '1', '-3/2', '1/2', '2*x**2 + 3'))]
+rational 1/2 [(1, 1, True, ('225*x - 136',)), (3, 3, True, ('-8/9', '1/3', '2187*x**3 - 256'))]
+rational -1/2 [(1, 1, True, ('225*x - 136',)), (3, 3, True, ('-8/9', '1/3', '2187*x**3 + 256'))]
+simple 6 contribution 6
+algebraic discr degree 8 exponent 2 gcd 1 contribution 0
+algebraic discr degree 10 exponent 2 gcd 1 contribution 0
+infty [(4, 2, True, ('0', '1/2', 'x**4 - 512'))]
+ramification 14 14 genus bounds 4 4
+rational 1 [(1, 1, True, ('pole', '2', '1/4', '1', '8*x + 1')), (1, 1, True, ('pole', '2', '1/4', '1', '24*x + 7')), (2, 2, True, ('pole', '1', '3/4', '1/2', '16*x**2 - 3'))]
+rational 0 [(1, 2, True, ('-1', '1', '1', '1/2', 'x - 2')), (1, 2, True, ('-1', '1', '1', '1/2', 'x + 2')), (2, 1, True, ('-2', '1', '16*x**2 - 120*x + 241'))]
+rational 1/4 [(1, 1, True, ('225*x - 136',)), (3, 3, True, ('-8/9', '1/3', '2187*x**3 - 256'))]
+simple 3 contribution 3
+algebraic discr degree 4 exponent 2 gcd 1 contribution 0
+algebraic discr degree 5 exponent 2 gcd 1 contribution 0
+infty [(4, 4, True, ('0', '1/4', 'x**4 - 512'))]
+ramification 10 10 genus bounds 2 2
+singular infinite ordinate quotient_param - 1
+singular affine ordinate quotient_param -1
+singular affine ordinate quotient_param -2
+singular affine ordinate quotient_param^4 + quotient_param^2 - 7*quotient_param + 2 Mod(11/9*quotient_param^3 + 23/9*quotient_param^2 + 46/9*quotient_param - 25/9, quotient_param^4 + quotient_param^2 - 7*quotient_param + 2)
+singular affine ordinate quotient_param^5 + quotient_param^4 - 4*quotient_param^2 - 3*quotient_param + 2 Mod(5/9*quotient_param^4 + 16/9*quotient_param^3 + 28/9*quotient_param^2 + 20/9*quotient_param - 25/9, quotient_param^5 + quotient_param^4 - 4*quotient_param^2 - 3*quotient_param + 2)
+canonical forms (u - 1)*(4*u**5*z + 8*u**5 + u**4*z**2 - 20*u**4 - 7*u**3*z**2 - 34*u**3*z - 56*u**3 + 15*u**2*z**2 + 76*u**2*z + 85*u**2 - 13*u*z**2 - 58*u*z - 49*u + 4*z**2 + 12*z + 8)/4 (u - 1)*(u**5*z**2 - 4*u**5 - 5*u**4*z**2 - 24*u**4*z - 12*u**4 + 13*u**3*z**2 + 76*u**3*z + 131*u**3 - 19*u**2*z**2 - 104*u**2*z - 133*u**2 + 14*u*z**2 + 64*u*z + 58*u - 4*z**2 - 12*z - 8)
+hyperelliptic s**6 + 32*s**5 + 456*s**4 + 3648*s**3 + 16976*s**2 + 42496*s + 44032 inverse R from (s**4 + 8*s**3 + 24*s**2 + 32*s + 16, -4*s**4 - 80*s**3 - 664*s**2 - 2464*s - 3360, 16*s**2 + 128*s + 272, 4*s + 16)
+FROBENIUS 5 charpoly x^4 + 4*x^3 + 10*x^2 + 20*x + 25 factor degrees [2, 2]
+FROBENIUS 7 charpoly x^4 + 5*x^3 + 18*x^2 + 35*x + 49 factor degrees [2, 2]
+FROBENIUS 11 charpoly x^4 + 2*x^3 + 17*x^2 + 22*x + 121 factor degrees [4]
+FROBENIUS 13 charpoly x^4 + 4*x^3 + 17*x^2 + 52*x + 169 factor degrees [4]
+FROBENIUS 17 charpoly x^4 + 4*x^3 + 11*x^2 + 68*x + 289 factor degrees [4]
+FROBENIUS 19 charpoly x^4 + 5*x^3 + 42*x^2 + 95*x + 361 factor degrees [2, 2]
+FROBENIUS 23 charpoly x^4 - 2*x^3 + 24*x^2 - 46*x + 529 factor degrees [4]
+FROBENIUS 29 charpoly x^4 + 8*x^3 + 59*x^2 + 232*x + 841 factor degrees [4]
+FROBENIUS 43 charpoly x^4 - x^3 + 42*x^2 - 43*x + 1849 factor degrees [4]
+FROBENIUS 47 charpoly x^4 + 4*x^3 + 3*x^2 + 188*x + 2209 factor degrees [4]
+FROBENIUS 53 charpoly x^4 + 18*x^3 + 172*x^2 + 954*x + 2809 factor degrees [4]
+FROBENIUS 59 charpoly x^4 + 2*x^3 - 18*x^2 + 118*x + 3481 factor degrees [4]
+HYP POINT -38/3 -13504/27 R 45/32
+HYP POINT -38/3 13504/27 R 137/2048
+HYP POINT -8 -64 R 1
+HYP POINT -8 64 R 17/81
+HYP POINT -6 -32 R 5/4
+HYP POINT -6 32 R 1/4
+HYP POINT -4 -16 R 1
+HYP POINT -4 16 R 1
+HYP POINT -14/5 -4064/125 R 1/4
+HYP POINT -14/5 4064/125 R 1525/4
+HYP POINT -2 -64 R 5/32
+HYP POINT -2 64 R infinity
+HYP LIFT 0 0 -1 guard
+HYP LIFT 0 0 0 guard
+HYP LIFT 1/4 1/2 -8/9 guard
+HYP LIFT 1/4 1/2 0 guard
+HYP LIFT 1/4 -1/2 -8/9 guard
+HYP LIFT 1/4 -1/2 0 guard
+HYP LIFT 1 1 0 guard
+HYP LIFT 1 1 3 guard
+HYP LIFT 1 -1 0 guard
+HYP LIFT 1 -1 3 guard
+HYP LIFT 4 2 3 guard
+HYP LIFT 4 -2 3 guard
+HYP DONE height 1000000 finite model points 12 distinct R values incl infinity 10
+V4 TRACE 43 (-2, 6, 4, 1) (1, 5, 3, -11)
+V4 TRACE 47 (-12, -6, -6, -4) (-4, -2, -2, -4)
+V4 TRACE 59 (-20, -18, -10, -2) (-2, -16, -8, 6)
+V4 TRACE 67 (-2, 1, 0, 2) (2, -1, -2, -1)

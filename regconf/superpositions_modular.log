@@ -1,0 +1,12 @@
+43 examined ordinary cliques 0 with mechanism 0 lifts 0 union 0
+53 examined ordinary cliques 0 with mechanism 0 lifts 0 union 0
+59 examined ordinary cliques 1 with mechanism 1 lifts 3 union 3
+67 examined ordinary cliques 8 with mechanism 8 lifts 212 union 212
+79 examined ordinary cliques 47 with mechanism 44 lifts 249 union 267
+89 examined ordinary cliques 162 with mechanism 128 lifts 302 union 313
+97 examined ordinary cliques 371 with mechanism 279 lifts 311 union 327
+101 examined ordinary cliques 563 with mechanism 397 lifts 309 union 332
+109 examined ordinary cliques 1190 with mechanism 741 lifts 313 union 335
+113 examined ordinary cliques 1653 with mechanism 1022 lifts 322 union 335
+127 examined ordinary cliques 4769 with mechanism 2411 lifts 338 union 344
+distribution {(1, 1, 1): 101, (1, 0, 0): 24, (2, 0, 3): 4, (2, 0, 2): 10, (1, 1, 2): 74, (2, 1, 3): 33, (1, 0, 1): 18, (2, 1, 1): 6, (2, 1, 4): 10, (1, 0, 2): 10, (2, 1, 2): 40, (2, 0, 1): 9, (2, 0, 0): 1, (1, 1, 4): 4}

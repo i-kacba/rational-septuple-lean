@@ -1,0 +1,13 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /piezsurf/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /piezsurf/../venv
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+u 2/3 idx 2/12231 found 0 t=0s
+u 10/71 idx 1502/12231 found 0 t=26s
+u 98/99 idx 3002/12231 found 0 t=50s
+u 15/122 idx 4502/12231 found 0 t=77s
+u 5/141 idx 6002/12231 found 0 t=101s
+u 100/157 idx 7502/12231 found 2 t=124s
+u 135/172 idx 9002/12231 found 2 t=150s
+u 61/186 idx 10502/12231 found 2 t=173s
+u 50/199 idx 12002/12231 found 2 t=200s
+DONE 200 30000 found 2 t 203

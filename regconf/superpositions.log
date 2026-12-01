@@ -1,0 +1,221 @@
+through P available orbits 309
+through D available orbits 375
+through F available orbits 381
+SURVIVOR (('D', '4', '4'), 2, 0, 1) 1
+SURVIVOR (('D', '4', '4'), 2, 0, 2) 1
+SURVIVOR (('D', '4', '4'), 2, 1, 1) 1
+SURVIVOR (('D', '4', '4'), 2, 1, 2) 4
+SURVIVOR (('D', '4', '4'), 2, 1, 3) 1
+SURVIVOR (('D', '4', '5'), 2, 0, 1) 3
+SURVIVOR (('D', '4', '5'), 2, 0, 2) 1
+SURVIVOR (('D', '4', '5'), 2, 1, 1) 3
+SURVIVOR (('D', '4', '5'), 2, 1, 2) 3
+SURVIVOR (('D', '4', '5'), 2, 1, 3) 2
+SURVIVOR (('D', '5', '5'), 2, 0, 2) 2
+SURVIVOR (('D', '5', '5'), 2, 1, 2) 2
+SURVIVOR (('D', '5', '5'), 2, 1, 3) 1
+SURVIVOR (('D', '5', '5'), 2, 1, 4) 1
+SURVIVOR (('D', '5', 'Z'), 2, 1, 3) 1
+SURVIVOR (('D', '5', 'Z'), 2, 1, 4) 2
+SURVIVOR (('D', 'D'), 1, 1, 2) 3
+SURVIVOR (('D', 'D'), 1, 1, 4) 1
+SURVIVOR (('D', 'D'), 2, 1, 3) 1
+SURVIVOR (('D', 'D', '4'), 1, 0, 0) 2
+SURVIVOR (('D', 'D', '4'), 1, 0, 1) 1
+SURVIVOR (('D', 'D', '4'), 1, 1, 1) 2
+SURVIVOR (('D', 'D', '4'), 1, 1, 2) 3
+SURVIVOR (('D', 'D', '5'), 1, 0, 1) 1
+SURVIVOR (('D', 'D', '5'), 1, 0, 2) 1
+SURVIVOR (('D', 'D', '5'), 1, 1, 2) 1
+SURVIVOR (('D', 'D', 'D'), 1, 1, 2) 2
+SURVIVOR (('D', 'D', 'S'), 1, 1, 2) 11
+SURVIVOR (('D', 'D', 'S'), 1, 1, 4) 3
+SURVIVOR (('D', 'D', 'S'), 2, 1, 3) 3
+SURVIVOR (('D', 'D', 'Z'), 1, 0, 2) 1
+SURVIVOR (('D', 'D', 'Z'), 1, 1, 3) 1
+SURVIVOR (('F', '4', '5'), 2, 1, 3) 2
+SURVIVOR (('F', '4', '5'), 2, 1, 4) 1
+SURVIVOR (('F', '5', '5'), 2, 1, 3) 3
+SURVIVOR (('P', '4', '4'), 2, 0, 1) 1
+SURVIVOR (('P', '4', '4'), 2, 0, 2) 1
+SURVIVOR (('P', '4', '4'), 2, 0, 3) 1
+SURVIVOR (('P', '4', '4'), 2, 1, 2) 6
+SURVIVOR (('P', '4', '4'), 2, 1, 3) 3
+SURVIVOR (('P', '4', '4'), 2, 1, 4) 1
+SURVIVOR (('P', '4', '5'), 2, 0, 0) 1
+SURVIVOR (('P', '4', '5'), 2, 0, 1) 1
+SURVIVOR (('P', '4', '5'), 2, 0, 2) 3
+SURVIVOR (('P', '4', '5'), 2, 0, 3) 2
+SURVIVOR (('P', '4', '5'), 2, 1, 1) 2
+SURVIVOR (('P', '4', '5'), 2, 1, 2) 9
+SURVIVOR (('P', '4', '5'), 2, 1, 3) 3
+SURVIVOR (('P', '4', '5'), 2, 1, 4) 1
+SURVIVOR (('P', '5', '5'), 2, 0, 1) 3
+SURVIVOR (('P', '5', '5'), 2, 0, 2) 2
+SURVIVOR (('P', '5', '5'), 2, 0, 3) 1
+SURVIVOR (('P', '5', '5'), 2, 1, 2) 5
+SURVIVOR (('P', '5', '5'), 2, 1, 3) 1
+SURVIVOR (('P', '5', '5'), 2, 1, 4) 1
+SURVIVOR (('P', '5', 'Z'), 2, 1, 3) 1
+SURVIVOR (('P', '5', 'Z'), 2, 1, 4) 3
+SURVIVOR (('P', 'D'), 1, 1, 1) 4
+SURVIVOR (('P', 'D'), 1, 1, 2) 3
+SURVIVOR (('P', 'D'), 2, 1, 2) 1
+SURVIVOR (('P', 'D'), 2, 1, 3) 1
+SURVIVOR (('P', 'D', '4'), 1, 0, 0) 7
+SURVIVOR (('P', 'D', '4'), 1, 0, 1) 3
+SURVIVOR (('P', 'D', '4'), 1, 0, 2) 1
+SURVIVOR (('P', 'D', '4'), 1, 1, 1) 12
+SURVIVOR (('P', 'D', '4'), 1, 1, 2) 7
+SURVIVOR (('P', 'D', '5'), 1, 0, 0) 5
+SURVIVOR (('P', 'D', '5'), 1, 0, 1) 3
+SURVIVOR (('P', 'D', '5'), 1, 0, 2) 1
+SURVIVOR (('P', 'D', '5'), 1, 1, 1) 3
+SURVIVOR (('P', 'D', '5'), 1, 1, 2) 1
+SURVIVOR (('P', 'D', 'D'), 1, 1, 1) 5
+SURVIVOR (('P', 'D', 'D'), 1, 1, 2) 2
+SURVIVOR (('P', 'D', 'S'), 1, 1, 1) 24
+SURVIVOR (('P', 'D', 'S'), 1, 1, 2) 16
+SURVIVOR (('P', 'D', 'S'), 2, 1, 2) 5
+SURVIVOR (('P', 'D', 'S'), 2, 1, 3) 5
+SURVIVOR (('P', 'D', 'Z'), 1, 0, 1) 1
+SURVIVOR (('P', 'D', 'Z'), 1, 0, 2) 1
+SURVIVOR (('P', 'D', 'Z'), 1, 1, 2) 4
+SURVIVOR (('P', 'D', 'Z'), 1, 1, 3) 4
+SURVIVOR (('P', 'P'), 1, 1, 1) 5
+SURVIVOR (('P', 'P'), 1, 1, 2) 5
+SURVIVOR (('P', 'P'), 1, 1, 4) 1
+SURVIVOR (('P', 'P'), 2, 1, 2) 1
+SURVIVOR (('P', 'P'), 2, 1, 3) 1
+SURVIVOR (('P', 'P', '4'), 1, 0, 0) 5
+SURVIVOR (('P', 'P', '4'), 1, 0, 1) 4
+SURVIVOR (('P', 'P', '4'), 1, 0, 2) 2
+SURVIVOR (('P', 'P', '4'), 1, 1, 1) 11
+SURVIVOR (('P', 'P', '4'), 1, 1, 2) 5
+SURVIVOR (('P', 'P', '5'), 1, 0, 0) 5
+SURVIVOR (('P', 'P', '5'), 1, 0, 1) 4
+SURVIVOR (('P', 'P', '5'), 1, 0, 2) 2
+SURVIVOR (('P', 'P', '5'), 1, 1, 1) 3
+SURVIVOR (('P', 'P', '5'), 1, 1, 2) 2
+SURVIVOR (('P', 'P', 'D'), 1, 1, 1) 4
+SURVIVOR (('P', 'P', 'D'), 1, 1, 2) 3
+SURVIVOR (('P', 'P', 'S'), 1, 1, 1) 28
+SURVIVOR (('P', 'P', 'S'), 1, 1, 2) 22
+SURVIVOR (('P', 'P', 'S'), 1, 1, 4) 4
+SURVIVOR (('P', 'P', 'S'), 2, 1, 2) 4
+SURVIVOR (('P', 'P', 'S'), 2, 1, 3) 4
+SURVIVOR (('P', 'P', 'Z'), 1, 0, 1) 1
+SURVIVOR (('P', 'P', 'Z'), 1, 0, 2) 1
+SURVIVOR (('P', 'P', 'Z'), 1, 1, 2) 6
+SURVIVOR (('P', 'P', 'Z'), 1, 1, 3) 5
+RAW two Piezas marks on same board 4301
+RAW ('nominal/seeded/raw', 2, 2, 6, 7) 17
+RAW ('nominal/seeded/raw', 2, 2, 6, 6) 24
+RAW Piezas regular board gives zero fifth 21231
+RAW ('nominal/seeded/raw', 2, 1, 6, 6) 8
+RAW ('nominal/seeded/raw', 2, 2, 1, 3) 21
+RAW ('nominal/seeded/raw', 2, 2, 1, 2) 24
+RAW R5 omission triangle 68882
+RAW ('nominal/seeded/raw', 2, 1, 1, 2) 101
+RAW ('nominal/seeded/raw', 2, 1, 1, 1) 148
+RAW ('nominal/seeded/raw', 2, 1, 1, 4) 7
+RAW ('nominal/seeded/raw', 2, 3, 6, 7) 44
+RAW DKMS orbit contains zero 7575
+RAW Q2 reflected Piezas/DKMS 80115
+RAW ('nominal/seeded/raw', 2, 3, 3, 6) 8
+RAW ('nominal/seeded/raw', 2, 3, 3, 5) 32
+RAW explicit regular block is already an induced block 4716
+RAW ('nominal/seeded/raw', 2, 3, 2, 5) 19
+RAW ('nominal/seeded/raw', 2, 3, 2, 4) 7
+RAW ('nominal/seeded/raw', 2, 3, 5, 8) 24
+RAW ('nominal/seeded/raw', 2, 3, 6, 9) 12
+RAW Piezas board has zero radicand 4054
+RAW ('nominal/seeded/raw', 2, 4, 6, 9) 14
+RAW three regular fourths for one triple 8263
+RAW ('nominal/seeded/raw', 3, 0, 6, 6) 168
+RAW ('nominal/seeded/raw', 3, 1, 6, 7) 124
+RAW ('nominal/seeded/raw', 3, 1, 6, 6) 533
+RAW ('nominal/seeded/raw', 3, 0, 1, 2) 1585
+RAW ('nominal/seeded/raw', 3, 0, 1, 1) 7911
+RAW ('nominal/seeded/raw', 3, -1, 1, 1) 4372
+RAW ('nominal/seeded/raw', 3, -1, 1, 2) 303
+RAW ('nominal/seeded/raw', 3, 2, 6, 7) 452
+RAW ('nominal/seeded/raw', 3, 1, 3, 4) 104
+RAW ('nominal/seeded/raw', 3, 1, 3, 3) 660
+RAW ('nominal/seeded/raw', 3, 1, 2, 3) 125
+RAW ('nominal/seeded/raw', 3, 1, 2, 2) 280
+RAW ('nominal/seeded/raw', 3, 1, 5, 6) 102
+RAW DKMS orbit/base zero pair collapse 2805
+RAW ('nominal/seeded/raw', 3, 2, 6, 6) 496
+RAW ('nominal/seeded/raw', 3, 1, 5, 5) 144
+RAW ('nominal/seeded/raw', 3, -2, 1, 1) 808
+RAW ('nominal/seeded/raw', 3, 0, 3, 3) 164
+RAW ('nominal/seeded/raw', 3, 0, 2, 2) 72
+RAW ('nominal/seeded/raw', 3, 0, 5, 5) 48
+RAW ('nominal/seeded/raw', 3, 0, 0, 2) 106
+RAW ('nominal/seeded/raw', 3, 0, 0, 0) 4748
+RAW ('nominal/seeded/raw', 3, 0, 0, 1) 1003
+RAW ('nominal/seeded/raw', 3, -1, 0, 0) 6420
+RAW ('nominal/seeded/raw', 3, 1, 1, 2) 1362
+RAW ('nominal/seeded/raw', 3, 1, 1, 1) 1984
+RAW ('nominal/seeded/raw', 3, 1, 0, 2) 113
+RAW ('nominal/seeded/raw', 3, 1, 0, 0) 482
+RAW ('nominal/seeded/raw', 3, 1, 0, 1) 320
+RAW ('nominal/seeded/raw', 3, 1, 1, 3) 152
+RAW ('nominal/seeded/raw', 3, 2, 1, 3) 349
+RAW ('nominal/seeded/raw', 3, -1, 0, 1) 471
+RAW ('nominal/seeded/raw', 3, 2, 1, 2) 553
+RAW ('nominal/seeded/raw', 3, -2, 0, 1) 234
+RAW ('nominal/seeded/raw', 3, -2, 0, 0) 6442
+RAW ('nominal/seeded/raw', 3, -2, 0, 2) 5
+RAW ('nominal/seeded/raw', 3, 0, 0, 3) 11
+RAW ('nominal/seeded/raw', 3, 0, 1, 4) 53
+RAW ('nominal/seeded/raw', 3, 1, 1, 4) 49
+RAW ('nominal/seeded/raw', 3, 0, 1, 3) 16
+RAW ('nominal/seeded/raw', 3, 2, 3, 4) 664
+RAW ('nominal/seeded/raw', 3, 2, 3, 3) 440
+RAW ('nominal/seeded/raw', 3, 2, 2, 3) 911
+RAW ('nominal/seeded/raw', 3, 2, 2, 2) 155
+RAW ('nominal/seeded/raw', 3, 2, 5, 6) 291
+RAW ('nominal/seeded/raw', 3, 3, 6, 7) 317
+RAW two distinct full rational reflections would rotate 0 to infinity 25116
+RAW ('nominal/seeded/raw', 3, 2, 2, 5) 310
+RAW ('nominal/seeded/raw', 3, 2, 2, 4) 362
+RAW ('nominal/seeded/raw', 3, 2, 0, 2) 82
+RAW ('nominal/seeded/raw', 3, 2, 1, 4) 85
+RAW ('nominal/seeded/raw', 3, 2, 0, 3) 15
+RAW ('nominal/seeded/raw', 3, 2, 3, 6) 154
+RAW ('nominal/seeded/raw', 3, 3, 3, 6) 56
+RAW ('nominal/seeded/raw', 3, 2, 1, 1) 95
+RAW ('nominal/seeded/raw', 3, 2, 0, 1) 85
+RAW ('nominal/seeded/raw', 3, 2, 3, 5) 398
+RAW ('nominal/seeded/raw', 3, 3, 3, 5) 224
+RAW ('nominal/seeded/raw', 3, 2, 0, 0) 8
+RAW ('nominal/seeded/raw', 3, 3, 2, 5) 133
+RAW ('nominal/seeded/raw', 3, 3, 2, 4) 49
+RAW two zero pairs 630
+RAW ('nominal/seeded/raw', 3, 3, 5, 8) 168
+RAW ('nominal/seeded/raw', 3, 3, 6, 9) 84
+RAW ('nominal/seeded/raw', 3, 4, 6, 9) 42
+RAW ('nominal/seeded/raw', 2, 1, 6, 7) 1
+RAW ('nominal/seeded/raw', 3, 0, 5, 6) 6
+RAW ('nominal/seeded/raw', 2, 3, 6, 8) 20
+RAW ('nominal/seeded/raw', 2, 3, 7, 9) 3
+RAW ('nominal/seeded/raw', 2, 3, 7, 10) 3
+RAW ('nominal/seeded/raw', 2, 3, 5, 7) 12
+RAW ('nominal/seeded/raw', 2, 3, 4, 7) 6
+RAW separate normalized zero-reflection chart 1344
+RAW ('nominal/seeded/raw', 2, 4, 9, 12) 7
+RAW ('nominal/seeded/raw', 3, 2, 4, 5) 123
+RAW ('nominal/seeded/raw', 3, 2, 4, 4) 72
+RAW ('nominal/seeded/raw', 3, 2, 5, 7) 30
+RAW ('nominal/seeded/raw', 3, 2, 4, 6) 132
+RAW ('nominal/seeded/raw', 3, 3, 6, 8) 140
+RAW ('nominal/seeded/raw', 3, 2, 7, 8) 3
+RAW ('nominal/seeded/raw', 3, 3, 7, 9) 21
+RAW ('nominal/seeded/raw', 3, 2, 5, 5) 24
+RAW ('nominal/seeded/raw', 3, 2, 5, 8) 3
+RAW ('nominal/seeded/raw', 3, 3, 7, 10) 21
+RAW ('nominal/seeded/raw', 3, 3, 5, 7) 84
+RAW ('nominal/seeded/raw', 3, 3, 4, 7) 42
+RAW ('nominal/seeded/raw', 3, 4, 9, 12) 21

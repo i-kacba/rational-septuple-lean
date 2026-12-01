@@ -1,0 +1,204 @@
+[
+ {
+  "axis": "v",
+  "value": 3,
+  "low": 3,
+  "high": 3,
+  "exact": true,
+  "abs_certificate": [
+   7,
+   3,
+   0
+  ],
+  "fibres": [
+   [
+    "deg 4",
+    4,
+    2,
+    1
+   ],
+   [
+    "deg 10",
+    10,
+    2,
+    1
+   ],
+   [
+    "deg 2",
+    2,
+    6,
+    3
+   ],
+   [
+    "infinity",
+    1,
+    122,
+    58
+   ]
+  ]
+ },
+ {
+  "axis": "v",
+  "value": 8,
+  "low": 3,
+  "high": 3,
+  "exact": true,
+  "abs_certificate": [
+   11,
+   6,
+   2
+  ],
+  "fibres": [
+   [
+    "deg 4",
+    4,
+    2,
+    1
+   ],
+   [
+    "deg 10",
+    10,
+    2,
+    1
+   ],
+   [
+    "deg 2",
+    2,
+    6,
+    3
+   ],
+   [
+    "infinity",
+    1,
+    122,
+    58
+   ]
+  ]
+ },
+ {
+  "axis": "u",
+  "value": 2,
+  "low": 10,
+  "high": 10,
+  "exact": true,
+  "abs_certificate": "coprime degrees of rational divisors",
+  "fibres": [
+   [
+    "deg 10",
+    10,
+    2,
+    1
+   ],
+   [
+    "deg 20",
+    20,
+    2,
+    1
+   ],
+   [
+    "-1",
+    1,
+    6,
+    3
+   ],
+   [
+    "infinity",
+    1,
+    60,
+    29
+   ]
+  ]
+ },
+ {
+  "axis": "c",
+  "value": 2,
+  "low": 8,
+  "high": 8,
+  "exact": true,
+  "abs_certificate": "rational smooth point",
+  "fibres": [
+   [
+    "deg 8",
+    8,
+    2,
+    1
+   ],
+   [
+    "deg 17",
+    17,
+    2,
+    1
+   ],
+   [
+    "-1",
+    1,
+    5,
+    0
+   ],
+   [
+    "1/4",
+    1,
+    6,
+    3
+   ],
+   [
+    "0",
+    1,
+    14,
+    6
+   ],
+   [
+    "infinity",
+    1,
+    66,
+    30
+   ]
+  ]
+ },
+ {
+  "axis": "c",
+  "value": 3,
+  "low": 8,
+  "high": 8,
+  "exact": true,
+  "abs_certificate": "coprime degrees of rational divisors",
+  "fibres": [
+   [
+    "deg 8",
+    8,
+    2,
+    1
+   ],
+   [
+    "deg 17",
+    17,
+    2,
+    1
+   ],
+   [
+    "-1",
+    1,
+    5,
+    0
+   ],
+   [
+    "1/9",
+    1,
+    6,
+    3
+   ],
+   [
+    "0",
+    1,
+    14,
+    6
+   ],
+   [
+    "infinity",
+    1,
+    66,
+    30
+   ]
+  ]
+ }
+]

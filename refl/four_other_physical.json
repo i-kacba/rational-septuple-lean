@@ -1,0 +1,77 @@
+{
+ "0,560,565,568": {
+  "05430a07716dd210": [
+   {
+    "sample": 3,
+    "sample_gcd_degree": 1,
+    "guard": [
+     "entries 4,5 equal"
+    ]
+   }
+  ]
+ },
+ "0,564,571,604": {
+  "e51b15a343c67941": [
+   {
+    "sample": 2,
+    "sample_gcd_degree": 1,
+    "guard": [
+     "entries 2,6 equal"
+    ]
+   }
+  ]
+ },
+ "0,564,571,608": {
+  "d584edec4f04c046": [
+   {
+    "sample": 2,
+    "sample_gcd_degree": 1,
+    "guard": [
+     "entries 1,6 equal"
+    ]
+   }
+  ]
+ },
+ "0,565,574,602": {
+  "d35c3171c83fa446": [
+   {
+    "sample": 2,
+    "sample_gcd_degree": 1,
+    "guard": [
+     "entries 2,5 equal"
+    ]
+   }
+  ]
+ },
+ "0,564,571,578": {
+  "ab94c62e27baeebc": [
+   {
+    "sample": 4,
+    "sample_gcd_degree": 1,
+    "guard": [
+     "entries 2,6 equal"
+    ]
+   }
+  ],
+  "e51b15a343c67941": [
+   {
+    "sample": 2,
+    "sample_gcd_degree": 1,
+    "guard": [
+     "entries 2,6 equal"
+    ]
+   }
+  ]
+ },
+ "0,565,605,608": {
+  "42fa696955a09f57": [
+   {
+    "sample": 2,
+    "sample_gcd_degree": 1,
+    "guard": [
+     "entries 1,6 equal"
+    ]
+   }
+  ]
+ }
+}

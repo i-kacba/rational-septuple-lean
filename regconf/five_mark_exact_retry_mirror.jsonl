@@ -1,0 +1,4 @@
+{"key": [455, 560, 569, 589, 594], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "chart": "signed-mirror-560", "status": "partial", "rational": [], "eliminant_degree": 128}
+{"key": [455, 560, 567, 589, 594], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "chart": "signed-mirror-560", "status": "partial", "rational": [], "eliminant_degree": 66}
+{"key": [455, 560, 567, 589, 594], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "chart": "signed-mirror-560", "status": "complete", "dimension": 0, "degree": 96, "distinct": 96, "rational": [], "eliminant_degree": 66}
+{"key": [455, 560, 569, 589, 594], "D": 0, "C": 0, "kinds": "F4444", "excluded": null, "chart": "signed-mirror-560", "status": "partial", "rational": [], "eliminant_degree": 128}

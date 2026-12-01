@@ -1,0 +1,382 @@
+IDs	marks	nominal_D	C_seed	C_inc	R	Q2	Q3	odd primes with smooth points	local evidence	genus	rational points
+0,48	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 4), (5, 6))))	2	1	3	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,48,316	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 4), (5, 6))), ('D', 0, (1, 2, 4)))	1	1	2	undetermined	undetermined	undetermined	89,97,101,109,113,127		not computed	not searched
+0,48,317	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 4), (5, 6))), ('D', 0, (1, 2, 5)))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,48,560	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 4), (5, 6))), ('4', (0, 1, 2, 3)))	1	0	2	undetermined	undetermined	undetermined	97,101,113,127		not computed	not searched
+0,48,561	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 4), (5, 6))), ('4', (0, 1, 2, 4)))	1	0	2	undetermined	undetermined	undetermined	89,109,113,127		not computed	not searched
+0,48,562	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 4), (5, 6))), ('4', (0, 1, 2, 5)))	1	0	0	yes	yes	yes	5,7,11,13,17,19,23,29,31,37,41,67,79,89,97,101,109,113,127	Smooth rational boundary places on the full model	Full geometric genus 19	No ordinary decode at height(r)<=1000
+0,48,567	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 4), (5, 6))), ('4', (0, 1, 4, 5)))	1	0	0	yes	yes	yes	5,7,11,13,17,19,23,29,31,37,41,67,79,89,97,101,109,113,127	Smooth rational boundary places on the full model	Full geometric genus 14	No ordinary decode at height(r)<=1000
+0,48,569	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 4), (5, 6))), ('4', (0, 1, 5, 6)))	1	0	1	undetermined	undetermined	undetermined	79,89,97,101,109,127		not computed	not searched
+0,48,571	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 4), (5, 6))), ('4', (0, 2, 3, 5)))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,48,573	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 4), (5, 6))), ('4', (0, 2, 4, 5)))	1	1	1	undetermined	undetermined	undetermined	79,89,97,101,109,113,127		not computed	not searched
+0,48,575	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 4), (5, 6))), ('4', (0, 2, 5, 6)))	1	1	2	undetermined	undetermined	undetermined	89,97,101,109,113,127		not computed	not searched
+0,48,576	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 4), (5, 6))), ('4', (0, 3, 4, 5)))	1	1	1	undetermined	undetermined	undetermined	79,89,97,101,109,113,127		not computed	not searched
+0,48,579	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 4), (5, 6))), ('4', (0, 4, 5, 6)))	1	1	2	undetermined	undetermined	undetermined	79,89,97,101,109,113,127		not computed	not searched
+0,48,592	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 4), (5, 6))), ('4', (2, 3, 5, 6)))	1	1	2	undetermined	undetermined	undetermined	79,89,97,101,113		not computed	not searched
+0,48,595	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 4), (5, 6))), ('5', (0, 1, 2, 3, 4)))	1	0	2	undetermined	undetermined	undetermined	79,97,101,113,127		not computed	not searched
+0,48,596	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 4), (5, 6))), ('5', (0, 1, 2, 3, 5)))	1	0	0	yes	yes	yes	5,7,11,13,17,19,23,29,31,37,41,79,89,97,101,109,113,127	Smooth rational boundary places on the full model	Full geometric genus 11 and 14	No ordinary decode at height(r)<=1000
+0,48,598	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 4), (5, 6))), ('5', (0, 1, 2, 4, 5)))	1	0	0	yes	yes	yes	5,7,11,13,17,19,23,29,31,37,41,67,79,89,97,101,109,113,127	Smooth rational boundary places on the full model	Full geometric genus 14 and 23	No ordinary decode at height(r)<=1000
+0,48,600	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 4), (5, 6))), ('5', (0, 1, 2, 5, 6)))	1	0	1	undetermined	undetermined	undetermined	67,89,97,101,109,113,127		not computed	not searched
+0,48,604	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 4), (5, 6))), ('5', (0, 1, 4, 5, 6)))	1	0	2	undetermined	undetermined	undetermined	79,89,97,101,109,113,127		not computed	not searched
+0,48,605	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 4), (5, 6))), ('5', (0, 2, 3, 4, 5)))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,48,607	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 4), (5, 6))), ('5', (0, 2, 3, 5, 6)))	1	1	2	undetermined	undetermined	undetermined	89,97,101,109,113,127		not computed	not searched
+0,48,616	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 4), (5, 6))), ('Z', (0, 1)))	1	0	2	undetermined	undetermined	undetermined	89,97,101,109,113,127		not computed	not searched
+0,48,617	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 4), (5, 6))), ('Z', (0, 2)))	1	1	3	undetermined	undetermined	undetermined			not computed	not searched
+0,48,618	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 4), (5, 6))), ('Z', (0, 3)))	1	1	3	undetermined	undetermined	undetermined			not computed	not searched
+0,48,619	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 4), (5, 6))), ('Z', (0, 4)))	1	1	3	undetermined	undetermined	undetermined			not computed	not searched
+0,48,620	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 4), (5, 6))), ('Z', (0, 5)))	1	1	3	undetermined	undetermined	undetermined			not computed	not searched
+0,48,627	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 4), (5, 6))), ('Z', (2, 3)))	1	1	3	undetermined	undetermined	undetermined			not computed	not searched
+0,48,637	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 4), (5, 6))), ('S', 0))	2	1	3	undetermined	undetermined	undetermined	79,89,97,101,109,113,127		not computed	not searched
+0,48,639	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 4), (5, 6))), ('S', 2))	2	1	3	undetermined	undetermined	undetermined	79,89,97,101,109,113,127		not computed	not searched
+0,48,641	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 4), (5, 6))), ('S', 4))	2	1	3	undetermined	undetermined	undetermined	79,89,97,101,109,113,127		not computed	not searched
+0,48,642	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 4), (5, 6))), ('S', 5))	2	1	3	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,49	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 5), (4, 6))))	2	1	2	yes	yes	yes	67,79,89,97,101,109,113,127	rStation 84 and 86, H27	Genus 43 on the published rooted fibration	No ordinary point known on this chart
+0,49,316	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 5), (4, 6))), ('D', 0, (1, 2, 4)))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,49,317	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 5), (4, 6))), ('D', 0, (1, 2, 5)))	1	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,49,318	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 5), (4, 6))), ('D', 0, (1, 2, 6)))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,49,560	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 5), (4, 6))), ('4', (0, 1, 2, 3)))	1	0	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,49,561	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 5), (4, 6))), ('4', (0, 1, 2, 4)))	1	0	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,49,562	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 5), (4, 6))), ('4', (0, 1, 2, 5)))	1	0	0	yes	yes	yes	5,7,11,13,17,19,23,29,31,37,41,67,79,89,97,101,109,113,127	Smooth rational boundary places on the full model	Full geometric genus 22	No ordinary decode at height(t)<=1000
+0,49,563	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 5), (4, 6))), ('4', (0, 1, 2, 6)))	1	0	0	yes	yes	yes	5,7,11,13,17,19,23,29,31,37,41,67,79,89,97,101,109,113,127	Smooth rational boundary places on the full model	Full geometric genus 19	No ordinary decode at height(t)<=1000
+0,49,567	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 5), (4, 6))), ('4', (0, 1, 4, 5)))	1	0	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,49,568	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 5), (4, 6))), ('4', (0, 1, 4, 6)))	1	0	0	yes	yes	yes	5,7,11,13,17,19,23,29,31,37,41,67,79,89,97,101,109,113,127	Smooth rational boundary places on the full model	Full geometric genus 14 and 19	No ordinary decode at height(t)<=1000
+0,49,570	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 5), (4, 6))), ('4', (0, 2, 3, 4)))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,49,572	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 5), (4, 6))), ('4', (0, 2, 3, 6)))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,49,573	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 5), (4, 6))), ('4', (0, 2, 4, 5)))	1	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,49,574	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 5), (4, 6))), ('4', (0, 2, 4, 6)))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,49,575	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 5), (4, 6))), ('4', (0, 2, 5, 6)))	1	1	1	undetermined	undetermined	undetermined	67,89,97,101,109,113,127		not computed	not searched
+0,49,576	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 5), (4, 6))), ('4', (0, 3, 4, 5)))	1	1	1	undetermined	undetermined	undetermined	79,89,97,101,109,113,127		not computed	not searched
+0,49,578	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 5), (4, 6))), ('4', (0, 3, 5, 6)))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,49,579	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 5), (4, 6))), ('4', (0, 4, 5, 6)))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,49,590	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 5), (4, 6))), ('4', (2, 3, 4, 5)))	1	1	2	undetermined	undetermined	undetermined	97,101,109,113,127		not computed	not searched
+0,49,591	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 5), (4, 6))), ('4', (2, 3, 4, 6)))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,49,595	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 5), (4, 6))), ('5', (0, 1, 2, 3, 4)))	1	0	0	yes	yes	yes	5,7,11,13,17,19,23,29,31,37,41,67,79,89,97,101,109,113,127	All-place smooth lifts at rational plane boundary points	Two explicit fully rooted curves of genus 19 and 20	Only boundary points at height(t)<=1000
+0,49,597	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 5), (4, 6))), ('5', (0, 1, 2, 3, 6)))	1	0	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,49,598	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 5), (4, 6))), ('5', (0, 1, 2, 4, 5)))	1	0	0	yes	yes	yes	5,7,11,13,17,19,23,29,31,37,41,67,79,89,97,101,109,113,127	Smooth rational boundary places on the full model	Full geometric genus 14, 17 and 24	No ordinary decode at height(t)<=1000
+0,49,599	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 5), (4, 6))), ('5', (0, 1, 2, 4, 6)))	1	0	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,49,600	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 5), (4, 6))), ('5', (0, 1, 2, 5, 6)))	1	0	0	yes	yes	yes	5,7,11,13,17,19,23,29,31,37,41,67,79,89,97,101,109,113,127	All-place smooth lifts at a rational plane boundary point	Explicit fully rooted curve of genus 26	Only boundary points at height(t)<=1000
+0,49,604	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 5), (4, 6))), ('5', (0, 1, 4, 5, 6)))	1	0	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,49,605	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 5), (4, 6))), ('5', (0, 2, 3, 4, 5)))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,49,606	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 5), (4, 6))), ('5', (0, 2, 3, 4, 6)))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,49,607	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 5), (4, 6))), ('5', (0, 2, 3, 5, 6)))	1	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,49,616	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 5), (4, 6))), ('Z', (0, 1)))	1	0	1	undetermined	undetermined	undetermined	79,97,101,109,113,127		not computed	not searched
+0,49,617	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 5), (4, 6))), ('Z', (0, 2)))	1	1	2	undetermined	undetermined	undetermined			not computed	not searched
+0,49,618	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 5), (4, 6))), ('Z', (0, 3)))	1	1	2	undetermined	undetermined	undetermined			not computed	not searched
+0,49,619	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 5), (4, 6))), ('Z', (0, 4)))	1	1	2	undetermined	undetermined	undetermined			not computed	not searched
+0,49,620	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 5), (4, 6))), ('Z', (0, 5)))	1	1	2	undetermined	undetermined	undetermined			not computed	not searched
+0,49,621	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 5), (4, 6))), ('Z', (0, 6)))	1	1	2	undetermined	undetermined	undetermined			not computed	not searched
+0,49,627	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 5), (4, 6))), ('Z', (2, 3)))	1	1	2	undetermined	undetermined	undetermined			not computed	not searched
+0,49,637	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 5), (4, 6))), ('S', 0))	2	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,49,639	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 5), (4, 6))), ('S', 2))	2	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,49,641	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 5), (4, 6))), ('S', 4))	2	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,49,643	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (0, 3), ((2, 5), (4, 6))), ('S', 6))	2	1	2	undetermined	undetermined	undetermined	79,89,97,101,109,113,127		not computed	not searched
+0,73	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (3, 4), ((0, 5), (2, 6))))	1	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,73,339	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (3, 4), ((0, 5), (2, 6))), ('D', 1, (0, 3, 4)))	1	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,73,637	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (3, 4), ((0, 5), (2, 6))), ('S', 0))	1	1	2	undetermined	undetermined	undetermined	67,97,101,109,113,127		not computed	not searched
+0,73,638	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (3, 4), ((0, 5), (2, 6))), ('S', 1))	1	1	2	undetermined	undetermined	undetermined	89,97,109,113		not computed	not searched
+0,73,639	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (3, 4), ((0, 5), (2, 6))), ('S', 2))	1	1	2	undetermined	undetermined	undetermined	97,101,109,113,127		not computed	not searched
+0,73,640	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (3, 4), ((0, 5), (2, 6))), ('S', 3))	1	1	2	undetermined	undetermined	undetermined	79,89,97,101,109,113,127		not computed	not searched
+0,73,642	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (3, 4), ((0, 5), (2, 6))), ('S', 5))	1	1	2	undetermined	undetermined	undetermined	101,109,113,127		not computed	not searched
+0,73,643	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (3, 4), ((0, 5), (2, 6))), ('S', 6))	1	1	2	undetermined	undetermined	undetermined	89,97,113,127		not computed	not searched
+0,76	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (3, 5), ((0, 4), (2, 6))))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,76,340	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (3, 5), ((0, 4), (2, 6))), ('D', 1, (0, 3, 5)))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,76,637	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (3, 5), ((0, 4), (2, 6))), ('S', 0))	1	1	1	undetermined	undetermined	undetermined	79,89,97,101,109,113,127		not computed	not searched
+0,76,638	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (3, 5), ((0, 4), (2, 6))), ('S', 1))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,76,639	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (3, 5), ((0, 4), (2, 6))), ('S', 2))	1	1	1	undetermined	undetermined	undetermined	89,97,109,113,127		not computed	not searched
+0,76,640	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (3, 5), ((0, 4), (2, 6))), ('S', 3))	1	1	1	undetermined	undetermined	undetermined	89,97,101,109,113,127		not computed	not searched
+0,76,641	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (3, 5), ((0, 4), (2, 6))), ('S', 4))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,76,642	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (3, 5), ((0, 4), (2, 6))), ('S', 5))	1	1	1	undetermined	undetermined	undetermined	79,89,97,101,109,113,127		not computed	not searched
+0,76,643	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 1, (3, 5), ((0, 4), (2, 6))), ('S', 6))	1	1	1	undetermined	undetermined	undetermined	67,89,97,101,109,113,127		not computed	not searched
+0,150	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (1, 2), ((0, 4), (5, 6))))	1	1	4	undetermined	undetermined	undetermined			not computed	not searched
+0,150,637	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (1, 2), ((0, 4), (5, 6))), ('S', 0))	1	1	4	undetermined	undetermined	undetermined			not computed	not searched
+0,150,638	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (1, 2), ((0, 4), (5, 6))), ('S', 1))	1	1	4	undetermined	undetermined	undetermined			not computed	not searched
+0,150,641	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (1, 2), ((0, 4), (5, 6))), ('S', 4))	1	1	4	undetermined	undetermined	undetermined			not computed	not searched
+0,150,642	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (1, 2), ((0, 4), (5, 6))), ('S', 5))	1	1	4	undetermined	undetermined	undetermined			not computed	not searched
+0,151	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (1, 2), ((0, 5), (4, 6))))	1	1	2	undetermined	undetermined	undetermined	79,101,113,127		not computed	not searched
+0,151,637	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (1, 2), ((0, 5), (4, 6))), ('S', 0))	1	1	2	undetermined	undetermined	undetermined	79,113,127		not computed	not searched
+0,151,638	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (1, 2), ((0, 5), (4, 6))), ('S', 1))	1	1	2	undetermined	undetermined	undetermined	101,127		not computed	not searched
+0,151,641	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (1, 2), ((0, 5), (4, 6))), ('S', 4))	1	1	2	undetermined	undetermined	undetermined	101,113,127		not computed	not searched
+0,151,643	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (1, 2), ((0, 5), (4, 6))), ('S', 6))	1	1	2	undetermined	undetermined	undetermined			not computed	not searched
+0,153	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (1, 4), ((0, 2), (5, 6))))	1	1	2	undetermined	undetermined	undetermined	109,113,127		not computed	not searched
+0,153,637	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (1, 4), ((0, 2), (5, 6))), ('S', 0))	1	1	2	undetermined	undetermined	undetermined	109,113,127		not computed	not searched
+0,153,638	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (1, 4), ((0, 2), (5, 6))), ('S', 1))	1	1	2	undetermined	undetermined	undetermined	127		not computed	not searched
+0,153,639	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (1, 4), ((0, 2), (5, 6))), ('S', 2))	1	1	2	undetermined	undetermined	undetermined	109,127		not computed	not searched
+0,153,642	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (1, 4), ((0, 2), (5, 6))), ('S', 5))	1	1	2	undetermined	undetermined	undetermined	127		not computed	not searched
+0,154	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (1, 4), ((0, 5), (2, 6))))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,154,637	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (1, 4), ((0, 5), (2, 6))), ('S', 0))	1	1	1	undetermined	undetermined	undetermined	79,89,97,101,109,113,127		not computed	not searched
+0,154,638	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (1, 4), ((0, 5), (2, 6))), ('S', 1))	1	1	1	undetermined	undetermined	undetermined	89,97,101,109,113,127		not computed	not searched
+0,154,639	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (1, 4), ((0, 5), (2, 6))), ('S', 2))	1	1	1	undetermined	undetermined	undetermined	67,79,97,101,109,113,127		not computed	not searched
+0,154,640	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (1, 4), ((0, 5), (2, 6))), ('S', 3))	1	1	1	undetermined	undetermined	undetermined	79,97,101,109,127		not computed	not searched
+0,154,641	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (1, 4), ((0, 5), (2, 6))), ('S', 4))	1	1	1	undetermined	undetermined	undetermined	79,89,97,101,109,113,127		not computed	not searched
+0,154,642	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (1, 4), ((0, 5), (2, 6))), ('S', 5))	1	1	1	undetermined	undetermined	undetermined	67,89,97,101,109,113,127		not computed	not searched
+0,154,643	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (1, 4), ((0, 5), (2, 6))), ('S', 6))	1	1	1	undetermined	undetermined	undetermined	89,97,101,109,113,127		not computed	not searched
+0,157	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (1, 5), ((0, 4), (2, 6))))	1	1	2	undetermined	undetermined	undetermined			not computed	not searched
+0,157,637	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (1, 5), ((0, 4), (2, 6))), ('S', 0))	1	1	2	undetermined	undetermined	undetermined			not computed	not searched
+0,157,638	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (1, 5), ((0, 4), (2, 6))), ('S', 1))	1	1	2	undetermined	undetermined	undetermined			not computed	not searched
+0,157,639	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (1, 5), ((0, 4), (2, 6))), ('S', 2))	1	1	2	undetermined	undetermined	undetermined			not computed	not searched
+0,157,641	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (1, 5), ((0, 4), (2, 6))), ('S', 4))	1	1	2	undetermined	undetermined	undetermined			not computed	not searched
+0,157,643	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (1, 5), ((0, 4), (2, 6))), ('S', 6))	1	1	2	undetermined	undetermined	undetermined			not computed	not searched
+0,158	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (1, 5), ((0, 6), (2, 4))))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,158,637	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (1, 5), ((0, 6), (2, 4))), ('S', 0))	1	1	1	undetermined	undetermined	undetermined	67,79,89,101,109,113,127		not computed	not searched
+0,158,638	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (1, 5), ((0, 6), (2, 4))), ('S', 1))	1	1	1	undetermined	undetermined	undetermined	97,101,109,113,127		not computed	not searched
+0,158,639	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (1, 5), ((0, 6), (2, 4))), ('S', 2))	1	1	1	undetermined	undetermined	undetermined	101,109,113,127		not computed	not searched
+0,158,641	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (1, 5), ((0, 6), (2, 4))), ('S', 4))	1	1	1	undetermined	undetermined	undetermined	97,109,113,127		not computed	not searched
+0,171	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (4, 5), ((0, 1), (2, 6))))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,171,637	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (4, 5), ((0, 1), (2, 6))), ('S', 0))	1	1	1	undetermined	undetermined	undetermined	89,97,101,109,113,127		not computed	not searched
+0,171,638	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (4, 5), ((0, 1), (2, 6))), ('S', 1))	1	1	1	undetermined	undetermined	undetermined	89,97,101,109,113,127		not computed	not searched
+0,171,639	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (4, 5), ((0, 1), (2, 6))), ('S', 2))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,171,643	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (4, 5), ((0, 1), (2, 6))), ('S', 6))	1	1	1	undetermined	undetermined	undetermined	79,89,97,101,109,113,127		not computed	not searched
+0,173	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (4, 5), ((0, 6), (1, 2))))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,173,637	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (4, 5), ((0, 6), (1, 2))), ('S', 0))	1	1	1	undetermined	undetermined	undetermined	97,101,109,113,127		not computed	not searched
+0,173,638	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (4, 5), ((0, 6), (1, 2))), ('S', 1))	1	1	1	undetermined	undetermined	undetermined	101,109,113,127		not computed	not searched
+0,173,640	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (4, 5), ((0, 6), (1, 2))), ('S', 3))	1	1	1	undetermined	undetermined	undetermined	67,89,97,101,109,113,127		not computed	not searched
+0,173,641	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (4, 5), ((0, 6), (1, 2))), ('S', 4))	1	1	1	undetermined	undetermined	undetermined	89,97,101,109,113,127		not computed	not searched
+0,173,642	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (4, 5), ((0, 6), (1, 2))), ('S', 5))	1	1	1	undetermined	undetermined	undetermined	97,101,109,113,127		not computed	not searched
+0,173,643	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (4, 5), ((0, 6), (1, 2))), ('S', 6))	1	1	1	undetermined	undetermined	undetermined	79,89,97,101,109,113,127		not computed	not searched
+0,179	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (5, 6), ((0, 4), (1, 2))))	1	1	2	undetermined	undetermined	undetermined			not computed	not searched
+0,179,637	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (5, 6), ((0, 4), (1, 2))), ('S', 0))	1	1	2	undetermined	undetermined	undetermined			not computed	not searched
+0,179,638	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (5, 6), ((0, 4), (1, 2))), ('S', 1))	1	1	2	undetermined	undetermined	undetermined			not computed	not searched
+0,179,641	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('P', 3, (5, 6), ((0, 4), (1, 2))), ('S', 4))	1	1	2	undetermined	undetermined	undetermined			not computed	not searched
+0,315,342	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 0, (1, 2, 3)), ('D', 1, (0, 4, 5)))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,315,344	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 0, (1, 2, 3)), ('D', 1, (0, 5, 6)))	1	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,315,384	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 0, (1, 2, 3)), ('D', 3, (0, 5, 6)))	1	1	2	undetermined	undetermined	undetermined	79,89,97,109,113,127		not computed	not searched
+0,339	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 4)))	2	1	3	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,339,340	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 4)), ('D', 1, (0, 3, 5)))	1	1	1	undetermined	undetermined	undetermined	89,97,101,109,113,127		not computed	not searched
+0,339,351	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 4)), ('D', 1, (3, 4, 5)))	1	1	1	undetermined	undetermined	undetermined	89,97,101,109,113,127		not computed	not searched
+0,339,560	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 4)), ('4', (0, 1, 2, 3)))	1	0	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,339,562	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 4)), ('4', (0, 1, 2, 5)))	1	0	0	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,339,564	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 4)), ('4', (0, 1, 3, 4)))	1	0	1	undetermined	undetermined	undetermined	67,97,101,109,113,127		not computed	not searched
+0,339,565	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 4)), ('4', (0, 1, 3, 5)))	1	0	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,339,569	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 4)), ('4', (0, 1, 5, 6)))	1	0	0	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,339,570	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 4)), ('4', (0, 2, 3, 4)))	1	1	2	undetermined	undetermined	undetermined	89,97,101,109,113,127		not computed	not searched
+0,339,571	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 4)), ('4', (0, 2, 3, 5)))	1	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,339,576	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 4)), ('4', (0, 3, 4, 5)))	1	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,339,578	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 4)), ('4', (0, 3, 5, 6)))	1	1	2	undetermined	undetermined	undetermined	79,89,97,101,109,113,127		not computed	not searched
+0,339,581	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 4)), ('4', (1, 2, 3, 5)))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,339,586	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 4)), ('4', (1, 3, 4, 5)))	1	1	2	undetermined	undetermined	undetermined	79,89,97,101,109,113,127		not computed	not searched
+0,339,588	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 4)), ('4', (1, 3, 5, 6)))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,339,590	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 4)), ('4', (2, 3, 4, 5)))	1	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,339,595	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 4)), ('5', (0, 1, 2, 3, 4)))	1	0	1	undetermined	undetermined	undetermined	79,89,97,101,109,113,127		not computed	not searched
+0,339,596	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 4)), ('5', (0, 1, 2, 3, 5)))	1	0	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,339,601	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 4)), ('5', (0, 1, 3, 4, 5)))	1	0	0	undetermined	undetermined	undetermined	79,89,97,101,109,113,127		not computed	not searched
+0,339,603	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 4)), ('5', (0, 1, 3, 5, 6)))	1	0	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,339,605	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 4)), ('5', (0, 2, 3, 4, 5)))	1	1	1	undetermined	undetermined	undetermined	89,97,101,109,113,127		not computed	not searched
+0,339,610	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 4)), ('5', (1, 2, 3, 4, 5)))	1	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,339,616	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 4)), ('Z', (0, 1)))	1	0	2	undetermined	undetermined	undetermined	79,97,101,109,113,127		not computed	not searched
+0,339,618	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 4)), ('Z', (0, 3)))	1	1	3	undetermined	undetermined	undetermined			not computed	not searched
+0,339,622	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 4)), ('Z', (1, 2)))	1	1	3	undetermined	undetermined	undetermined			not computed	not searched
+0,339,623	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 4)), ('Z', (1, 3)))	1	1	3	undetermined	undetermined	undetermined			not computed	not searched
+0,339,625	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 4)), ('Z', (1, 5)))	1	1	3	undetermined	undetermined	undetermined			not computed	not searched
+0,339,637	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 4)), ('S', 0))	2	1	3	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,339,638	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 4)), ('S', 1))	2	1	3	undetermined	undetermined	undetermined	79,89,97,101,109,113,127		not computed	not searched
+0,339,639	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 4)), ('S', 2))	2	1	3	undetermined	undetermined	undetermined	79,89,97,101,109,113,127		not computed	not searched
+0,339,640	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 4)), ('S', 3))	2	1	3	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,339,642	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 4)), ('S', 5))	2	1	3	undetermined	undetermined	undetermined	79,89,97,101,109,113,127		not computed	not searched
+0,340	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 5)))	2	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,340,341	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 5)), ('D', 1, (0, 3, 6)))	1	1	1	undetermined	undetermined	undetermined	89,97,101,109,113,127		not computed	not searched
+0,340,351	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 5)), ('D', 1, (3, 4, 5)))	1	1	1	undetermined	undetermined	undetermined	89,97,101,109,113,127		not computed	not searched
+0,340,560	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 5)), ('4', (0, 1, 2, 3)))	1	0	0	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,340,561	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 5)), ('4', (0, 1, 2, 4)))	1	0	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,340,564	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 5)), ('4', (0, 1, 3, 4)))	1	0	0	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,340,565	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 5)), ('4', (0, 1, 3, 5)))	1	0	0	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,340,566	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 5)), ('4', (0, 1, 3, 6)))	1	0	0	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,340,568	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 5)), ('4', (0, 1, 4, 6)))	1	0	0	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,340,570	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 5)), ('4', (0, 2, 3, 4)))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,340,571	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 5)), ('4', (0, 2, 3, 5)))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,340,572	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 5)), ('4', (0, 2, 3, 6)))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,340,576	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 5)), ('4', (0, 3, 4, 5)))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,340,577	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 5)), ('4', (0, 3, 4, 6)))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,340,581	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 5)), ('4', (1, 2, 3, 5)))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,340,582	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 5)), ('4', (1, 2, 3, 6)))	1	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,340,584	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 5)), ('4', (1, 2, 4, 6)))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,340,586	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 5)), ('4', (1, 3, 4, 5)))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,340,587	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 5)), ('4', (1, 3, 4, 6)))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,340,590	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 5)), ('4', (2, 3, 4, 5)))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,340,595	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 5)), ('5', (0, 1, 2, 3, 4)))	1	0	0	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,340,596	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 5)), ('5', (0, 1, 2, 3, 5)))	1	0	0	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,340,597	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 5)), ('5', (0, 1, 2, 3, 6)))	1	0	0	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,340,601	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 5)), ('5', (0, 1, 3, 4, 5)))	1	0	0	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,340,602	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 5)), ('5', (0, 1, 3, 4, 6)))	1	0	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,340,605	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 5)), ('5', (0, 2, 3, 4, 5)))	1	1	1	undetermined	undetermined	undetermined	89,97,101,109,113,127		not computed	not searched
+0,340,610	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 5)), ('5', (1, 2, 3, 4, 5)))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,340,616	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 5)), ('Z', (0, 1)))	1	0	1	undetermined	undetermined	undetermined	79,89,97,101,109,113,127		not computed	not searched
+0,340,618	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 5)), ('Z', (0, 3)))	1	1	2	undetermined	undetermined	undetermined			not computed	not searched
+0,340,622	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 5)), ('Z', (1, 2)))	1	1	2	undetermined	undetermined	undetermined			not computed	not searched
+0,340,623	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 5)), ('Z', (1, 3)))	1	1	2	undetermined	undetermined	undetermined			not computed	not searched
+0,340,624	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 5)), ('Z', (1, 4)))	1	1	2	undetermined	undetermined	undetermined			not computed	not searched
+0,340,637	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 5)), ('S', 0))	2	1	2	undetermined	undetermined	undetermined	79,89,97,101,109,113,127		not computed	not searched
+0,340,638	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 5)), ('S', 1))	2	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,340,639	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 5)), ('S', 2))	2	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,340,640	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 5)), ('S', 3))	2	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,340,641	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (0, 3, 5)), ('S', 4))	2	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,351	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (3, 4, 5)))	1	1	1	undetermined	undetermined	undetermined	89,97,101,109,113,127		not computed	not searched
+0,351,637	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (3, 4, 5)), ('S', 0))	1	1	1	undetermined	undetermined	undetermined	89,97,101,109,113,127		not computed	not searched
+0,351,638	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (3, 4, 5)), ('S', 1))	1	1	1	undetermined	undetermined	undetermined	97,101,109,127		not computed	not searched
+0,351,639	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (3, 4, 5)), ('S', 2))	1	1	1	undetermined	undetermined	undetermined	89,97,101,113,127		not computed	not searched
+0,351,640	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (3, 4, 5)), ('S', 3))	1	1	1	undetermined	undetermined	undetermined	89,97,101,109,113,127		not computed	not searched
+0,351,642	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (3, 4, 5)), ('S', 5))	1	1	1	undetermined	undetermined	undetermined	89,97,101,109,127		not computed	not searched
+0,351,643	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 1, (3, 4, 5)), ('S', 6))	1	1	1	undetermined	undetermined	undetermined	97,101,109,113,127		not computed	not searched
+0,384	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 3, (0, 5, 6)))	1	1	2	undetermined	undetermined	undetermined	79,89,97,109,113,127		not computed	not searched
+0,384,637	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 3, (0, 5, 6)), ('S', 0))	1	1	2	undetermined	undetermined	undetermined	89,109,127		not computed	not searched
+0,384,638	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 3, (0, 5, 6)), ('S', 1))	1	1	2	undetermined	undetermined	undetermined	79,89,97,109,113,127		not computed	not searched
+0,384,640	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 3, (0, 5, 6)), ('S', 3))	1	1	2	undetermined	undetermined	undetermined	89,97,109,113,127		not computed	not searched
+0,384,641	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 3, (0, 5, 6)), ('S', 4))	1	1	2	undetermined	undetermined	undetermined	89,97,109,113,127		not computed	not searched
+0,384,642	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 3, (0, 5, 6)), ('S', 5))	1	1	2	undetermined	undetermined	undetermined	89,109,113,127		not computed	not searched
+0,385	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 3, (1, 2, 4)))	1	1	2	undetermined	undetermined	undetermined	67,89,101,109,113,127		not computed	not searched
+0,385,637	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 3, (1, 2, 4)), ('S', 0))	1	1	2	undetermined	undetermined	undetermined	89,101,113,127		not computed	not searched
+0,385,638	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 3, (1, 2, 4)), ('S', 1))	1	1	2	undetermined	undetermined	undetermined	89,109,113,127		not computed	not searched
+0,385,640	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 3, (1, 2, 4)), ('S', 3))	1	1	2	undetermined	undetermined	undetermined	89,109,113,127		not computed	not searched
+0,385,641	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 3, (1, 2, 4)), ('S', 4))	1	1	2	undetermined	undetermined	undetermined	67,109,113,127		not computed	not searched
+0,385,642	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 3, (1, 2, 4)), ('S', 5))	1	1	2	undetermined	undetermined	undetermined	67,89,109,113,127		not computed	not searched
+0,386	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 3, (1, 2, 5)))	1	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,386,637	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 3, (1, 2, 5)), ('S', 0))	1	1	2	undetermined	undetermined	undetermined	67,89,97,101,109,113,127		not computed	not searched
+0,386,638	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 3, (1, 2, 5)), ('S', 1))	1	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,113,127		not computed	not searched
+0,386,640	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 3, (1, 2, 5)), ('S', 3))	1	1	2	undetermined	undetermined	undetermined	89,97,101,113,127		not computed	not searched
+0,386,641	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 3, (1, 2, 5)), ('S', 4))	1	1	2	undetermined	undetermined	undetermined	97,101,109,113,127		not computed	not searched
+0,386,642	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 3, (1, 2, 5)), ('S', 5))	1	1	2	undetermined	undetermined	undetermined	89,97,101,113,127		not computed	not searched
+0,386,643	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 3, (1, 2, 5)), ('S', 6))	1	1	2	undetermined	undetermined	undetermined	67,89,97,101,109,113,127		not computed	not searched
+0,388	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 3, (1, 4, 5)))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,388,637	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 3, (1, 4, 5)), ('S', 0))	1	1	1	undetermined	undetermined	undetermined	79,89,97,101,109,113,127		not computed	not searched
+0,388,638	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 3, (1, 4, 5)), ('S', 1))	1	1	1	undetermined	undetermined	undetermined	79,89,97,101,109,113,127		not computed	not searched
+0,388,639	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 3, (1, 4, 5)), ('S', 2))	1	1	1	undetermined	undetermined	undetermined	79,89,97,101,109,113,127		not computed	not searched
+0,388,640	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 3, (1, 4, 5)), ('S', 3))	1	1	1	undetermined	undetermined	undetermined	79,89,97,101,109,113,127		not computed	not searched
+0,388,641	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 3, (1, 4, 5)), ('S', 4))	1	1	1	undetermined	undetermined	undetermined	79,89,97,101,109,113,127		not computed	not searched
+0,388,642	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 3, (1, 4, 5)), ('S', 5))	1	1	1	undetermined	undetermined	undetermined	79,89,97,101,109,113,127		not computed	not searched
+0,388,643	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 3, (1, 4, 5)), ('S', 6))	1	1	1	undetermined	undetermined	undetermined	67,89,97,101,109,113,127		not computed	not searched
+0,390	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 3, (1, 5, 6)))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,390,637	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 3, (1, 5, 6)), ('S', 0))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,390,638	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 3, (1, 5, 6)), ('S', 1))	1	1	1	undetermined	undetermined	undetermined	79,89,97,101,109,113,127		not computed	not searched
+0,390,639	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 3, (1, 5, 6)), ('S', 2))	1	1	1	undetermined	undetermined	undetermined	79,89,97,101,109,113,127		not computed	not searched
+0,390,640	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 3, (1, 5, 6)), ('S', 3))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,390,641	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 3, (1, 5, 6)), ('S', 4))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,390,642	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 3, (1, 5, 6)), ('S', 5))	1	1	1	undetermined	undetermined	undetermined	79,89,97,101,109,113,127		not computed	not searched
+0,394	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 3, (4, 5, 6)))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,394,637	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 3, (4, 5, 6)), ('S', 0))	1	1	1	undetermined	undetermined	undetermined	89,97,101,109,113,127		not computed	not searched
+0,394,638	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 3, (4, 5, 6)), ('S', 1))	1	1	1	undetermined	undetermined	undetermined	67,89,97,101,109,113,127		not computed	not searched
+0,394,640	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 3, (4, 5, 6)), ('S', 3))	1	1	1	undetermined	undetermined	undetermined	89,97,101,109,113,127		not computed	not searched
+0,394,641	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 3, (4, 5, 6)), ('S', 4))	1	1	1	undetermined	undetermined	undetermined	89,101,109,113,127		not computed	not searched
+0,394,642	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('D', 3, (4, 5, 6)), ('S', 5))	1	1	1	undetermined	undetermined	undetermined	79,89,97,101,109,113,127		not computed	not searched
+0,560,567	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('4', (0, 1, 2, 3)), ('4', (0, 1, 4, 5)))	2	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,560,569	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('4', (0, 1, 2, 3)), ('4', (0, 1, 5, 6)))	2	1	3	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,560,576	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('4', (0, 1, 2, 3)), ('4', (0, 3, 4, 5)))	2	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,560,578	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('4', (0, 1, 2, 3)), ('4', (0, 3, 5, 6)))	2	1	3	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,560,579	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('4', (0, 1, 2, 3)), ('4', (0, 4, 5, 6)))	2	0	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,560,598	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('4', (0, 1, 2, 3)), ('5', (0, 1, 2, 4, 5)))	2	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,560,600	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('4', (0, 1, 2, 3)), ('5', (0, 1, 2, 5, 6)))	2	1	3	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,560,601	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('4', (0, 1, 2, 3)), ('5', (0, 1, 3, 4, 5)))	2	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,560,603	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('4', (0, 1, 2, 3)), ('5', (0, 1, 3, 5, 6)))	2	1	4	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,560,604	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('4', (0, 1, 2, 3)), ('5', (0, 1, 4, 5, 6)))	2	0	3	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,564,569	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('4', (0, 1, 3, 4)), ('4', (0, 1, 5, 6)))	2	1	4	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,564,571	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('4', (0, 1, 3, 4)), ('4', (0, 2, 3, 5)))	2	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,564,575	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('4', (0, 1, 3, 4)), ('4', (0, 2, 5, 6)))	2	0	3	undetermined	undetermined	undetermined	79,89,97,101,109,113,127		not computed	not searched
+0,564,578	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('4', (0, 1, 3, 4)), ('4', (0, 3, 5, 6)))	2	1	3	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,564,596	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('4', (0, 1, 3, 4)), ('5', (0, 1, 2, 3, 5)))	2	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,564,600	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('4', (0, 1, 3, 4)), ('5', (0, 1, 2, 5, 6)))	2	0	3	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,564,603	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('4', (0, 1, 3, 4)), ('5', (0, 1, 3, 5, 6)))	2	1	3	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,564,605	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('4', (0, 1, 3, 4)), ('5', (0, 2, 3, 4, 5)))	2	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,564,607	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('4', (0, 1, 3, 4)), ('5', (0, 2, 3, 5, 6)))	2	0	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,565,568	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('4', (0, 1, 3, 5)), ('4', (0, 1, 4, 6)))	2	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,565,572	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('4', (0, 1, 3, 5)), ('4', (0, 2, 3, 6)))	2	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,565,574	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('4', (0, 1, 3, 5)), ('4', (0, 2, 4, 6)))	2	0	1	yes	yes	yes	67,79,89,97,101,109,113,127	rStation 86, H25	Invariant genus 7 and full rooted fixed fibre genus 57	Two boundary decodes for height(u)<=2000 on the retained factor
+0,565,577	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('4', (0, 1, 3, 5)), ('4', (0, 3, 4, 6)))	2	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,565,595	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('4', (0, 1, 3, 5)), ('5', (0, 1, 2, 3, 4)))	2	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,565,597	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('4', (0, 1, 3, 5)), ('5', (0, 1, 2, 3, 6)))	2	1	2	yes	yes	yes	67,79,89,97,101,109,113,127	Chart II / exact rational weak seed 1720	Invariant genus 7, core-root fibre genus 43 and full genus 117	No ordinary point for height(u)<=2000 on the retained factor
+0,565,599	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('4', (0, 1, 3, 5)), ('5', (0, 1, 2, 4, 6)))	2	0	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,565,602	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('4', (0, 1, 3, 5)), ('5', (0, 1, 3, 4, 6)))	2	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,565,605	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('4', (0, 1, 3, 5)), ('5', (0, 2, 3, 4, 5)))	2	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,565,606	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('4', (0, 1, 3, 5)), ('5', (0, 2, 3, 4, 6)))	2	0	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,576,595	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('4', (0, 3, 4, 5)), ('5', (0, 1, 2, 3, 4)))	2	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,576,596	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('4', (0, 3, 4, 5)), ('5', (0, 1, 2, 3, 5)))	2	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,576,597	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('4', (0, 3, 4, 5)), ('5', (0, 1, 2, 3, 6)))	2	0	0	yes	yes	yes	5,7,11,13,17,19,23,29,31,37,41,67,79,89,97,101,109,113,127	Exact local weak points with transverse x; see superpositions_strict_local.py	Invariant genus 9 and full rooted fixed fibre genus 57	No ordinary decode at height(u)<=2000 or in the reported rank-one box
+0,576,600	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('4', (0, 3, 4, 5)), ('5', (0, 1, 2, 5, 6)))	2	0	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,576,602	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('4', (0, 3, 4, 5)), ('5', (0, 1, 3, 4, 6)))	2	1	3	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,576,603	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('4', (0, 3, 4, 5)), ('5', (0, 1, 3, 5, 6)))	2	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,595,596	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('5', (0, 1, 2, 3, 4)), ('5', (0, 1, 2, 3, 5)))	2	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,595,600	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('5', (0, 1, 2, 3, 4)), ('5', (0, 1, 2, 5, 6)))	2	0	3	undetermined	undetermined	undetermined	79,89,97,101,109,113,127		not computed	not searched
+0,595,601	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('5', (0, 1, 2, 3, 4)), ('5', (0, 1, 3, 4, 5)))	2	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,595,603	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('5', (0, 1, 2, 3, 4)), ('5', (0, 1, 3, 5, 6)))	2	0	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,595,620	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('5', (0, 1, 2, 3, 4)), ('Z', (0, 5)))	2	1	4	undetermined	undetermined	undetermined	59,67,79,89,97,101,109,113,127		not computed	not searched
+0,596,597	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('5', (0, 1, 2, 3, 5)), ('5', (0, 1, 2, 3, 6)))	2	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,596,599	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('5', (0, 1, 2, 3, 5)), ('5', (0, 1, 2, 4, 6)))	2	0	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,596,601	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('5', (0, 1, 2, 3, 5)), ('5', (0, 1, 3, 4, 5)))	2	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,596,602	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('5', (0, 1, 2, 3, 5)), ('5', (0, 1, 3, 4, 6)))	2	0	1	yes	yes	yes	67,79,89,97,101,109,113,127	Chart I / exact rational weak seed 1091	Invariant genus 8 and full rooted fixed fibre genus 39	No ordinary point for height(u)<=100000000 or in the rank-three box [-250,250]^3
+0,596,619	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('5', (0, 1, 2, 3, 5)), ('Z', (0, 4)))	2	1	3	undetermined	undetermined	undetermined	59,67,79,89,97,101,109,113,127		not computed	not searched
+0,601,602	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('5', (0, 1, 3, 4, 5)), ('5', (0, 1, 3, 4, 6)))	2	1	3	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,601,603	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('5', (0, 1, 3, 4, 5)), ('5', (0, 1, 3, 5, 6)))	2	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,601,605	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('5', (0, 1, 3, 4, 5)), ('5', (0, 2, 3, 4, 5)))	2	1	4	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,601,606	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('5', (0, 1, 3, 4, 5)), ('5', (0, 2, 3, 4, 6)))	2	0	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,601,607	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('5', (0, 1, 3, 4, 5)), ('5', (0, 2, 3, 5, 6)))	2	0	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+0,601,617	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('5', (0, 1, 3, 4, 5)), ('Z', (0, 2)))	2	1	4	undetermined	undetermined	undetermined	79,89,97,101,109,113,127		not computed	not searched
+0,601,621	(('P', 0, (1, 2), ((3, 4), (5, 6))), ('5', (0, 1, 3, 4, 5)), ('Z', (0, 6)))	2	1	4	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+315,316,344	(('D', 0, (1, 2, 3)), ('D', 0, (1, 2, 4)), ('D', 1, (0, 5, 6)))	1	1	2	undetermined	undetermined	undetermined	127		not computed	not searched
+315,316,384	(('D', 0, (1, 2, 3)), ('D', 0, (1, 2, 4)), ('D', 3, (0, 5, 6)))	1	1	2	undetermined	undetermined	undetermined	127		not computed	not searched
+315,342	(('D', 0, (1, 2, 3)), ('D', 1, (0, 4, 5)))	2	1	3	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+315,342,560	(('D', 0, (1, 2, 3)), ('D', 1, (0, 4, 5)), ('4', (0, 1, 2, 3)))	1	0	0	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+315,342,561	(('D', 0, (1, 2, 3)), ('D', 1, (0, 4, 5)), ('4', (0, 1, 2, 4)))	1	0	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+315,342,563	(('D', 0, (1, 2, 3)), ('D', 1, (0, 4, 5)), ('4', (0, 1, 2, 6)))	1	0	0	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+315,342,570	(('D', 0, (1, 2, 3)), ('D', 1, (0, 4, 5)), ('4', (0, 2, 3, 4)))	1	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+315,342,573	(('D', 0, (1, 2, 3)), ('D', 1, (0, 4, 5)), ('4', (0, 2, 4, 5)))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+315,342,574	(('D', 0, (1, 2, 3)), ('D', 1, (0, 4, 5)), ('4', (0, 2, 4, 6)))	1	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+315,342,579	(('D', 0, (1, 2, 3)), ('D', 1, (0, 4, 5)), ('4', (0, 4, 5, 6)))	1	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+315,342,590	(('D', 0, (1, 2, 3)), ('D', 1, (0, 4, 5)), ('4', (2, 3, 4, 5)))	1	1	2	undetermined	undetermined	undetermined	79,89,97,101,109,113,127		not computed	not searched
+315,342,595	(('D', 0, (1, 2, 3)), ('D', 1, (0, 4, 5)), ('5', (0, 1, 2, 3, 4)))	1	0	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+315,342,599	(('D', 0, (1, 2, 3)), ('D', 1, (0, 4, 5)), ('5', (0, 1, 2, 4, 6)))	1	0	2	undetermined	undetermined	undetermined	67,89,97,101,109,113,127		not computed	not searched
+315,342,605	(('D', 0, (1, 2, 3)), ('D', 1, (0, 4, 5)), ('5', (0, 2, 3, 4, 5)))	1	1	2	undetermined	undetermined	undetermined	127		not computed	not searched
+315,342,616	(('D', 0, (1, 2, 3)), ('D', 1, (0, 4, 5)), ('Z', (0, 1)))	1	0	2	undetermined	undetermined	undetermined	79,109,127		not computed	not searched
+315,342,619	(('D', 0, (1, 2, 3)), ('D', 1, (0, 4, 5)), ('Z', (0, 4)))	1	1	3	undetermined	undetermined	undetermined			not computed	not searched
+315,342,637	(('D', 0, (1, 2, 3)), ('D', 1, (0, 4, 5)), ('S', 0))	2	1	3	undetermined	undetermined	undetermined	79,89,97,101,109,113,127		not computed	not searched
+315,342,639	(('D', 0, (1, 2, 3)), ('D', 1, (0, 4, 5)), ('S', 2))	2	1	3	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+315,342,643	(('D', 0, (1, 2, 3)), ('D', 1, (0, 4, 5)), ('S', 6))	2	1	3	undetermined	undetermined	undetermined	89,97,101,109,113,127		not computed	not searched
+315,354	(('D', 0, (1, 2, 3)), ('D', 1, (4, 5, 6)))	1	1	2	undetermined	undetermined	undetermined	127		not computed	not searched
+315,354,637	(('D', 0, (1, 2, 3)), ('D', 1, (4, 5, 6)), ('S', 0))	1	1	2	undetermined	undetermined	undetermined	127		not computed	not searched
+315,354,638	(('D', 0, (1, 2, 3)), ('D', 1, (4, 5, 6)), ('S', 1))	1	1	2	undetermined	undetermined	undetermined			not computed	not searched
+315,354,639	(('D', 0, (1, 2, 3)), ('D', 1, (4, 5, 6)), ('S', 2))	1	1	2	undetermined	undetermined	undetermined	127		not computed	not searched
+315,354,641	(('D', 0, (1, 2, 3)), ('D', 1, (4, 5, 6)), ('S', 4))	1	1	2	undetermined	undetermined	undetermined	127		not computed	not searched
+315,405	(('D', 0, (1, 2, 3)), ('D', 4, (1, 2, 3)))	1	1	4	undetermined	undetermined	undetermined	97		not computed	not searched
+315,405,637	(('D', 0, (1, 2, 3)), ('D', 4, (1, 2, 3)), ('S', 0))	1	1	4	undetermined	undetermined	undetermined	97		not computed	not searched
+315,405,638	(('D', 0, (1, 2, 3)), ('D', 4, (1, 2, 3)), ('S', 1))	1	1	4	undetermined	undetermined	undetermined	97		not computed	not searched
+315,405,642	(('D', 0, (1, 2, 3)), ('D', 4, (1, 2, 3)), ('S', 5))	1	1	4	undetermined	undetermined	undetermined	97		not computed	not searched
+315,406	(('D', 0, (1, 2, 3)), ('D', 4, (1, 2, 5)))	1	1	2	undetermined	undetermined	undetermined	67,89,97,101,109,113,127		not computed	not searched
+315,406,637	(('D', 0, (1, 2, 3)), ('D', 4, (1, 2, 5)), ('S', 0))	1	1	2	undetermined	undetermined	undetermined	89,97,101,109,127		not computed	not searched
+315,406,638	(('D', 0, (1, 2, 3)), ('D', 4, (1, 2, 5)), ('S', 1))	1	1	2	undetermined	undetermined	undetermined	89,97,101,113,127		not computed	not searched
+315,406,640	(('D', 0, (1, 2, 3)), ('D', 4, (1, 2, 5)), ('S', 3))	1	1	2	undetermined	undetermined	undetermined	89,113,127		not computed	not searched
+315,406,643	(('D', 0, (1, 2, 3)), ('D', 4, (1, 2, 5)), ('S', 6))	1	1	2	undetermined	undetermined	undetermined	67,89,97,101,113,127		not computed	not searched
+315,410	(('D', 0, (1, 2, 3)), ('D', 4, (1, 5, 6)))	1	1	2	undetermined	undetermined	undetermined	89,97,101,109,113,127		not computed	not searched
+315,410,637	(('D', 0, (1, 2, 3)), ('D', 4, (1, 5, 6)), ('S', 0))	1	1	2	undetermined	undetermined	undetermined	89,101,113,127		not computed	not searched
+315,410,638	(('D', 0, (1, 2, 3)), ('D', 4, (1, 5, 6)), ('S', 1))	1	1	2	undetermined	undetermined	undetermined	89,97,101,113,127		not computed	not searched
+315,410,639	(('D', 0, (1, 2, 3)), ('D', 4, (1, 5, 6)), ('S', 2))	1	1	2	undetermined	undetermined	undetermined	89,97,101,109,113,127		not computed	not searched
+315,560,567	(('D', 0, (1, 2, 3)), ('4', (0, 1, 2, 3)), ('4', (0, 1, 4, 5)))	2	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+315,560,579	(('D', 0, (1, 2, 3)), ('4', (0, 1, 2, 3)), ('4', (0, 4, 5, 6)))	2	0	2	undetermined	undetermined	undetermined	67,89,97,101,109,113,127		not computed	not searched
+315,560,598	(('D', 0, (1, 2, 3)), ('4', (0, 1, 2, 3)), ('5', (0, 1, 2, 4, 5)))	2	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+315,561,565	(('D', 0, (1, 2, 3)), ('4', (0, 1, 2, 4)), ('4', (0, 1, 3, 5)))	2	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+315,561,569	(('D', 0, (1, 2, 3)), ('4', (0, 1, 2, 4)), ('4', (0, 1, 5, 6)))	2	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+315,561,576	(('D', 0, (1, 2, 3)), ('4', (0, 1, 2, 4)), ('4', (0, 3, 4, 5)))	2	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+315,561,578	(('D', 0, (1, 2, 3)), ('4', (0, 1, 2, 4)), ('4', (0, 3, 5, 6)))	2	0	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+315,561,579	(('D', 0, (1, 2, 3)), ('4', (0, 1, 2, 4)), ('4', (0, 4, 5, 6)))	2	1	3	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+315,561,596	(('D', 0, (1, 2, 3)), ('4', (0, 1, 2, 4)), ('5', (0, 1, 2, 3, 5)))	2	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+315,561,600	(('D', 0, (1, 2, 3)), ('4', (0, 1, 2, 4)), ('5', (0, 1, 2, 5, 6)))	2	1	3	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+315,561,601	(('D', 0, (1, 2, 3)), ('4', (0, 1, 2, 4)), ('5', (0, 1, 3, 4, 5)))	2	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+315,561,603	(('D', 0, (1, 2, 3)), ('4', (0, 1, 2, 4)), ('5', (0, 1, 3, 5, 6)))	2	0	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+315,567,574	(('D', 0, (1, 2, 3)), ('4', (0, 1, 4, 5)), ('4', (0, 2, 4, 6)))	2	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+315,567,595	(('D', 0, (1, 2, 3)), ('4', (0, 1, 4, 5)), ('5', (0, 1, 2, 3, 4)))	2	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+315,567,597	(('D', 0, (1, 2, 3)), ('4', (0, 1, 4, 5)), ('5', (0, 1, 2, 3, 6)))	2	0	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+315,567,599	(('D', 0, (1, 2, 3)), ('4', (0, 1, 4, 5)), ('5', (0, 1, 2, 4, 6)))	2	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+315,567,605	(('D', 0, (1, 2, 3)), ('4', (0, 1, 4, 5)), ('5', (0, 2, 3, 4, 5)))	2	1	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+315,567,606	(('D', 0, (1, 2, 3)), ('4', (0, 1, 4, 5)), ('5', (0, 2, 3, 4, 6)))	2	0	1	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+315,579,595	(('D', 0, (1, 2, 3)), ('4', (0, 4, 5, 6)), ('5', (0, 1, 2, 3, 4)))	2	0	1	undetermined	undetermined	undetermined	79,89,97,101,109,113,127		not computed	not searched
+315,579,598	(('D', 0, (1, 2, 3)), ('4', (0, 4, 5, 6)), ('5', (0, 1, 2, 4, 5)))	2	1	3	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+315,595,596	(('D', 0, (1, 2, 3)), ('5', (0, 1, 2, 3, 4)), ('5', (0, 1, 2, 3, 5)))	2	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+315,595,598	(('D', 0, (1, 2, 3)), ('5', (0, 1, 2, 3, 4)), ('5', (0, 1, 2, 4, 5)))	2	1	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+315,595,600	(('D', 0, (1, 2, 3)), ('5', (0, 1, 2, 3, 4)), ('5', (0, 1, 2, 5, 6)))	2	0	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+315,595,620	(('D', 0, (1, 2, 3)), ('5', (0, 1, 2, 3, 4)), ('Z', (0, 5)))	2	1	3	undetermined	undetermined	undetermined	59,67,79,89,97,101,109,113,127		not computed	not searched
+315,598,599	(('D', 0, (1, 2, 3)), ('5', (0, 1, 2, 4, 5)), ('5', (0, 1, 2, 4, 6)))	2	1	3	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+315,598,601	(('D', 0, (1, 2, 3)), ('5', (0, 1, 2, 4, 5)), ('5', (0, 1, 3, 4, 5)))	2	1	4	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+315,598,602	(('D', 0, (1, 2, 3)), ('5', (0, 1, 2, 4, 5)), ('5', (0, 1, 3, 4, 6)))	2	0	2	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+315,598,618	(('D', 0, (1, 2, 3)), ('5', (0, 1, 2, 4, 5)), ('Z', (0, 3)))	2	1	4	undetermined	undetermined	undetermined	79,89,97,101,109,113,127		not computed	not searched
+315,598,621	(('D', 0, (1, 2, 3)), ('5', (0, 1, 2, 4, 5)), ('Z', (0, 6)))	2	1	4	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+455,560,610	(('F', 0, ((1, 2), (3, 4), (5, 6))), ('4', (0, 1, 2, 3)), ('5', (1, 2, 3, 4, 5)))	2	1	3	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+455,581,610	(('F', 0, ((1, 2), (3, 4), (5, 6))), ('4', (1, 2, 3, 5)), ('5', (1, 2, 3, 4, 5)))	2	1	4	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+455,581,611	(('F', 0, ((1, 2), (3, 4), (5, 6))), ('4', (1, 2, 3, 5)), ('5', (1, 2, 3, 4, 6)))	2	1	3	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+455,596,610	(('F', 0, ((1, 2), (3, 4), (5, 6))), ('5', (0, 1, 2, 3, 5)), ('5', (1, 2, 3, 4, 5)))	2	1	3	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+455,596,611	(('F', 0, ((1, 2), (3, 4), (5, 6))), ('5', (0, 1, 2, 3, 5)), ('5', (1, 2, 3, 4, 6)))	2	1	3	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched
+455,610,612	(('F', 0, ((1, 2), (3, 4), (5, 6))), ('5', (1, 2, 3, 4, 5)), ('5', (1, 2, 3, 5, 6)))	2	1	3	undetermined	undetermined	undetermined	67,79,89,97,101,109,113,127		not computed	not searched

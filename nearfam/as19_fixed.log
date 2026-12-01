@@ -1,0 +1,17 @@
+control (207/44, -589/3036, -2255/13524, 14773/3381, 24480/12397, 272320/195657)
+numerator degree  66 48
+factor degrees 1 0 False
+factor degrees 2 2 False
+factor degrees 10 8 False
+factor degrees 10 8 False
+factor degrees 12 8 False
+factor degrees 12 8 True
+numerator degree  128 96
+factor degrees 1 0 False
+factor degrees 2 2 False
+factor degrees 38 32 False
+factor degrees 38 32 True
+resultant A factor degrees [(1, 212), (1, 1), (2, 64), (17, 1), (17, 1), (17, 1), (18, 1), (18, 1), (18, 1), (19, 1), (19, 1)]
+rational A values [0, 207/44]~
+return 207/44 -589/3519 1 (Fraction(207, 44), Fraction(-589, 3036), Fraction(-2255, 13524), Fraction(14773, 3381), Fraction(24480, 12397), Fraction(272320, 195657), Fraction(1047179, 1606044))
+admissible almost/septuples 1

@@ -1,0 +1,6 @@
+products and weak coordinates 4901/4900 -18760/28561 8576/1225 6084/1225 slice Jacobian certificate 101
+factor 4 2 multiplicity 1 at weak seed False
+factor 12 6 multiplicity 1 at weak seed False
+factor 12 6 multiplicity 1 at weak seed False
+factor 20 10 multiplicity 1 at weak seed True
+retained bidegree 20 10

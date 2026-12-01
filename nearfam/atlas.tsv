@@ -1,0 +1,55 @@
+type	R3	R4	R5	P6	census_ids	Jacobian ranks mod 1000003	residual independent good-edge classes
+1	abc	abde	abcdf,acdeg		10,47,70	4	3
+2	abc	abdf,acdg	acdef,bcdeg		63	5	1
+3	abc	abdf	abcef,abcdg,acdeg		4	5	0
+4	abc	abdf	abcef,acdeg		36	4	3
+5	abc	abdf	acdef,abcdg,bcdeg		30	5	1
+6	abf	abcd,abeg	acdeg,bcdeg		67	4	6
+7	abf	abcg	abcdf,abdef,acdeg		25	5	1
+8	abf	acdf	bcdef,abcdg,abceg		21	5	0
+9	abf	acdf	bcdeg	abcdef	86	4	3
+10	abf	acdg	acdef,abceg		28	4	3
+11	abf	cdef,acdg	abceg	abcdef	29	5	0
+12	abf		acdef,abcdg		50	3	7
+13		abcd,abce	abdef,acdeg		18,27	4	3
+14		abcd,abce	abdef		20	3	8
+15		abcd,abcf,abdg	abdef,acdeg		3,41	5	0
+16		abcd,abcf,abdg	acdef,bcdeg		9,13,26	5	1
+17		abcd,abcf,abef	acdef,abceg		12	5	1
+18		abcd,abcf,abeg	acdef,bcdeg		8	5	1
+19		abcd,abcf,adef,bdef	acdeg		80	5	2
+20		abcd,abcf,adeg,bdeg	acdef		34	5	2
+21		abcd,abcf	abdef,abceg,acdeg		49	5	0
+22		abcd,abcf	abdef,acdeg		11,40	4	3
+23		abcd,abef,acef,bceg	abdeg,acdeg		76	5	3
+24		abcd,abef	acdef,bcdef,abceg		23,60	4	3
+25		abcd	abcef,abdef,acdeg		14	4	3
+26		abcd	abcef,abdeg		2,39,66,73,77,88,95,96,97,98,99,100	3	6
+27		abcf,abdf,abcg	acdef,abdeg		71	5	1
+28		abcf,abdf,abeg	acdef,bcdeg		51	5	0
+29		abcf,abdf,acdg	abceg	abcdef	17,61,93,94	5	1
+30		abcf,abdf,acef,acdg,bceg	bcdef		1	6	0
+31		abcf,abdf,acef,bcdg	abdeg	abcdef	19	6	0
+32		abcf,abdf,aceg	abcdg	abcdef	32	5	0
+33		abcf,abdf,aceg	acdef,bcdeg		7	5	0
+34		abcf,abdf,aceg	bcdef,abcdg		6,35	5	0
+35		abcf,abdf,cdef,aceg,bdeg	abcde,abcdg		43	6	0
+36		abcf,abdf	abcef,abcdg,abdeg		53	5	0
+37		abcf,abdf	abceg,acdeg	abcdef	48	5	1
+38		abcf,abdf	acdef,abcdg,abceg		75	5	0
+39		abcf,abdf	acdef,abcdg		24	4	3
+40		abcf,abdg	abdef,acdeg		16,31,37,46	4	2
+41		abcf,abdg	acdef,bcdeg		64,72	4	2
+42		abcf,abdg	acdef	abcdeg	62	4	2
+43		abcf,adef	bcdef,abcdg		78	4	4
+44		abcf,adeg	abdef,abcdg		15	4	2
+45		abcf,adeg	abdef	abcdeg	68	4	3
+46		abcf	abdef,abcdg,abceg		79	4	2
+47		abcf	abdef,abcdg,acdeg		22,54,55,57,58,59,69,89,90	4	2
+48		abcf	abdef,abcdg		45,65	3	6
+49		abcf	abdef,acdeg		52,74,82,85	3	6
+50		abcf	abdef	abcdeg	5	3	6
+51			abcde,abcdf		91	2	11
+52			abcdf,abcef,abdeg		38,42,56,81,83,92	3	6
+53			abcdf,abceg		33,44,84	2	10
+54			abcdf	abcdeg	87	2	10

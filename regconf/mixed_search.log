@@ -1,0 +1,4 @@
+rooted mixed board 11 6 ['-165/28', '-196/33', '12/77', '-143/84', '155/924', '0']
+rooted mixed board 7/4 3/8 ['75/56', '-77/120', '-24/35', '14/15', '152/105', '0']
+rooted mixed board 9/5 2/9 ['140/99', '-121/180', '-36/55', '65/44', '261/220', '0']
+{'parameter_pairs': 293378, 'rooted_DKMS_triples': 473, 'rooted_mixed_boards': 3}

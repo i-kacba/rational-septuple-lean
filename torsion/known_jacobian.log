@@ -1,0 +1,20 @@
+roots [-249816363671875, -92388336844375, 0, 9595230932648361, 19345753867300861] S [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 53, 71, 83, 89, 137, 193, 233, 241, 271, 281, 467, 617]
+ambient 108 independent constraints 101 Selmer dimension bound 7 rank bound 3
+good prime 47 Frobenius x^4 + 94*x^2 + 2209 #J(Fp) 2304
+good prime 59 Frobenius x^4 + 70*x^2 + 3481 #J(Fp) 3552
+good prime 67 Frobenius x^4 - 10*x^2 + 4489 #J(Fp) 4480
+Richelot splitting [(0, 1), (2, 3), [4, 5]] eligible Kummer classes 2
+Richelot splitting [(0, 1), (2, 4), [3, 5]] eligible Kummer classes 1
+Richelot splitting [(0, 1), (2, 5), [3, 4]] eligible Kummer classes 1
+Richelot splitting [(0, 2), (1, 3), [4, 5]] eligible Kummer classes 1
+Richelot splitting [(0, 2), (1, 4), [3, 5]] eligible Kummer classes 1
+Richelot splitting [(0, 2), (1, 5), [3, 4]] eligible Kummer classes 1
+Richelot splitting [(0, 3), (1, 2), [4, 5]] eligible Kummer classes 1
+Richelot splitting [(0, 3), (1, 4), [2, 5]] eligible Kummer classes 1
+Richelot splitting [(0, 3), (1, 5), [2, 4]] eligible Kummer classes 1
+Richelot splitting [(0, 4), (1, 2), [3, 5]] eligible Kummer classes 1
+Richelot splitting [(0, 4), (1, 3), [2, 5]] eligible Kummer classes 1
+Richelot splitting [(0, 4), (1, 5), [2, 3]] eligible Kummer classes 2
+Richelot splitting [(0, 5), (1, 2), [3, 4]] eligible Kummer classes 1
+Richelot splitting [(0, 5), (1, 3), [2, 4]] eligible Kummer classes 1
+Richelot splitting [(0, 5), (1, 4), [2, 3]] eligible Kummer classes 2

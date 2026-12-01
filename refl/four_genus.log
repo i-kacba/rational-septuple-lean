@@ -1,0 +1,107 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected /venv, got /refl/../venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /venv, got /refl/../venv
+59882c3d5bd2bf63 (0, 1, 3) 0 0 linear
+6f89a274c2c3a59e (0, 2, 10) 1 1 None
+05430a07716dd210 (0, 3, 6) 3 3 rational smooth point
+9db593c7866e869c (0, 3, 9) 1 1 rational smooth point
+e51b15a343c67941 (0, 3, 11) 2 2 coprime degrees of rational divisors
+509edd797d784c06 (0, 4, 11) 1 1 rational smooth point
+ab94c62e27baeebc (0, 4, 16) 3 3 rational smooth point
+d584edec4f04c046 (0, 5, 13) 2 2 rational smooth point
+b611a1ddb6992c9a (0, 5, 14) 4 4 rational smooth point
+d35c3171c83fa446 (0, 5, 14) 3 3 rational smooth point
+16092af65ddd4e27 (0, 5, 18) 4 4 rational smooth point
+6e1a145c3f553035 (0, 5, 18) 4 4 rational smooth point
+7000ddf090b5d666 (0, 5, 18) 4 4 coprime degrees of rational divisors
+016f48f9e0e1aeab (0, 5, 18) 4 4 rational smooth point
+f639defd5381ccb8 (0, 5, 18) 4 4 rational smooth point
+a22b008ed5f9bfbb (0, 5, 20) 4 4 rational smooth point
+0d9432296fd710ef (0, 5, 20) 6 6 rational smooth point
+bbf240f47ad7cacd (0, 5, 21) 6 6 coprime degrees of rational divisors
+e85548686507a7a0 (0, 5, 21) 6 6 coprime degrees of rational divisors
+c464a3e04661f446 (0, 5, 22) 4 4 coprime degrees of rational divisors
+b9a01899b4e65a90 (0, 5, 22) 5 5 coprime degrees of rational divisors
+2ad6bc833bb82520 (0, 5, 23) 6 6 rational smooth point
+c910d5716e40b38f (0, 5, 23) 7 7 coprime degrees of rational divisors
+42fa696955a09f57 (0, 6, 16) 3 3 rational smooth point
+a14f69d834d85649 (0, 6, 16) 4 4 rational smooth point
+f0f8b32beef1f14d (0, 6, 22) 6 6 rational smooth point
+47281ed9e3f2414a (0, 6, 25) 6 6 rational smooth point
+d0f169646e77442c (0, 6, 26) 8 8 None
+897006cabc3016eb (0, 6, 28) 8 8 coprime degrees of rational divisors
+a7d6d00d42197803 (0, 7, 18) 8 8 rational smooth point
+c1a385f0fb23beaf (0, 7, 20) 6 6 rational smooth point
+4304196d06aca65a (0, 7, 20) 8 8 rational smooth point
+5f28a83cada8d967 (0, 7, 20) 6 6 rational smooth point
+83763bda8b1ed72a (0, 7, 23) 11 11 coprime degrees of rational divisors
+e154c6fa12730e7c (0, 7, 23) 8 8 coprime degrees of rational divisors
+a98b67d2aa935e3d (0, 7, 25) 12 12 rational smooth point
+46036276afa61899 (0, 7, 33) 10 10 coprime degrees of rational divisors
+f171287e02099178 (0, 8, 20) 8 8 rational smooth point
+65a608ad556cdbb3 (0, 8, 20) 8 8 rational smooth point
+6b911b0aa392c14f (0, 8, 24) 5 5 rational smooth point
+ecd317662722449c (0, 8, 24) 7 7 rational smooth point
+54c3bd7f041bd7ab (0, 8, 25) 7 7 rational smooth point
+e5214fba5802551d (0, 8, 31) 10 10 coprime degrees of rational divisors
+63244a5571eaeaf0 (0, 9, 24) 9 9 rational smooth point
+98c35f7a34f70685 (0, 9, 24) 7 7 rational smooth point
+ec85af9782d49bb2 (0, 9, 26) 7 7 coprime degrees of rational divisors
+87b019850bc9d369 (0, 9, 26) 8 8 rational smooth point
+dbc50eea957a9f86 (0, 9, 26) 7 7 rational smooth point
+0d1d263770e3a829 (0, 9, 26) 10 10 rational smooth point
+1434a725a8936d06 (0, 9, 26) 8 8 rational smooth point
+3168223ef926dcec (0, 9, 28) 13 13 coprime degrees of rational divisors
+18304421dea383fb (0, 9, 28) 12 12 rational smooth point
+cf591132d26f5cc0 (0, 9, 29) 11 11 rational smooth point
+1b40975be3664050 (0, 9, 29) 11 11 rational smooth point
+fc3d66584bd85435 (0, 9, 30) 13 13 rational smooth point
+6a298965b7d05c40 (0, 9, 30) 9 9 rational smooth point
+d44cbc343f585192 (0, 9, 30) 10 10 rational smooth point
+d69e816eb5f03490 (0, 10, 20) 12 12 rational smooth point
+ed7fed46dea49436 (0, 10, 20) 11 11 rational smooth point
+203c012a8eb71794 (0, 10, 24) 14 14 None
+6367142fba559595 (0, 10, 26) 7 7 rational smooth point
+f5298d6624a438ef (0, 10, 29) 13 13 coprime degrees of rational divisors
+c5c00dd2d2aa0e5d (0, 10, 29) 12 12 rational smooth point
+c3249e79461916cc (0, 10, 30) 5 5 rational smooth point
+e2d7edee409f952b (0, 10, 30) 8 8 rational smooth point
+14755a33e6f4a8a7 (0, 10, 30) 9 9 rational smooth point
+d7663016006af268 (0, 10, 32) 13 13 rational smooth point
+47e1f1fff9b02e28 (0, 10, 32) 12 12 None
+e885cf111a3b651f (0, 10, 33) 16 16 rational smooth point
+8e5e2da42a8caba5 (0, 10, 33) 14 14 coprime degrees of rational divisors
+787b575d50fde290 (0, 10, 35) 11 11 rational smooth point
+7651f8d4fb106403 (0, 10, 35) 12 12 None
+2dfa2cfcb480e203 (0, 11, 24) 16 16 rational smooth point
+b5a769d2305d90b2 (0, 11, 24) 15 15 rational smooth point
+b906f027b146c7db (0, 11, 24) 14 14 rational smooth point
+5ca16e6e7313d616 (0, 11, 24) 12 12 coprime degrees of rational divisors
+63be8335827f2e13 (0, 11, 37) 14 14 coprime degrees of rational divisors
+308598e0c7f2dcb1 (0, 11, 38) 15 15 coprime degrees of rational divisors
+97c6b2d6060dfecd (0, 11, 40) 10 10 coprime degrees of rational divisors
+048b6a12bf888bb8 (0, 11, 40) 13 13 coprime degrees of rational divisors
+74b3c64b546eaed7 (0, 12, 24) 19 19 None
+03a445912c5e404d (0, 12, 30) 13 13 rational smooth point
+ceccab605ad6071d (0, 12, 38) 15 15 None
+93c785f9eba62314 (0, 12, 40) 19 19 None
+  ***   Warning: increasing stack size to 128000000.
+  ***   Warning: increasing stack size to 256000000.
+cc72c85e724112e6 (0, 13, 42) 16 16 rational smooth point
+fb0f5a836c40ce91 (0, 14, 34) 17 17 rational smooth point
+  ***   Warning: increasing stack size to 400003072.
+4f47e441703f8070 (0, 14, 34) 17 17 rational smooth point
+efb77d95283e33c9 (0, 14, 34) 17 17 None
+fc3b728851940d7a (0, 14, 38) 18 18 None
+Traceback (most recent call last):
+  File "<stdin>", line 3, in <module>
+  File "/refl/four_genus.py", line 126, in main
+    ans=get_genus(s);dest.write_text(json.dumps(ans));print(tag(s),fs[s],ans['low'],ans['high'],ans['abs_certificate'],flush=True)
+  File "/refl/four_genus.py", line 114, in get_genus
+    t=sum(z*T**j for j,z in q.items());label='deg '+str(n);delta=epart(c,t,order,dk)
+                                                                 ~~~~~^^^^^^^^^^^^^^
+  File "/refl/four_genus.py", line 77, in epart
+    gcd0=par.gcd(P,P.deriv(Z));deg=int(gcd0.poldegree())
+  File "cypari2/auto_instance.pxi", line 15722, in cypari2.pari_instance.Pari_auto.gcd
+  File "cypari2/handle_error.pyx", line 218, in cypari2.handle_error._pari_err_handle
+cypari2.handle_error.PariError: the PARI stack overflows (current size: 400003072; maximum size: 400003072)
+You can use pari.allocatemem() to change the stack size and try again
