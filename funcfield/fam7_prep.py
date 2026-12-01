@@ -19,7 +19,7 @@ for e in ents:
     # odd-order poles: factors of the denominator with odd multiplicity (over Q), and infinity
     for f, m in sp.factor_list(Dd.as_expr(), t)[1]:
         if m % 2 == 1 and sp.Poly(f, t).degree() > 0:
-            forcing.add(sp.Poly(f, t).monic().as_expr())
+            forcing.add(sp.Poly(f, t).primitive()[1].as_expr())
     if (N.degree() - Dd.degree()) % 2 == 1 and N.degree() > Dd.degree():
         inf_forcing = True
     deg = max(N.degree(), Dd.degree())

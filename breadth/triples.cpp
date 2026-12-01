@@ -45,7 +45,7 @@ int main(int argc, char** argv) {
         for (int v = 1; v * v <= H * q; ++v) {
             const int v2 = v * v, g = std::gcd(q, v2);
             if (v2 / g > H) continue;
-            const int m = H * p * g / q;
+            const int m = static_cast<int>(1LL * H * p * g / q);
             const int low = v2 > m ? isqrt(v2 - m - 1) + 1 : 0;
             const int high = isqrt(v2 + m);
             for (int u = low; u <= high; ++u) {
@@ -77,7 +77,9 @@ int main(int argc, char** argv) {
                 if (*b < *a) { ++b; continue; }
                 const int k = *a;
                 ++all;
-                if (i < neg[i]) {
+                // Up to negation, choose the positive sign of the last height-ordered value.
+                // If both signs of that value occur, the third entry breaks the tie.
+                if (i < neg[i] || (j == neg[i] && k < neg[k])) {
                     for (int l : {k, j, i}) out << values[l].n << '/' << values[l].d << ' ';
                     out << '\n';
                     ++classes;

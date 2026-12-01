@@ -1,0 +1,3 @@
+finite-field fibre 73 25 62 30 11 [61, 65, 29, 58, 10, 18, 68] rank 14
+signed_kernels=16384 rank_drop_p1=4 rank_drop_both=4 replay=4
+0 0 2

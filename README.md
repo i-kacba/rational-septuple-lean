@@ -28,12 +28,13 @@ direction. License: Apache-2.0.
 
 ## What is proved in Lean (selection)
 
-About 1,700 theorems/lemmas (`lean/Septuple`, `lean/Disproof`, `refl`, `honest`, `regconf`); no file contains
+About 1,900 theorems/lemmas (`lean/Septuple`, `lean/Disproof`, `refl`, `honest`, `regconf`, `funcfield`); no file contains
 `sorry` or `native_decide`. Every file was checked with `lean/check.sh` (which rejects `sorry` and any axiom other
 than `propext`, `Classical.choice`, `Quot.sound`) by its author, and the results cited below were re-checked
-independently; an aggregate `lean/All.lean` (83 modules, 3,807 theorem constants) passed a `collectAxioms` audit
-at an earlier snapshot. Files added after that snapshot (e.g. the later `Disproof/*` modules) were checked one by one.
-A full re-audit of the final tree is pending and will be noted here.
+independently. Final audit (1 Dec 2026): every `.lean` file in `lean/Septuple`, `lean/Disproof`, `refl`, `honest`
+and `regconf` re-checked with `lean/check.sh` — 161/161 `CHECK: OK` (`lean/audit_all.tsv`); the three
+`Disproof` modules finished after the audit started and the three `funcfield/*.lean` files were re-checked
+separately, also OK.
 
 - **Every septuple** (any rational Diophantine tuple where stated): at most one pair with `xy = -1`
   (`Septuple/ZeroPair`); a product of two pair-products is never `-1`, `2`, `1/2` (`Disproof/GlobalProducts`);
@@ -53,6 +54,14 @@ A full re-audit of the final tree is pending and will be noted here.
   configurations (`Disproof/Elliptic66Descent`); 7,892 five-mark configurations pruned by Lean lemmas
   (`regconf/five_mark_pruned.tsv`).
 
+- **Final round** (`lean/Disproof/ProgressionShapes`, `FunctionFieldAnchors`, `RealTranslation`,
+  `funcfield/*.lean`): each of the 21 five-element subsets of a septuple forces two distinct arithmetic progressions
+  taking square values at its positions (`pentad_two`, unconditional); with the González-Jiménez–Xarles
+  classification as an explicit hypothesis, 32,699 affine position classes are excluded and windows of length
+  10 / 15 / 23 hold at most 4 / 5 / 6 septuple entries (`short_windows`). Over `K(t)`: one constant entry forces
+  even degree of every moving entry, two constant entries force degree divisible by 4. The known `Q(i)` septuple
+  families do not descend to `Q`; an explicit sextuple over `Q(i)(t)` (Klein) is certified.
+
 ## Computational (not formalized)
 
 Searches (all negative): 15 double-Piezas curves and 36 mirror configurations to projection height `10^6`;
@@ -60,7 +69,12 @@ Searches (all negative): 15 double-Piezas curves and 36 mirror configurations to
 rank-0 quotients, Prym/Chabauty, norm forms; the rest sieved to `H ≤ 10^6`); RegularSeven sieve over
 `4.6·10^14` parameter pairs; five-mark census (23,372 C=0 orbits) with modular triage and exact solving of the
 shortlist. About 60 tuples satisfying all 21 conditions were found — all degenerate (a zero entry or repeated
-values). Rank/genus/Chabauty inputs come from PARI/GP, Singular and python-flint and are labelled as such.
+values). Later rounds: the three most populated two-dimensional near-septuple types (26/47/52) lie on surfaces of
+general type, closing curves of genus 113–273 (`refl/REPORT.md`); pricing of all 54 near-septuple types gives no
+non-negative septuple exponent (`regconf/REPORT.md` §14); function-field searches over `F_p(t)` found no septuple
+family of low degree (`funcfield/REPORT.md`); a 2-descent census of 76,857 sextuples (`sextext/REPORT.md`) found
+no new rank-1 case for Chabauty and suggests an unproved pattern: minimal 2-Selmer bound = 1 + [not regular] +
+number of rational extensions. Rank/genus/Chabauty inputs come from PARI/GP, Singular and python-flint and are labelled as such.
 
 ## Reproducing
 

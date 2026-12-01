@@ -176,6 +176,10 @@ Read those two files first. Do not repeat what is already done there without a n
    sextuple via genus-2 / elliptic quotients and Chabauty), numfield/ (septuples over number fields — e.g. the
    explicit algebraic solutions of regconf's zero-dimensional C=0 systems — and their Galois structure/descent).
 
+22. WIND-DOWN (owner's decision, Dec 1 ~11:30 UTC): current agents finish their assignments; no new work. Findings
+   go to the public repo https://github.com/i-kacba/rational-septuple-lean (export dir ../export/rational-septuple-lean)
+   plus a new lefttosolve note; then the lease is released. Final map note posted as #884841.
+
 ## Formalization policy (from 15:30 UTC, owner's decision)
 Written arguments have already failed once (fact 4). From now on:
 - Every construction/reduction we rely on (a set of hypotheses that implies a septuple or a sub-tuple, an

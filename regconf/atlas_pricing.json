@@ -1,0 +1,15812 @@
+[
+ {
+  "D": 2,
+  "ambient": 6,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": true,
+  "steps": [],
+  "defining_degrees": [
+   0,
+   12,
+   16,
+   16,
+   16
+  ],
+  "independent_marks": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "coord_degrees": [
+   [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "height_degree": 4,
+  "residual_basis": [],
+  "residual_degrees": [],
+  "delta_res": 0,
+  "closing_degree": [
+   0,
+   0,
+   0,
+   0,
+   2,
+   2,
+   0
+  ],
+  "closing_affine_degree": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0
+  ],
+  "delta_close": 4,
+  "delta_res_affine": 0,
+  "delta_close_affine": 2,
+  "alpha_near": 4,
+  "alpha_sept": 2,
+  "equality_near": -48,
+  "equality_sept": -50,
+  "conic": {
+   "D": 2,
+   "ambient": 6,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [
+    "f",
+    "g"
+   ],
+   "regular_seed": true,
+   "steps": [],
+   "defining_degrees": [
+    0,
+    34,
+    32,
+    32,
+    36
+   ],
+   "independent_marks": [
+    0,
+    2,
+    3,
+    1,
+    4
+   ],
+   "coord_degrees": [
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     0,
+     0,
+     4,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     0,
+     0,
+     0,
+     4,
+     0
+    ]
+   ],
+   "height_degree": 12,
+   "residual_basis": [],
+   "residual_degrees": [],
+   "delta_res": 0,
+   "closing_degree": [
+    8,
+    8,
+    0,
+    0,
+    4,
+    4,
+    0
+   ],
+   "closing_affine_degree": [
+    8,
+    8,
+    0,
+    0,
+    4,
+    4,
+    0
+   ],
+   "delta_close": 24,
+   "delta_res_affine": 0,
+   "delta_close_affine": 24,
+   "alpha_near": 4,
+   "alpha_sept": -8,
+   "equality_near": -122,
+   "equality_sept": -134
+  },
+  "type": 3,
+  "members": 1,
+  "C_atlas": 0,
+  "marks": [
+   "abc",
+   "abdf",
+   "abcef,abcdg,acdeg",
+   ""
+  ],
+  "bank_members": 1,
+  "nominal_D": 2,
+  "rank_defect": 0,
+  "flat_near": 4,
+  "flat_sept": 2,
+  "flat_square_denom_sept": 3,
+  "calibrated_mass": 0.0019448187380186443,
+  "pricing_flag": true,
+  "failed_charts": []
+ },
+ {
+  "D": 2,
+  "ambient": 6,
+  "rational_chart": false,
+  "seed": "abf",
+  "anchored": [],
+  "regular_seed": true,
+  "steps": [],
+  "defining_degrees": [
+   0,
+   12,
+   20,
+   14,
+   14
+  ],
+  "independent_marks": [
+   0,
+   1,
+   3,
+   4,
+   2
+  ],
+  "coord_degrees": [
+   [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "height_degree": 4,
+  "residual_basis": [],
+  "residual_degrees": [],
+  "delta_res": 0,
+  "closing_degree": [
+   4,
+   2,
+   0,
+   0,
+   0,
+   2,
+   0
+  ],
+  "closing_affine_degree": [
+   3,
+   2,
+   0,
+   0,
+   0,
+   1,
+   0
+  ],
+  "delta_close": 8,
+  "delta_res_affine": 0,
+  "delta_close_affine": 6,
+  "alpha_near": 4,
+  "alpha_sept": 0,
+  "equality_near": -48,
+  "equality_sept": -52,
+  "conic": {
+   "D": 2,
+   "ambient": 6,
+   "rational_chart": false,
+   "seed": "abf",
+   "anchored": [
+    "g"
+   ],
+   "regular_seed": true,
+   "steps": [],
+   "defining_degrees": [
+    0,
+    12,
+    20,
+    36,
+    36
+   ],
+   "independent_marks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "coord_degrees": [
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     0,
+     0,
+     0,
+     4,
+     0
+    ]
+   ],
+   "height_degree": 12,
+   "residual_basis": [],
+   "residual_degrees": [],
+   "delta_res": 0,
+   "closing_degree": [
+    4,
+    4,
+    0,
+    0,
+    0,
+    4,
+    0
+   ],
+   "closing_affine_degree": [
+    4,
+    4,
+    0,
+    0,
+    0,
+    4,
+    0
+   ],
+   "delta_close": 12,
+   "delta_res_affine": 0,
+   "delta_close_affine": 12,
+   "alpha_near": 4,
+   "alpha_sept": -2,
+   "equality_near": -92,
+   "equality_sept": -98
+  },
+  "type": 8,
+  "members": 1,
+  "C_atlas": 0,
+  "marks": [
+   "abf",
+   "acdf",
+   "bcdef,abcdg,abceg",
+   ""
+  ],
+  "bank_members": 1,
+  "nominal_D": 2,
+  "rank_defect": 0,
+  "flat_near": 4,
+  "flat_sept": 2,
+  "flat_square_denom_sept": 3,
+  "calibrated_mass": 0.0008171452813311352,
+  "pricing_flag": true,
+  "failed_charts": []
+ },
+ {
+  "D": 2,
+  "ambient": 6,
+  "rational_chart": false,
+  "seed": "abf",
+  "anchored": [],
+  "regular_seed": true,
+  "steps": [],
+  "defining_degrees": [
+   0,
+   14,
+   8,
+   14,
+   22
+  ],
+  "independent_marks": [
+   0,
+   2,
+   1,
+   3,
+   4
+  ],
+  "coord_degrees": [
+   [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "height_degree": 4,
+  "residual_basis": [],
+  "residual_degrees": [],
+  "delta_res": 0,
+  "closing_degree": [
+   4,
+   2,
+   0,
+   0,
+   0,
+   2,
+   0
+  ],
+  "closing_affine_degree": [
+   3,
+   2,
+   0,
+   0,
+   0,
+   1,
+   0
+  ],
+  "delta_close": 8,
+  "delta_res_affine": 0,
+  "delta_close_affine": 6,
+  "alpha_near": 4,
+  "alpha_sept": 0,
+  "equality_near": -46,
+  "equality_sept": -50,
+  "conic": {
+   "D": 2,
+   "ambient": 6,
+   "rational_chart": false,
+   "seed": "abf",
+   "anchored": [
+    "g"
+   ],
+   "regular_seed": true,
+   "steps": [],
+   "defining_degrees": [
+    0,
+    14,
+    30,
+    36,
+    22
+   ],
+   "independent_marks": [
+    0,
+    1,
+    4,
+    2,
+    3
+   ],
+   "coord_degrees": [
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     0,
+     0,
+     0,
+     4,
+     0
+    ]
+   ],
+   "height_degree": 12,
+   "residual_basis": [],
+   "residual_degrees": [],
+   "delta_res": 0,
+   "closing_degree": [
+    4,
+    4,
+    0,
+    0,
+    0,
+    4,
+    0
+   ],
+   "closing_affine_degree": [
+    4,
+    4,
+    0,
+    0,
+    0,
+    4,
+    0
+   ],
+   "delta_close": 12,
+   "delta_res_affine": 0,
+   "delta_close_affine": 12,
+   "alpha_near": 4,
+   "alpha_sept": -2,
+   "equality_near": -90,
+   "equality_sept": -96
+  },
+  "type": 11,
+  "members": 1,
+  "C_atlas": 0,
+  "marks": [
+   "abf",
+   "cdef,acdg",
+   "abceg",
+   "abcdef"
+  ],
+  "bank_members": 1,
+  "nominal_D": 2,
+  "rank_defect": 0,
+  "flat_near": 4,
+  "flat_sept": 2,
+  "flat_square_denom_sept": 3,
+  "calibrated_mass": 0,
+  "pricing_flag": true,
+  "failed_charts": []
+ },
+ {
+  "D": 2,
+  "ambient": 6,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": true,
+  "steps": [],
+  "defining_degrees": [
+   0,
+   12,
+   12,
+   16,
+   20
+  ],
+  "independent_marks": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "coord_degrees": [
+   [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "height_degree": 4,
+  "residual_basis": [
+   "ad"
+  ],
+  "residual_degrees": [
+   [
+    2,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  "delta_res": 4,
+  "closing_degree": [
+   0,
+   0,
+   0,
+   0,
+   2,
+   2,
+   0
+  ],
+  "closing_affine_degree": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0
+  ],
+  "delta_close": 4,
+  "delta_res_affine": 2,
+  "delta_close_affine": 2,
+  "alpha_near": 2,
+  "alpha_sept": 0,
+  "equality_near": -50,
+  "equality_sept": -52,
+  "conic": {
+   "D": 2,
+   "ambient": 6,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [
+    "f",
+    "g"
+   ],
+   "regular_seed": true,
+   "steps": [],
+   "defining_degrees": [
+    0,
+    34,
+    33,
+    36,
+    36
+   ],
+   "independent_marks": [
+    0,
+    2,
+    1,
+    3,
+    4
+   ],
+   "coord_degrees": [
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     0,
+     0,
+     4,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     0,
+     0,
+     0,
+     4,
+     0
+    ]
+   ],
+   "height_degree": 12,
+   "residual_basis": [],
+   "residual_degrees": [],
+   "delta_res": 0,
+   "closing_degree": [
+    8,
+    8,
+    0,
+    0,
+    4,
+    4,
+    0
+   ],
+   "closing_affine_degree": [
+    8,
+    8,
+    0,
+    0,
+    4,
+    4,
+    0
+   ],
+   "delta_close": 24,
+   "delta_res_affine": 0,
+   "delta_close_affine": 24,
+   "alpha_near": 4,
+   "alpha_sept": -8,
+   "equality_near": -127,
+   "equality_sept": -139
+  },
+  "type": 2,
+  "members": 1,
+  "C_atlas": 1,
+  "marks": [
+   "abc",
+   "abdf,acdg",
+   "acdef,bcdeg",
+   ""
+  ],
+  "bank_members": 1,
+  "nominal_D": 2,
+  "rank_defect": 0,
+  "flat_near": 2,
+  "flat_sept": 0,
+  "flat_square_denom_sept": 1,
+  "calibrated_mass": 0,
+  "pricing_flag": true,
+  "failed_charts": []
+ },
+ {
+  "D": 2,
+  "ambient": 6,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": true,
+  "steps": [],
+  "defining_degrees": [
+   0,
+   12,
+   16,
+   16,
+   20
+  ],
+  "independent_marks": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "coord_degrees": [
+   [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "height_degree": 4,
+  "residual_basis": [
+   "ad"
+  ],
+  "residual_degrees": [
+   [
+    2,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  "delta_res": 4,
+  "closing_degree": [
+   0,
+   0,
+   0,
+   0,
+   2,
+   2,
+   0
+  ],
+  "closing_affine_degree": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0
+  ],
+  "delta_close": 4,
+  "delta_res_affine": 2,
+  "delta_close_affine": 2,
+  "alpha_near": 2,
+  "alpha_sept": 0,
+  "equality_near": -54,
+  "equality_sept": -56,
+  "conic": {
+   "D": 2,
+   "ambient": 6,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [
+    "f",
+    "g"
+   ],
+   "regular_seed": true,
+   "steps": [],
+   "defining_degrees": [
+    0,
+    34,
+    36,
+    32,
+    36
+   ],
+   "independent_marks": [
+    0,
+    3,
+    1,
+    2,
+    4
+   ],
+   "coord_degrees": [
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     0,
+     0,
+     4,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     0,
+     0,
+     0,
+     4,
+     0
+    ]
+   ],
+   "height_degree": 12,
+   "residual_basis": [],
+   "residual_degrees": [],
+   "delta_res": 0,
+   "closing_degree": [
+    8,
+    8,
+    0,
+    0,
+    4,
+    4,
+    0
+   ],
+   "closing_affine_degree": [
+    8,
+    8,
+    0,
+    0,
+    4,
+    4,
+    0
+   ],
+   "delta_close": 24,
+   "delta_res_affine": 0,
+   "delta_close_affine": 24,
+   "alpha_near": 4,
+   "alpha_sept": -8,
+   "equality_near": -126,
+   "equality_sept": -138
+  },
+  "type": 5,
+  "members": 1,
+  "C_atlas": 1,
+  "marks": [
+   "abc",
+   "abdf",
+   "acdef,abcdg,bcdeg",
+   ""
+  ],
+  "bank_members": 1,
+  "nominal_D": 2,
+  "rank_defect": 0,
+  "flat_near": 2,
+  "flat_sept": 0,
+  "flat_square_denom_sept": 1,
+  "calibrated_mass": 0,
+  "pricing_flag": true,
+  "failed_charts": []
+ },
+ {
+  "D": 3,
+  "ambient": 6,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": false,
+  "steps": [
+   [
+    "abcf",
+    "f"
+   ]
+  ],
+  "defining_degrees": [
+   0,
+   40,
+   40,
+   30
+  ],
+  "independent_marks": [
+   0,
+   3,
+   1,
+   2
+  ],
+  "coord_degrees": [
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "height_degree": 9,
+  "residual_basis": [],
+  "residual_degrees": [],
+  "delta_res": 0,
+  "closing_degree": [
+   4,
+   4,
+   4,
+   0,
+   0,
+   2,
+   0
+  ],
+  "closing_affine_degree": [
+   4,
+   4,
+   4,
+   0,
+   0,
+   1,
+   0
+  ],
+  "delta_close": 14,
+  "delta_res_affine": 0,
+  "delta_close_affine": 13,
+  "alpha_near": 6,
+  "alpha_sept": -1,
+  "equality_near": -98,
+  "equality_sept": -105,
+  "conic": {
+   "D": 3,
+   "ambient": 6,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [
+    "g"
+   ],
+   "regular_seed": false,
+   "steps": [
+    [
+     "abcf",
+     "f"
+    ]
+   ],
+   "defining_degrees": [
+    0,
+    40,
+    58,
+    48
+   ],
+   "independent_marks": [
+    0,
+    1,
+    3,
+    2
+   ],
+   "coord_degrees": [
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     0,
+     4,
+     0
+    ]
+   ],
+   "height_degree": 16,
+   "residual_basis": [],
+   "residual_degrees": [],
+   "delta_res": 0,
+   "closing_degree": [
+    6,
+    6,
+    6,
+    0,
+    0,
+    4,
+    0
+   ],
+   "closing_affine_degree": [
+    6,
+    6,
+    6,
+    0,
+    0,
+    4,
+    0
+   ],
+   "delta_close": 22,
+   "delta_res_affine": 0,
+   "delta_close_affine": 22,
+   "alpha_near": 6,
+   "alpha_sept": -5,
+   "equality_near": -134,
+   "equality_sept": -145
+  },
+  "type": 47,
+  "members": 9,
+  "C_atlas": 2,
+  "marks": [
+   "",
+   "abcf",
+   "abdef,abcdg,acdeg",
+   ""
+  ],
+  "bank_members": 9,
+  "nominal_D": 3,
+  "rank_defect": 0,
+  "flat_near": 2,
+  "flat_sept": 0,
+  "flat_square_denom_sept": 1,
+  "calibrated_mass": 0.001215532383701088,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 3,
+  "ambient": 6,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": false,
+  "steps": [
+   [
+    "abcf",
+    "f"
+   ]
+  ],
+  "defining_degrees": [
+   0,
+   16,
+   40,
+   30
+  ],
+  "independent_marks": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "coord_degrees": [
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "height_degree": 9,
+  "residual_basis": [],
+  "residual_degrees": [],
+  "delta_res": 0,
+  "closing_degree": [
+   4,
+   4,
+   4,
+   0,
+   0,
+   2,
+   0
+  ],
+  "closing_affine_degree": [
+   4,
+   4,
+   4,
+   0,
+   0,
+   1,
+   0
+  ],
+  "delta_close": 14,
+  "delta_res_affine": 0,
+  "delta_close_affine": 13,
+  "alpha_near": 6,
+  "alpha_sept": -1,
+  "equality_near": -74,
+  "equality_sept": -81,
+  "conic": {
+   "D": 3,
+   "ambient": 6,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [
+    "g"
+   ],
+   "regular_seed": false,
+   "steps": [
+    [
+     "abcf",
+     "f"
+    ]
+   ],
+   "defining_degrees": [
+    0,
+    46,
+    40,
+    48
+   ],
+   "independent_marks": [
+    0,
+    2,
+    1,
+    3
+   ],
+   "coord_degrees": [
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     0,
+     4,
+     0
+    ]
+   ],
+   "height_degree": 16,
+   "residual_basis": [],
+   "residual_degrees": [],
+   "delta_res": 0,
+   "closing_degree": [
+    6,
+    6,
+    6,
+    0,
+    0,
+    4,
+    0
+   ],
+   "closing_affine_degree": [
+    6,
+    6,
+    6,
+    0,
+    0,
+    4,
+    0
+   ],
+   "delta_close": 22,
+   "delta_res_affine": 0,
+   "delta_close_affine": 22,
+   "alpha_near": 6,
+   "alpha_sept": -5,
+   "equality_near": -122,
+   "equality_sept": -133
+  },
+  "type": 40,
+  "members": 4,
+  "C_atlas": 2,
+  "marks": [
+   "",
+   "abcf,abdg",
+   "abdef,acdeg",
+   ""
+  ],
+  "bank_members": 4,
+  "nominal_D": 3,
+  "rank_defect": 0,
+  "flat_near": 2,
+  "flat_sept": 0,
+  "flat_square_denom_sept": 1,
+  "calibrated_mass": 0.0010389294270742623,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 3,
+  "ambient": 6,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": false,
+  "steps": [
+   [
+    "abcf",
+    "f"
+   ]
+  ],
+  "defining_degrees": [
+   0,
+   16,
+   40,
+   30
+  ],
+  "independent_marks": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "coord_degrees": [
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "height_degree": 9,
+  "residual_basis": [],
+  "residual_degrees": [],
+  "delta_res": 0,
+  "closing_degree": [
+   4,
+   4,
+   4,
+   0,
+   0,
+   2,
+   0
+  ],
+  "closing_affine_degree": [
+   4,
+   4,
+   4,
+   0,
+   0,
+   1,
+   0
+  ],
+  "delta_close": 14,
+  "delta_res_affine": 0,
+  "delta_close_affine": 13,
+  "alpha_near": 6,
+  "alpha_sept": -1,
+  "equality_near": -74,
+  "equality_sept": -81,
+  "conic": {
+   "D": 3,
+   "ambient": 6,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [
+    "g"
+   ],
+   "regular_seed": false,
+   "steps": [
+    [
+     "abcf",
+     "f"
+    ]
+   ],
+   "defining_degrees": [
+    0,
+    46,
+    40,
+    48
+   ],
+   "independent_marks": [
+    0,
+    2,
+    1,
+    3
+   ],
+   "coord_degrees": [
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     0,
+     4,
+     0
+    ]
+   ],
+   "height_degree": 16,
+   "residual_basis": [],
+   "residual_degrees": [],
+   "delta_res": 0,
+   "closing_degree": [
+    6,
+    6,
+    6,
+    0,
+    0,
+    4,
+    0
+   ],
+   "closing_affine_degree": [
+    6,
+    6,
+    6,
+    0,
+    0,
+    4,
+    0
+   ],
+   "delta_close": 22,
+   "delta_res_affine": 0,
+   "delta_close_affine": 22,
+   "alpha_near": 6,
+   "alpha_sept": -5,
+   "equality_near": -122,
+   "equality_sept": -133
+  },
+  "type": 41,
+  "members": 2,
+  "C_atlas": 2,
+  "marks": [
+   "",
+   "abcf,abdg",
+   "acdef,bcdeg",
+   ""
+  ],
+  "bank_members": 2,
+  "nominal_D": 3,
+  "rank_defect": 0,
+  "flat_near": 2,
+  "flat_sept": 0,
+  "flat_square_denom_sept": 1,
+  "calibrated_mass": 7.016687832267434e-05,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 2,
+  "ambient": 4,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": false,
+  "steps": [
+   [
+    "abcf",
+    "f"
+   ],
+   [
+    "abdf",
+    "d"
+   ],
+   [
+    "abcg",
+    "g"
+   ]
+  ],
+  "defining_degrees": [
+   0,
+   0,
+   0,
+   74,
+   74
+  ],
+  "independent_marks": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "coord_degrees": [
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    6,
+    6,
+    6,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  "height_degree": 18,
+  "residual_basis": [],
+  "residual_degrees": [],
+  "delta_res": 0,
+  "closing_degree": [
+   4,
+   4,
+   4,
+   0,
+   0,
+   0,
+   0
+  ],
+  "closing_affine_degree": [
+   4,
+   4,
+   4,
+   0,
+   0,
+   0,
+   0
+  ],
+  "delta_close": 12,
+  "delta_res_affine": 0,
+  "delta_close_affine": 12,
+  "alpha_near": 4,
+  "alpha_sept": -2,
+  "equality_near": -140,
+  "equality_sept": -146,
+  "conic": {
+   "D": 2,
+   "ambient": 4,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [],
+   "regular_seed": false,
+   "steps": [
+    [
+     "abcf",
+     "f"
+    ],
+    [
+     "abdf",
+     "d"
+    ],
+    [
+     "abcg",
+     "g"
+    ]
+   ],
+   "defining_degrees": [
+    0,
+    0,
+    0,
+    74,
+    74
+   ],
+   "independent_marks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "coord_degrees": [
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     6,
+     6,
+     6,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "height_degree": 18,
+   "residual_basis": [],
+   "residual_degrees": [],
+   "delta_res": 0,
+   "closing_degree": [
+    4,
+    4,
+    4,
+    0,
+    0,
+    0,
+    0
+   ],
+   "closing_affine_degree": [
+    4,
+    4,
+    4,
+    0,
+    0,
+    0,
+    0
+   ],
+   "delta_close": 12,
+   "delta_res_affine": 0,
+   "delta_close_affine": 12,
+   "alpha_near": 4,
+   "alpha_sept": -2,
+   "equality_near": -140,
+   "equality_sept": -146
+  },
+  "type": 27,
+  "members": 1,
+  "C_atlas": 1,
+  "marks": [
+   "",
+   "abcf,abdf,abcg",
+   "acdef,abdeg",
+   ""
+  ],
+  "bank_members": 1,
+  "nominal_D": 2,
+  "rank_defect": 0,
+  "flat_near": 2,
+  "flat_sept": 0,
+  "flat_square_denom_sept": 1,
+  "calibrated_mass": 0.0001982079138254057,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 2,
+  "ambient": 6,
+  "rational_chart": false,
+  "seed": "abf",
+  "anchored": [],
+  "regular_seed": true,
+  "steps": [],
+  "defining_degrees": [
+   0,
+   12,
+   16,
+   16,
+   10
+  ],
+  "independent_marks": [
+   0,
+   4,
+   1,
+   2,
+   3
+  ],
+  "coord_degrees": [
+   [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "height_degree": 4,
+  "residual_basis": [
+   "ac"
+  ],
+  "residual_degrees": [
+   [
+    2,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  "delta_res": 4,
+  "closing_degree": [
+   4,
+   2,
+   0,
+   0,
+   0,
+   2,
+   0
+  ],
+  "closing_affine_degree": [
+   3,
+   2,
+   0,
+   0,
+   0,
+   1,
+   0
+  ],
+  "delta_close": 8,
+  "delta_res_affine": 2,
+  "delta_close_affine": 6,
+  "alpha_near": 2,
+  "alpha_sept": -2,
+  "equality_near": -44,
+  "equality_sept": -48,
+  "conic": {
+   "D": 2,
+   "ambient": 6,
+   "rational_chart": false,
+   "seed": "abf",
+   "anchored": [
+    "g"
+   ],
+   "regular_seed": true,
+   "steps": [],
+   "defining_degrees": [
+    0,
+    34,
+    16,
+    16,
+    32
+   ],
+   "independent_marks": [
+    0,
+    2,
+    3,
+    4,
+    1
+   ],
+   "coord_degrees": [
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     0,
+     0,
+     0,
+     4,
+     0
+    ]
+   ],
+   "height_degree": 12,
+   "residual_basis": [],
+   "residual_degrees": [],
+   "delta_res": 0,
+   "closing_degree": [
+    4,
+    4,
+    0,
+    0,
+    0,
+    4,
+    0
+   ],
+   "closing_affine_degree": [
+    4,
+    4,
+    0,
+    0,
+    0,
+    4,
+    0
+   ],
+   "delta_close": 12,
+   "delta_res_affine": 0,
+   "delta_close_affine": 12,
+   "alpha_near": 4,
+   "alpha_sept": -2,
+   "equality_near": -86,
+   "equality_sept": -92
+  },
+  "type": 7,
+  "members": 1,
+  "C_atlas": 1,
+  "marks": [
+   "abf",
+   "abcg",
+   "abcdf,abdef,acdeg",
+   ""
+  ],
+  "bank_members": 1,
+  "nominal_D": 2,
+  "rank_defect": 0,
+  "flat_near": 2,
+  "flat_sept": 0,
+  "flat_square_denom_sept": 1,
+  "calibrated_mass": 0.0008884353752408623,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 2,
+  "ambient": 5,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": false,
+  "steps": [
+   [
+    "abcf",
+    "f"
+   ],
+   [
+    "abdf",
+    "d"
+   ]
+  ],
+  "defining_degrees": [
+   0,
+   0,
+   40,
+   64,
+   92
+  ],
+  "independent_marks": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "coord_degrees": [
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    6,
+    6,
+    6,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  ],
+  "height_degree": 18,
+  "residual_basis": [],
+  "residual_degrees": [],
+  "delta_res": 0,
+  "closing_degree": [
+   4,
+   4,
+   4,
+   0,
+   2,
+   0,
+   0
+  ],
+  "closing_affine_degree": [
+   4,
+   4,
+   4,
+   0,
+   1,
+   0,
+   0
+  ],
+  "delta_close": 14,
+  "delta_res_affine": 0,
+  "delta_close_affine": 13,
+  "alpha_near": 4,
+  "alpha_sept": -3,
+  "equality_near": -186,
+  "equality_sept": -193,
+  "conic": {
+   "D": 2,
+   "ambient": 5,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [
+    "g"
+   ],
+   "regular_seed": false,
+   "steps": [
+    [
+     "abcf",
+     "f"
+    ],
+    [
+     "abdf",
+     "d"
+    ]
+   ],
+   "defining_degrees": [
+    0,
+    0,
+    58,
+    82,
+    92
+   ],
+   "independent_marks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "coord_degrees": [
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     6,
+     6,
+     6,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     4,
+     0,
+     0
+    ]
+   ],
+   "height_degree": 18,
+   "residual_basis": [],
+   "residual_degrees": [],
+   "delta_res": 0,
+   "closing_degree": [
+    6,
+    6,
+    6,
+    0,
+    4,
+    0,
+    0
+   ],
+   "closing_affine_degree": [
+    6,
+    6,
+    6,
+    0,
+    4,
+    0,
+    0
+   ],
+   "delta_close": 22,
+   "delta_res_affine": 0,
+   "delta_close_affine": 22,
+   "alpha_near": 4,
+   "alpha_sept": -7,
+   "equality_near": -222,
+   "equality_sept": -233
+  },
+  "type": 37,
+  "members": 1,
+  "C_atlas": 1,
+  "marks": [
+   "",
+   "abcf,abdf",
+   "abceg,acdeg",
+   "abcdef"
+  ],
+  "bank_members": 1,
+  "nominal_D": 2,
+  "rank_defect": 0,
+  "flat_near": 2,
+  "flat_sept": 0,
+  "flat_square_denom_sept": 1,
+  "calibrated_mass": 0.005577231829802914,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 2,
+  "ambient": 5,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": false,
+  "steps": [
+   [
+    "abcf",
+    "f"
+   ],
+   [
+    "abdf",
+    "d"
+   ]
+  ],
+  "defining_degrees": [
+   0,
+   0,
+   16,
+   74,
+   74
+  ],
+  "independent_marks": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "coord_degrees": [
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    6,
+    6,
+    6,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  ],
+  "height_degree": 18,
+  "residual_basis": [],
+  "residual_degrees": [],
+  "delta_res": 0,
+  "closing_degree": [
+   4,
+   4,
+   4,
+   0,
+   2,
+   0,
+   0
+  ],
+  "closing_affine_degree": [
+   4,
+   4,
+   4,
+   0,
+   1,
+   0,
+   0
+  ],
+  "delta_close": 14,
+  "delta_res_affine": 0,
+  "delta_close_affine": 13,
+  "alpha_near": 4,
+  "alpha_sept": -3,
+  "equality_near": -154,
+  "equality_sept": -161,
+  "conic": {
+   "D": 2,
+   "ambient": 5,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [
+    "g"
+   ],
+   "regular_seed": false,
+   "steps": [
+    [
+     "abcf",
+     "f"
+    ],
+    [
+     "abdf",
+     "d"
+    ]
+   ],
+   "defining_degrees": [
+    0,
+    0,
+    46,
+    74,
+    92
+   ],
+   "independent_marks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "coord_degrees": [
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     6,
+     6,
+     6,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     4,
+     0,
+     0
+    ]
+   ],
+   "height_degree": 18,
+   "residual_basis": [],
+   "residual_degrees": [],
+   "delta_res": 0,
+   "closing_degree": [
+    6,
+    6,
+    6,
+    0,
+    4,
+    0,
+    0
+   ],
+   "closing_affine_degree": [
+    6,
+    6,
+    6,
+    0,
+    4,
+    0,
+    0
+   ],
+   "delta_close": 22,
+   "delta_res_affine": 0,
+   "delta_close_affine": 22,
+   "alpha_near": 4,
+   "alpha_sept": -7,
+   "equality_near": -202,
+   "equality_sept": -213
+  },
+  "type": 34,
+  "members": 2,
+  "C_atlas": 0,
+  "marks": [
+   "",
+   "abcf,abdf,aceg",
+   "bcdef,abcdg",
+   ""
+  ],
+  "bank_members": 2,
+  "nominal_D": 2,
+  "rank_defect": 0,
+  "flat_near": 4,
+  "flat_sept": 2,
+  "flat_square_denom_sept": 3,
+  "calibrated_mass": 0.004279305776980877,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 2,
+  "ambient": 5,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": false,
+  "steps": [
+   [
+    "abcf",
+    "f"
+   ],
+   [
+    "abdf",
+    "d"
+   ]
+  ],
+  "defining_degrees": [
+   0,
+   0,
+   16,
+   74,
+   64
+  ],
+  "independent_marks": [
+   0,
+   1,
+   2,
+   4,
+   3
+  ],
+  "coord_degrees": [
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    6,
+    6,
+    6,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  ],
+  "height_degree": 18,
+  "residual_basis": [],
+  "residual_degrees": [],
+  "delta_res": 0,
+  "closing_degree": [
+   4,
+   4,
+   4,
+   0,
+   2,
+   0,
+   0
+  ],
+  "closing_affine_degree": [
+   4,
+   4,
+   4,
+   0,
+   1,
+   0,
+   0
+  ],
+  "delta_close": 14,
+  "delta_res_affine": 0,
+  "delta_close_affine": 13,
+  "alpha_near": 4,
+  "alpha_sept": -3,
+  "equality_near": -144,
+  "equality_sept": -151,
+  "conic": {
+   "D": 2,
+   "ambient": 5,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [
+    "g"
+   ],
+   "regular_seed": false,
+   "steps": [
+    [
+     "abcf",
+     "f"
+    ],
+    [
+     "abdf",
+     "d"
+    ]
+   ],
+   "defining_degrees": [
+    0,
+    0,
+    46,
+    74,
+    82
+   ],
+   "independent_marks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "coord_degrees": [
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     6,
+     6,
+     6,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     4,
+     0,
+     0
+    ]
+   ],
+   "height_degree": 18,
+   "residual_basis": [],
+   "residual_degrees": [],
+   "delta_res": 0,
+   "closing_degree": [
+    6,
+    6,
+    6,
+    0,
+    4,
+    0,
+    0
+   ],
+   "closing_affine_degree": [
+    6,
+    6,
+    6,
+    0,
+    4,
+    0,
+    0
+   ],
+   "delta_close": 22,
+   "delta_res_affine": 0,
+   "delta_close_affine": 22,
+   "alpha_near": 4,
+   "alpha_sept": -7,
+   "equality_near": -192,
+   "equality_sept": -203
+  },
+  "type": 33,
+  "members": 1,
+  "C_atlas": 0,
+  "marks": [
+   "",
+   "abcf,abdf,aceg",
+   "acdef,bcdeg",
+   ""
+  ],
+  "bank_members": 1,
+  "nominal_D": 2,
+  "rank_defect": 0,
+  "flat_near": 4,
+  "flat_sept": 2,
+  "flat_square_denom_sept": 3,
+  "calibrated_mass": 0.0008746953343521386,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 2,
+  "ambient": 5,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": false,
+  "steps": [
+   [
+    "abcf",
+    "f"
+   ],
+   [
+    "abdf",
+    "d"
+   ]
+  ],
+  "defining_degrees": [
+   0,
+   0,
+   41,
+   40,
+   92
+  ],
+  "independent_marks": [
+   0,
+   1,
+   3,
+   2,
+   4
+  ],
+  "coord_degrees": [
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    6,
+    6,
+    6,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  ],
+  "height_degree": 18,
+  "residual_basis": [],
+  "residual_degrees": [],
+  "delta_res": 0,
+  "closing_degree": [
+   4,
+   4,
+   4,
+   0,
+   2,
+   0,
+   0
+  ],
+  "closing_affine_degree": [
+   4,
+   4,
+   4,
+   0,
+   1,
+   0,
+   0
+  ],
+  "delta_close": 14,
+  "delta_res_affine": 0,
+  "delta_close_affine": 13,
+  "alpha_near": 4,
+  "alpha_sept": -3,
+  "equality_near": -163,
+  "equality_sept": -170,
+  "conic": {
+   "D": 2,
+   "ambient": 5,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [
+    "g"
+   ],
+   "regular_seed": false,
+   "steps": [
+    [
+     "abcf",
+     "f"
+    ],
+    [
+     "abdf",
+     "d"
+    ]
+   ],
+   "defining_degrees": [
+    0,
+    0,
+    68,
+    58,
+    92
+   ],
+   "independent_marks": [
+    0,
+    1,
+    3,
+    2,
+    4
+   ],
+   "coord_degrees": [
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     6,
+     6,
+     6,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     4,
+     0,
+     0
+    ]
+   ],
+   "height_degree": 18,
+   "residual_basis": [],
+   "residual_degrees": [],
+   "delta_res": 0,
+   "closing_degree": [
+    6,
+    6,
+    6,
+    0,
+    4,
+    0,
+    0
+   ],
+   "closing_affine_degree": [
+    6,
+    6,
+    6,
+    0,
+    4,
+    0,
+    0
+   ],
+   "delta_close": 22,
+   "delta_res_affine": 0,
+   "delta_close_affine": 22,
+   "alpha_near": 4,
+   "alpha_sept": -7,
+   "equality_near": -208,
+   "equality_sept": -219
+  },
+  "type": 29,
+  "members": 4,
+  "C_atlas": 1,
+  "marks": [
+   "",
+   "abcf,abdf,acdg",
+   "abceg",
+   "abcdef"
+  ],
+  "bank_members": 2,
+  "nominal_D": 2,
+  "rank_defect": 0,
+  "flat_near": 2,
+  "flat_sept": 0,
+  "flat_square_denom_sept": 1,
+  "calibrated_mass": 0.000638219967344252,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 2,
+  "ambient": 5,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": false,
+  "steps": [
+   [
+    "abcf",
+    "f"
+   ],
+   [
+    "abdf",
+    "d"
+   ]
+  ],
+  "defining_degrees": [
+   0,
+   0,
+   74,
+   74,
+   40
+  ],
+  "independent_marks": [
+   0,
+   1,
+   4,
+   2,
+   3
+  ],
+  "coord_degrees": [
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    6,
+    6,
+    6,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  ],
+  "height_degree": 18,
+  "residual_basis": [],
+  "residual_degrees": [],
+  "delta_res": 0,
+  "closing_degree": [
+   4,
+   4,
+   4,
+   0,
+   2,
+   0,
+   0
+  ],
+  "closing_affine_degree": [
+   4,
+   4,
+   4,
+   0,
+   1,
+   0,
+   0
+  ],
+  "delta_close": 14,
+  "delta_res_affine": 0,
+  "delta_close_affine": 13,
+  "alpha_near": 4,
+  "alpha_sept": -3,
+  "equality_near": -178,
+  "equality_sept": -185,
+  "conic": {
+   "D": 2,
+   "ambient": 5,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [
+    "g"
+   ],
+   "regular_seed": false,
+   "steps": [
+    [
+     "abcf",
+     "f"
+    ],
+    [
+     "abdf",
+     "d"
+    ]
+   ],
+   "defining_degrees": [
+    0,
+    0,
+    74,
+    92,
+    58
+   ],
+   "independent_marks": [
+    0,
+    1,
+    4,
+    2,
+    3
+   ],
+   "coord_degrees": [
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     6,
+     6,
+     6,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     4,
+     0,
+     0
+    ]
+   ],
+   "height_degree": 18,
+   "residual_basis": [],
+   "residual_degrees": [],
+   "delta_res": 0,
+   "closing_degree": [
+    6,
+    6,
+    6,
+    0,
+    4,
+    0,
+    0
+   ],
+   "closing_affine_degree": [
+    6,
+    6,
+    6,
+    0,
+    4,
+    0,
+    0
+   ],
+   "delta_close": 22,
+   "delta_res_affine": 0,
+   "delta_close_affine": 22,
+   "alpha_near": 4,
+   "alpha_sept": -7,
+   "equality_near": -214,
+   "equality_sept": -225
+  },
+  "type": 38,
+  "members": 1,
+  "C_atlas": 0,
+  "marks": [
+   "",
+   "abcf,abdf",
+   "acdef,abcdg,abceg",
+   ""
+  ],
+  "bank_members": 1,
+  "nominal_D": 2,
+  "rank_defect": 0,
+  "flat_near": 4,
+  "flat_sept": 2,
+  "flat_square_denom_sept": 3,
+  "calibrated_mass": 0.0002189186163821074,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 2,
+  "ambient": 5,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": false,
+  "steps": [
+   [
+    "abcd",
+    "d"
+   ],
+   [
+    "abcf",
+    "f"
+   ]
+  ],
+  "defining_degrees": [
+   0,
+   0,
+   16,
+   50,
+   40
+  ],
+  "independent_marks": [
+   0,
+   1,
+   2,
+   4,
+   3
+  ],
+  "coord_degrees": [
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  ],
+  "height_degree": 9,
+  "residual_basis": [],
+  "residual_degrees": [],
+  "delta_res": 0,
+  "closing_degree": [
+   4,
+   4,
+   4,
+   0,
+   2,
+   0,
+   0
+  ],
+  "closing_affine_degree": [
+   4,
+   4,
+   4,
+   0,
+   1,
+   0,
+   0
+  ],
+  "delta_close": 14,
+  "delta_res_affine": 0,
+  "delta_close_affine": 13,
+  "alpha_near": 4,
+  "alpha_sept": -3,
+  "equality_near": -96,
+  "equality_sept": -103,
+  "conic": {
+   "D": 2,
+   "ambient": 5,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [
+    "g"
+   ],
+   "regular_seed": false,
+   "steps": [
+    [
+     "abcd",
+     "d"
+    ],
+    [
+     "abcf",
+     "f"
+    ]
+   ],
+   "defining_degrees": [
+    0,
+    0,
+    46,
+    50,
+    64
+   ],
+   "independent_marks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "coord_degrees": [
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     4,
+     0,
+     0
+    ]
+   ],
+   "height_degree": 16,
+   "residual_basis": [],
+   "residual_degrees": [],
+   "delta_res": 0,
+   "closing_degree": [
+    6,
+    6,
+    6,
+    0,
+    4,
+    0,
+    0
+   ],
+   "closing_affine_degree": [
+    6,
+    6,
+    6,
+    0,
+    4,
+    0,
+    0
+   ],
+   "delta_close": 22,
+   "delta_res_affine": 0,
+   "delta_close_affine": 22,
+   "alpha_near": 4,
+   "alpha_sept": -7,
+   "equality_near": -150,
+   "equality_sept": -161
+  },
+  "type": 18,
+  "members": 1,
+  "C_atlas": 1,
+  "marks": [
+   "",
+   "abcd,abcf,abeg",
+   "acdef,bcdeg",
+   ""
+  ],
+  "bank_members": 1,
+  "nominal_D": 2,
+  "rank_defect": 0,
+  "flat_near": 2,
+  "flat_sept": 0,
+  "flat_square_denom_sept": 1,
+  "calibrated_mass": 0.00018737155398269433,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 2,
+  "ambient": 5,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": false,
+  "steps": [
+   [
+    "abcf",
+    "f"
+   ],
+   [
+    "abdf",
+    "d"
+   ]
+  ],
+  "defining_degrees": [
+   0,
+   0,
+   16,
+   74,
+   64
+  ],
+  "independent_marks": [
+   0,
+   1,
+   2,
+   4,
+   3
+  ],
+  "coord_degrees": [
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    6,
+    6,
+    6,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  ],
+  "height_degree": 18,
+  "residual_basis": [],
+  "residual_degrees": [],
+  "delta_res": 0,
+  "closing_degree": [
+   4,
+   4,
+   4,
+   0,
+   2,
+   0,
+   0
+  ],
+  "closing_affine_degree": [
+   4,
+   4,
+   4,
+   0,
+   1,
+   0,
+   0
+  ],
+  "delta_close": 14,
+  "delta_res_affine": 0,
+  "delta_close_affine": 13,
+  "alpha_near": 4,
+  "alpha_sept": -3,
+  "equality_near": -144,
+  "equality_sept": -151,
+  "conic": {
+   "D": 2,
+   "ambient": 5,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [
+    "g"
+   ],
+   "regular_seed": false,
+   "steps": [
+    [
+     "abcf",
+     "f"
+    ],
+    [
+     "abdf",
+     "d"
+    ]
+   ],
+   "defining_degrees": [
+    0,
+    0,
+    46,
+    74,
+    82
+   ],
+   "independent_marks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "coord_degrees": [
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     6,
+     6,
+     6,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     4,
+     0,
+     0
+    ]
+   ],
+   "height_degree": 18,
+   "residual_basis": [],
+   "residual_degrees": [],
+   "delta_res": 0,
+   "closing_degree": [
+    6,
+    6,
+    6,
+    0,
+    4,
+    0,
+    0
+   ],
+   "closing_affine_degree": [
+    6,
+    6,
+    6,
+    0,
+    4,
+    0,
+    0
+   ],
+   "delta_close": 22,
+   "delta_res_affine": 0,
+   "delta_close_affine": 22,
+   "alpha_near": 4,
+   "alpha_sept": -7,
+   "equality_near": -192,
+   "equality_sept": -203
+  },
+  "type": 28,
+  "members": 1,
+  "C_atlas": 0,
+  "marks": [
+   "",
+   "abcf,abdf,abeg",
+   "acdef,bcdeg",
+   ""
+  ],
+  "bank_members": 1,
+  "nominal_D": 2,
+  "rank_defect": 0,
+  "flat_near": 4,
+  "flat_sept": 2,
+  "flat_square_denom_sept": 3,
+  "calibrated_mass": 5.846050932485023e-05,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 2,
+  "ambient": 5,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": false,
+  "steps": [
+   [
+    "abcf",
+    "f"
+   ],
+   [
+    "abdf",
+    "d"
+   ]
+  ],
+  "defining_degrees": [
+   0,
+   0,
+   16,
+   74,
+   92
+  ],
+  "independent_marks": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "coord_degrees": [
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    6,
+    6,
+    6,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  ],
+  "height_degree": 18,
+  "residual_basis": [],
+  "residual_degrees": [],
+  "delta_res": 0,
+  "closing_degree": [
+   4,
+   4,
+   4,
+   0,
+   2,
+   0,
+   0
+  ],
+  "closing_affine_degree": [
+   4,
+   4,
+   4,
+   0,
+   1,
+   0,
+   0
+  ],
+  "delta_close": 14,
+  "delta_res_affine": 0,
+  "delta_close_affine": 13,
+  "alpha_near": 4,
+  "alpha_sept": -3,
+  "equality_near": -172,
+  "equality_sept": -179,
+  "conic": {
+   "D": 2,
+   "ambient": 5,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [
+    "g"
+   ],
+   "regular_seed": false,
+   "steps": [
+    [
+     "abcf",
+     "f"
+    ],
+    [
+     "abdf",
+     "d"
+    ]
+   ],
+   "defining_degrees": [
+    0,
+    0,
+    46,
+    92,
+    92
+   ],
+   "independent_marks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "coord_degrees": [
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     6,
+     6,
+     6,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     4,
+     0,
+     0
+    ]
+   ],
+   "height_degree": 18,
+   "residual_basis": [],
+   "residual_degrees": [],
+   "delta_res": 0,
+   "closing_degree": [
+    6,
+    6,
+    6,
+    0,
+    4,
+    0,
+    0
+   ],
+   "closing_affine_degree": [
+    6,
+    6,
+    6,
+    0,
+    4,
+    0,
+    0
+   ],
+   "delta_close": 22,
+   "delta_res_affine": 0,
+   "delta_close_affine": 22,
+   "alpha_near": 4,
+   "alpha_sept": -7,
+   "equality_near": -220,
+   "equality_sept": -231
+  },
+  "type": 32,
+  "members": 1,
+  "C_atlas": 0,
+  "marks": [
+   "",
+   "abcf,abdf,aceg",
+   "abcdg",
+   "abcdef"
+  ],
+  "bank_members": 1,
+  "nominal_D": 2,
+  "rank_defect": 0,
+  "flat_near": 4,
+  "flat_sept": 2,
+  "flat_square_denom_sept": 3,
+  "calibrated_mass": 2.7149227244055862e-05,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 2,
+  "ambient": 4,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": false,
+  "steps": [
+   [
+    "abcf",
+    "f"
+   ],
+   [
+    "abdf",
+    "d"
+   ],
+   [
+    "abcef",
+    "e"
+   ]
+  ],
+  "defining_degrees": [
+   0,
+   0,
+   0,
+   74,
+   140
+  ],
+  "independent_marks": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "coord_degrees": [
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    6,
+    6,
+    6,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    16,
+    16,
+    16,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ]
+  ],
+  "height_degree": 48,
+  "residual_basis": [],
+  "residual_degrees": [],
+  "delta_res": 0,
+  "closing_degree": [
+   4,
+   4,
+   4,
+   2,
+   0,
+   0,
+   0
+  ],
+  "closing_affine_degree": [
+   4,
+   4,
+   4,
+   1,
+   0,
+   0,
+   0
+  ],
+  "delta_close": 14,
+  "delta_res_affine": 0,
+  "delta_close_affine": 13,
+  "alpha_near": 4,
+  "alpha_sept": -3,
+  "equality_near": -206,
+  "equality_sept": -213,
+  "conic": {
+   "D": 2,
+   "ambient": 4,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [
+    "g"
+   ],
+   "regular_seed": false,
+   "steps": [
+    [
+     "abcf",
+     "f"
+    ],
+    [
+     "abdf",
+     "d"
+    ],
+    [
+     "abcef",
+     "e"
+    ]
+   ],
+   "defining_degrees": [
+    0,
+    0,
+    0,
+    92,
+    164
+   ],
+   "independent_marks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "coord_degrees": [
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     6,
+     6,
+     6,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     16,
+     16,
+     16,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     4,
+     0,
+     0,
+     0
+    ]
+   ],
+   "height_degree": 48,
+   "residual_basis": [],
+   "residual_degrees": [],
+   "delta_res": 0,
+   "closing_degree": [
+    6,
+    6,
+    6,
+    4,
+    0,
+    0,
+    0
+   ],
+   "closing_affine_degree": [
+    6,
+    6,
+    6,
+    4,
+    0,
+    0,
+    0
+   ],
+   "delta_close": 22,
+   "delta_res_affine": 0,
+   "delta_close_affine": 22,
+   "alpha_near": 4,
+   "alpha_sept": -7,
+   "equality_near": -248,
+   "equality_sept": -259
+  },
+  "type": 36,
+  "members": 1,
+  "C_atlas": 0,
+  "marks": [
+   "",
+   "abcf,abdf",
+   "abcef,abcdg,abdeg",
+   ""
+  ],
+  "bank_members": 1,
+  "nominal_D": 2,
+  "rank_defect": 0,
+  "flat_near": 4,
+  "flat_sept": 2,
+  "flat_square_denom_sept": 3,
+  "calibrated_mass": 1.843367540493747e-06,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 2,
+  "ambient": 5,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": false,
+  "steps": [
+   [
+    "abcd",
+    "d"
+   ],
+   [
+    "abcf",
+    "f"
+   ]
+  ],
+  "defining_degrees": [
+   0,
+   0,
+   50,
+   40,
+   40
+  ],
+  "independent_marks": [
+   0,
+   1,
+   3,
+   4,
+   2
+  ],
+  "coord_degrees": [
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  ],
+  "height_degree": 9,
+  "residual_basis": [],
+  "residual_degrees": [],
+  "delta_res": 0,
+  "closing_degree": [
+   4,
+   4,
+   4,
+   0,
+   2,
+   0,
+   0
+  ],
+  "closing_affine_degree": [
+   4,
+   4,
+   4,
+   0,
+   1,
+   0,
+   0
+  ],
+  "delta_close": 14,
+  "delta_res_affine": 0,
+  "delta_close_affine": 13,
+  "alpha_near": 4,
+  "alpha_sept": -3,
+  "equality_near": -120,
+  "equality_sept": -127,
+  "conic": {
+   "D": 2,
+   "ambient": 5,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [
+    "g"
+   ],
+   "regular_seed": false,
+   "steps": [
+    [
+     "abcd",
+     "d"
+    ],
+    [
+     "abcf",
+     "f"
+    ]
+   ],
+   "defining_degrees": [
+    0,
+    0,
+    50,
+    58,
+    64
+   ],
+   "independent_marks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "coord_degrees": [
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     4,
+     0,
+     0
+    ]
+   ],
+   "height_degree": 16,
+   "residual_basis": [],
+   "residual_degrees": [],
+   "delta_res": 0,
+   "closing_degree": [
+    6,
+    6,
+    6,
+    0,
+    4,
+    0,
+    0
+   ],
+   "closing_affine_degree": [
+    6,
+    6,
+    6,
+    0,
+    4,
+    0,
+    0
+   ],
+   "delta_close": 22,
+   "delta_res_affine": 0,
+   "delta_close_affine": 22,
+   "alpha_near": 4,
+   "alpha_sept": -7,
+   "equality_near": -162,
+   "equality_sept": -173
+  },
+  "type": 21,
+  "members": 1,
+  "C_atlas": 0,
+  "marks": [
+   "",
+   "abcd,abcf",
+   "abdef,abceg,acdeg",
+   ""
+  ],
+  "bank_members": 1,
+  "nominal_D": 2,
+  "rank_defect": 0,
+  "flat_near": 4,
+  "flat_sept": 2,
+  "flat_square_denom_sept": 3,
+  "calibrated_mass": 0,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 3,
+  "ambient": 6,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": true,
+  "steps": [],
+  "defining_degrees": [
+   0,
+   12,
+   16,
+   16
+  ],
+  "independent_marks": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "coord_degrees": [
+   [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "height_degree": 4,
+  "residual_basis": [
+   "ad",
+   "de",
+   "bg"
+  ],
+  "residual_degrees": [
+   [
+    2,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    2,
+    2,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    0,
+    0,
+    0,
+    2,
+    0
+   ]
+  ],
+  "delta_res": 14,
+  "closing_degree": [
+   0,
+   0,
+   0,
+   0,
+   2,
+   2,
+   0
+  ],
+  "closing_affine_degree": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0
+  ],
+  "delta_close": 4,
+  "delta_res_affine": 9,
+  "delta_close_affine": 2,
+  "alpha_near": -1,
+  "alpha_sept": -3,
+  "equality_near": -39,
+  "equality_sept": -41,
+  "conic": {
+   "D": 3,
+   "ambient": 6,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [
+    "f",
+    "g"
+   ],
+   "regular_seed": true,
+   "steps": [],
+   "defining_degrees": [
+    0,
+    34,
+    32,
+    36
+   ],
+   "independent_marks": [
+    0,
+    2,
+    1,
+    3
+   ],
+   "coord_degrees": [
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     0,
+     0,
+     4,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     0,
+     0,
+     0,
+     4,
+     0
+    ]
+   ],
+   "height_degree": 12,
+   "residual_basis": [
+    "de"
+   ],
+   "residual_degrees": [
+    [
+     0,
+     0,
+     2,
+     2,
+     0,
+     0,
+     0
+    ]
+   ],
+   "delta_res": 4,
+   "closing_degree": [
+    8,
+    8,
+    0,
+    0,
+    4,
+    4,
+    0
+   ],
+   "closing_affine_degree": [
+    8,
+    8,
+    0,
+    0,
+    4,
+    4,
+    0
+   ],
+   "delta_close": 24,
+   "delta_res_affine": 2,
+   "delta_close_affine": 24,
+   "alpha_near": 4,
+   "alpha_sept": -8,
+   "equality_near": -92,
+   "equality_sept": -104
+  },
+  "type": 4,
+  "members": 1,
+  "C_atlas": 3,
+  "marks": [
+   "abc",
+   "abdf",
+   "abcef,acdeg",
+   ""
+  ],
+  "bank_members": 1,
+  "nominal_D": 3,
+  "rank_defect": 0,
+  "flat_near": 0,
+  "flat_sept": -2,
+  "flat_square_denom_sept": -1,
+  "calibrated_mass": 0.00032304331904647963,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 3,
+  "ambient": 6,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": true,
+  "steps": [],
+  "defining_degrees": [
+   0,
+   12,
+   16,
+   16
+  ],
+  "independent_marks": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "coord_degrees": [
+   [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "height_degree": 4,
+  "residual_basis": [
+   "ad",
+   "ef",
+   "bg"
+  ],
+  "residual_degrees": [
+   [
+    2,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    2,
+    2,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    0,
+    0,
+    0,
+    2,
+    0
+   ]
+  ],
+  "delta_res": 14,
+  "closing_degree": [
+   0,
+   0,
+   0,
+   0,
+   2,
+   2,
+   0
+  ],
+  "closing_affine_degree": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0
+  ],
+  "delta_close": 4,
+  "delta_res_affine": 9,
+  "delta_close_affine": 2,
+  "alpha_near": -1,
+  "alpha_sept": -3,
+  "equality_near": -39,
+  "equality_sept": -41,
+  "conic": {
+   "D": 3,
+   "ambient": 6,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [
+    "f",
+    "g"
+   ],
+   "regular_seed": true,
+   "steps": [],
+   "defining_degrees": [
+    0,
+    12,
+    32,
+    36
+   ],
+   "independent_marks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "coord_degrees": [
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     0,
+     0,
+     4,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     0,
+     0,
+     0,
+     4,
+     0
+    ]
+   ],
+   "height_degree": 12,
+   "residual_basis": [
+    "ef"
+   ],
+   "residual_degrees": [
+    [
+     4,
+     4,
+     0,
+     2,
+     4,
+     0,
+     0
+    ]
+   ],
+   "delta_res": 14,
+   "closing_degree": [
+    8,
+    8,
+    0,
+    0,
+    4,
+    4,
+    0
+   ],
+   "closing_affine_degree": [
+    8,
+    8,
+    0,
+    0,
+    4,
+    4,
+    0
+   ],
+   "delta_close": 24,
+   "delta_res_affine": 13,
+   "delta_close_affine": 24,
+   "alpha_near": -1,
+   "alpha_sept": -13,
+   "equality_near": -75,
+   "equality_sept": -87
+  },
+  "type": 1,
+  "members": 3,
+  "C_atlas": 3,
+  "marks": [
+   "abc",
+   "abde",
+   "abcdf,acdeg",
+   ""
+  ],
+  "bank_members": 3,
+  "nominal_D": 3,
+  "rank_defect": 0,
+  "flat_near": 0,
+  "flat_sept": -2,
+  "flat_square_denom_sept": -1,
+  "calibrated_mass": 8.788064255806523e-05,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 3,
+  "ambient": 6,
+  "rational_chart": false,
+  "seed": "abf",
+  "anchored": [],
+  "regular_seed": true,
+  "steps": [],
+  "defining_degrees": [
+   0,
+   12,
+   14,
+   22
+  ],
+  "independent_marks": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "coord_degrees": [
+   [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "height_degree": 4,
+  "residual_basis": [
+   "ac",
+   "ag",
+   "ce"
+  ],
+  "residual_degrees": [
+   [
+    2,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0
+   ],
+   [
+    0,
+    0,
+    2,
+    0,
+    2,
+    0,
+    0
+   ]
+  ],
+  "delta_res": 12,
+  "closing_degree": [
+   4,
+   2,
+   0,
+   0,
+   0,
+   2,
+   0
+  ],
+  "closing_affine_degree": [
+   3,
+   2,
+   0,
+   0,
+   0,
+   1,
+   0
+  ],
+  "delta_close": 8,
+  "delta_res_affine": 6,
+  "delta_close_affine": 6,
+  "alpha_near": 0,
+  "alpha_sept": -4,
+  "equality_near": -42,
+  "equality_sept": -46,
+  "conic": {
+   "D": 3,
+   "ambient": 6,
+   "rational_chart": false,
+   "seed": "abf",
+   "anchored": [
+    "g"
+   ],
+   "regular_seed": true,
+   "steps": [],
+   "defining_degrees": [
+    0,
+    12,
+    36,
+    22
+   ],
+   "independent_marks": [
+    0,
+    1,
+    3,
+    2
+   ],
+   "coord_degrees": [
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     0,
+     0,
+     0,
+     4,
+     0
+    ]
+   ],
+   "height_degree": 12,
+   "residual_basis": [
+    "ac",
+    "ce"
+   ],
+   "residual_degrees": [
+    [
+     2,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     2,
+     0,
+     2,
+     0,
+     0
+    ]
+   ],
+   "delta_res": 8,
+   "closing_degree": [
+    4,
+    4,
+    0,
+    0,
+    0,
+    4,
+    0
+   ],
+   "closing_affine_degree": [
+    4,
+    4,
+    0,
+    0,
+    0,
+    4,
+    0
+   ],
+   "delta_close": 12,
+   "delta_res_affine": 4,
+   "delta_close_affine": 12,
+   "alpha_near": 2,
+   "alpha_sept": -4,
+   "equality_near": -62,
+   "equality_sept": -68
+  },
+  "type": 9,
+  "members": 1,
+  "C_atlas": 3,
+  "marks": [
+   "abf",
+   "acdf",
+   "bcdeg",
+   "abcdef"
+  ],
+  "bank_members": 1,
+  "nominal_D": 3,
+  "rank_defect": 0,
+  "flat_near": 0,
+  "flat_sept": -2,
+  "flat_square_denom_sept": -1,
+  "calibrated_mass": 0,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 1,
+  "ambient": 4,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": false,
+  "steps": [
+   [
+    "abcf",
+    "f"
+   ],
+   [
+    "abdf",
+    "d"
+   ],
+   [
+    "acef",
+    "e"
+   ]
+  ],
+  "defining_degrees": [
+   0,
+   0,
+   0,
+   41,
+   41,
+   108
+  ],
+  "independent_marks": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "coord_degrees": [
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    6,
+    6,
+    6,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    6,
+    6,
+    6,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ]
+  ],
+  "height_degree": 18,
+  "residual_basis": [],
+  "residual_degrees": [],
+  "delta_res": 0,
+  "closing_degree": [
+   4,
+   4,
+   4,
+   2,
+   0,
+   0,
+   0
+  ],
+  "closing_affine_degree": [
+   4,
+   4,
+   4,
+   1,
+   0,
+   0,
+   0
+  ],
+  "delta_close": 14,
+  "delta_res_affine": 0,
+  "delta_close_affine": 13,
+  "alpha_near": 2,
+  "alpha_sept": -5,
+  "equality_near": -182,
+  "equality_sept": -189,
+  "conic": {
+   "D": 1,
+   "ambient": 4,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [
+    "g"
+   ],
+   "regular_seed": false,
+   "steps": [
+    [
+     "abcf",
+     "f"
+    ],
+    [
+     "abdf",
+     "d"
+    ],
+    [
+     "acef",
+     "e"
+    ]
+   ],
+   "defining_degrees": [
+    0,
+    0,
+    0,
+    68,
+    68,
+    108
+   ],
+   "independent_marks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "coord_degrees": [
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     6,
+     6,
+     6,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     6,
+     6,
+     6,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     4,
+     0,
+     0,
+     0
+    ]
+   ],
+   "height_degree": 18,
+   "residual_basis": [],
+   "residual_degrees": [],
+   "delta_res": 0,
+   "closing_degree": [
+    6,
+    6,
+    6,
+    4,
+    0,
+    0,
+    0
+   ],
+   "closing_affine_degree": [
+    6,
+    6,
+    6,
+    4,
+    0,
+    0,
+    0
+   ],
+   "delta_close": 22,
+   "delta_res_affine": 0,
+   "delta_close_affine": 22,
+   "alpha_near": 2,
+   "alpha_sept": -9,
+   "equality_near": -236,
+   "equality_sept": -247
+  },
+  "type": 30,
+  "members": 1,
+  "C_atlas": 0,
+  "marks": [
+   "",
+   "abcf,abdf,acef,acdg,bceg",
+   "bcdef",
+   ""
+  ],
+  "bank_members": 1,
+  "nominal_D": 1,
+  "rank_defect": 0,
+  "flat_near": 2,
+  "flat_sept": 0,
+  "flat_square_denom_sept": 1,
+  "calibrated_mass": 0.0017911687489185484,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 1,
+  "ambient": 4,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": false,
+  "steps": [
+   [
+    "abcf",
+    "f"
+   ],
+   [
+    "abdf",
+    "d"
+   ],
+   [
+    "acef",
+    "e"
+   ]
+  ],
+  "defining_degrees": [
+   0,
+   0,
+   0,
+   41,
+   98,
+   126
+  ],
+  "independent_marks": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "coord_degrees": [
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    6,
+    6,
+    6,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    6,
+    6,
+    6,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ]
+  ],
+  "height_degree": 18,
+  "residual_basis": [],
+  "residual_degrees": [],
+  "delta_res": 0,
+  "closing_degree": [
+   4,
+   4,
+   4,
+   2,
+   0,
+   0,
+   0
+  ],
+  "closing_affine_degree": [
+   4,
+   4,
+   4,
+   1,
+   0,
+   0,
+   0
+  ],
+  "delta_close": 14,
+  "delta_res_affine": 0,
+  "delta_close_affine": 13,
+  "alpha_near": 2,
+  "alpha_sept": -5,
+  "equality_near": -257,
+  "equality_sept": -264,
+  "conic": {
+   "D": 1,
+   "ambient": 4,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [
+    "g"
+   ],
+   "regular_seed": false,
+   "steps": [
+    [
+     "abcf",
+     "f"
+    ],
+    [
+     "abdf",
+     "d"
+    ],
+    [
+     "acef",
+     "e"
+    ]
+   ],
+   "defining_degrees": [
+    0,
+    0,
+    0,
+    68,
+    116,
+    126
+   ],
+   "independent_marks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "coord_degrees": [
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     6,
+     6,
+     6,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     6,
+     6,
+     6,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     4,
+     0,
+     0,
+     0
+    ]
+   ],
+   "height_degree": 18,
+   "residual_basis": [],
+   "residual_degrees": [],
+   "delta_res": 0,
+   "closing_degree": [
+    6,
+    6,
+    6,
+    4,
+    0,
+    0,
+    0
+   ],
+   "closing_affine_degree": [
+    6,
+    6,
+    6,
+    4,
+    0,
+    0,
+    0
+   ],
+   "delta_close": 22,
+   "delta_res_affine": 0,
+   "delta_close_affine": 22,
+   "alpha_near": 2,
+   "alpha_sept": -9,
+   "equality_near": -302,
+   "equality_sept": -313
+  },
+  "type": 31,
+  "members": 1,
+  "C_atlas": 0,
+  "marks": [
+   "",
+   "abcf,abdf,acef,bcdg",
+   "abdeg",
+   "abcdef"
+  ],
+  "bank_members": 1,
+  "nominal_D": 1,
+  "rank_defect": 0,
+  "flat_near": 2,
+  "flat_sept": 0,
+  "flat_square_denom_sept": 1,
+  "calibrated_mass": 3.8306985061402465e-05,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 1,
+  "ambient": 5,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": false,
+  "steps": [
+   [
+    "abcf",
+    "f"
+   ],
+   [
+    "abdf",
+    "d"
+   ]
+  ],
+  "defining_degrees": [
+   0,
+   0,
+   38,
+   16,
+   40,
+   74,
+   74
+  ],
+  "independent_marks": [
+   0,
+   1,
+   3,
+   2,
+   4,
+   5
+  ],
+  "coord_degrees": [
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    6,
+    6,
+    6,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  ],
+  "height_degree": 18,
+  "residual_basis": [],
+  "residual_degrees": [],
+  "delta_res": 0,
+  "closing_degree": [
+   4,
+   4,
+   4,
+   0,
+   2,
+   0,
+   0
+  ],
+  "closing_affine_degree": [
+   4,
+   4,
+   4,
+   0,
+   1,
+   0,
+   0
+  ],
+  "delta_close": 14,
+  "delta_res_affine": 0,
+  "delta_close_affine": 13,
+  "alpha_near": 2,
+  "alpha_sept": -5,
+  "equality_near": -158,
+  "equality_sept": -165,
+  "conic": {
+   "D": 1,
+   "ambient": 5,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [
+    "g"
+   ],
+   "regular_seed": false,
+   "steps": [
+    [
+     "abcf",
+     "f"
+    ],
+    [
+     "abdf",
+     "d"
+    ]
+   ],
+   "defining_degrees": [
+    0,
+    0,
+    38,
+    46,
+    70,
+    74,
+    92
+   ],
+   "independent_marks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "coord_degrees": [
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     6,
+     6,
+     6,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     4,
+     0,
+     0
+    ]
+   ],
+   "height_degree": 18,
+   "residual_basis": [],
+   "residual_degrees": [],
+   "delta_res": 0,
+   "closing_degree": [
+    6,
+    6,
+    6,
+    0,
+    4,
+    0,
+    0
+   ],
+   "closing_affine_degree": [
+    6,
+    6,
+    6,
+    0,
+    4,
+    0,
+    0
+   ],
+   "delta_close": 22,
+   "delta_res_affine": 0,
+   "delta_close_affine": 22,
+   "alpha_near": 2,
+   "alpha_sept": -9,
+   "equality_near": -218,
+   "equality_sept": -229
+  },
+  "type": 35,
+  "members": 1,
+  "C_atlas": 0,
+  "marks": [
+   "",
+   "abcf,abdf,cdef,aceg,bdeg",
+   "abcde,abcdg",
+   ""
+  ],
+  "bank_members": 1,
+  "nominal_D": 1,
+  "rank_defect": 1,
+  "flat_near": 2,
+  "flat_sept": 0,
+  "flat_square_denom_sept": 1,
+  "calibrated_mass": 1.2370699260623293e-06,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 3,
+  "ambient": 6,
+  "rational_chart": false,
+  "seed": "abf",
+  "anchored": [],
+  "regular_seed": true,
+  "steps": [],
+  "defining_degrees": [
+   0,
+   8,
+   16,
+   14
+  ],
+  "independent_marks": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "coord_degrees": [
+   [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "height_degree": 4,
+  "residual_basis": [
+   "ad",
+   "ce",
+   "bd"
+  ],
+  "residual_degrees": [
+   [
+    2,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    2,
+    0,
+    2,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    0,
+    2,
+    0,
+    0,
+    0
+   ]
+  ],
+  "delta_res": 14,
+  "closing_degree": [
+   4,
+   2,
+   0,
+   0,
+   0,
+   2,
+   0
+  ],
+  "closing_affine_degree": [
+   3,
+   2,
+   0,
+   0,
+   0,
+   1,
+   0
+  ],
+  "delta_close": 8,
+  "delta_res_affine": 9,
+  "delta_close_affine": 6,
+  "alpha_near": -1,
+  "alpha_sept": -5,
+  "equality_near": -33,
+  "equality_sept": -37,
+  "conic": {
+   "D": 3,
+   "ambient": 6,
+   "rational_chart": false,
+   "seed": "abf",
+   "anchored": [
+    "g"
+   ],
+   "regular_seed": true,
+   "steps": [],
+   "defining_degrees": [
+    0,
+    30,
+    16,
+    36
+   ],
+   "independent_marks": [
+    0,
+    2,
+    1,
+    3
+   ],
+   "coord_degrees": [
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     0,
+     0,
+     0,
+     4,
+     0
+    ]
+   ],
+   "height_degree": 12,
+   "residual_basis": [
+    "bd"
+   ],
+   "residual_degrees": [
+    [
+     2,
+     2,
+     0,
+     2,
+     0,
+     0,
+     0
+    ]
+   ],
+   "delta_res": 6,
+   "closing_degree": [
+    4,
+    4,
+    0,
+    0,
+    0,
+    4,
+    0
+   ],
+   "closing_affine_degree": [
+    4,
+    4,
+    0,
+    0,
+    0,
+    4,
+    0
+   ],
+   "delta_close": 12,
+   "delta_res_affine": 5,
+   "delta_close_affine": 12,
+   "alpha_near": 3,
+   "alpha_sept": -3,
+   "equality_near": -73,
+   "equality_sept": -79
+  },
+  "type": 10,
+  "members": 1,
+  "C_atlas": 3,
+  "marks": [
+   "abf",
+   "acdg",
+   "acdef,abceg",
+   ""
+  ],
+  "bank_members": 1,
+  "nominal_D": 3,
+  "rank_defect": 0,
+  "flat_near": 0,
+  "flat_sept": -2,
+  "flat_square_denom_sept": -1,
+  "calibrated_mass": 0.00020088116537134694,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 2,
+  "ambient": 4,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": false,
+  "steps": [
+   [
+    "abcd",
+    "d"
+   ],
+   [
+    "abcf",
+    "f"
+   ],
+   [
+    "abdg",
+    "g"
+   ]
+  ],
+  "defining_degrees": [
+   0,
+   0,
+   0,
+   50,
+   74
+  ],
+  "independent_marks": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "coord_degrees": [
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    6,
+    6,
+    6,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  "height_degree": 18,
+  "residual_basis": [],
+  "residual_degrees": [],
+  "delta_res": 0,
+  "closing_degree": [
+   8,
+   8,
+   8,
+   0,
+   0,
+   0,
+   0
+  ],
+  "closing_affine_degree": [
+   8,
+   8,
+   8,
+   0,
+   0,
+   0,
+   0
+  ],
+  "delta_close": 24,
+  "delta_res_affine": 0,
+  "delta_close_affine": 24,
+  "alpha_near": 4,
+  "alpha_sept": -8,
+  "equality_near": -116,
+  "equality_sept": -128,
+  "conic": {
+   "D": 2,
+   "ambient": 4,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [],
+   "regular_seed": false,
+   "steps": [
+    [
+     "abcd",
+     "d"
+    ],
+    [
+     "abcf",
+     "f"
+    ],
+    [
+     "abdg",
+     "g"
+    ]
+   ],
+   "defining_degrees": [
+    0,
+    0,
+    0,
+    50,
+    74
+   ],
+   "independent_marks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "coord_degrees": [
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     6,
+     6,
+     6,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "height_degree": 18,
+   "residual_basis": [],
+   "residual_degrees": [],
+   "delta_res": 0,
+   "closing_degree": [
+    8,
+    8,
+    8,
+    0,
+    0,
+    0,
+    0
+   ],
+   "closing_affine_degree": [
+    8,
+    8,
+    8,
+    0,
+    0,
+    0,
+    0
+   ],
+   "delta_close": 24,
+   "delta_res_affine": 0,
+   "delta_close_affine": 24,
+   "alpha_near": 4,
+   "alpha_sept": -8,
+   "equality_near": -116,
+   "equality_sept": -128
+  },
+  "type": 16,
+  "members": 3,
+  "C_atlas": 1,
+  "marks": [
+   "",
+   "abcd,abcf,abdg",
+   "acdef,bcdeg",
+   ""
+  ],
+  "bank_members": 3,
+  "nominal_D": 2,
+  "rank_defect": 0,
+  "flat_near": 2,
+  "flat_sept": 0,
+  "flat_square_denom_sept": 1,
+  "calibrated_mass": 0.0006191366144461202,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 2,
+  "ambient": 4,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": false,
+  "steps": [
+   [
+    "abcd",
+    "d"
+   ],
+   [
+    "abcf",
+    "f"
+   ],
+   [
+    "abdg",
+    "g"
+   ]
+  ],
+  "defining_degrees": [
+   0,
+   0,
+   0,
+   50,
+   74
+  ],
+  "independent_marks": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "coord_degrees": [
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    6,
+    6,
+    6,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  "height_degree": 18,
+  "residual_basis": [],
+  "residual_degrees": [],
+  "delta_res": 0,
+  "closing_degree": [
+   8,
+   8,
+   8,
+   0,
+   0,
+   0,
+   0
+  ],
+  "closing_affine_degree": [
+   8,
+   8,
+   8,
+   0,
+   0,
+   0,
+   0
+  ],
+  "delta_close": 24,
+  "delta_res_affine": 0,
+  "delta_close_affine": 24,
+  "alpha_near": 4,
+  "alpha_sept": -8,
+  "equality_near": -116,
+  "equality_sept": -128,
+  "conic": {
+   "D": 2,
+   "ambient": 4,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [],
+   "regular_seed": false,
+   "steps": [
+    [
+     "abcd",
+     "d"
+    ],
+    [
+     "abcf",
+     "f"
+    ],
+    [
+     "abdg",
+     "g"
+    ]
+   ],
+   "defining_degrees": [
+    0,
+    0,
+    0,
+    50,
+    74
+   ],
+   "independent_marks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "coord_degrees": [
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     6,
+     6,
+     6,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "height_degree": 18,
+   "residual_basis": [],
+   "residual_degrees": [],
+   "delta_res": 0,
+   "closing_degree": [
+    8,
+    8,
+    8,
+    0,
+    0,
+    0,
+    0
+   ],
+   "closing_affine_degree": [
+    8,
+    8,
+    8,
+    0,
+    0,
+    0,
+    0
+   ],
+   "delta_close": 24,
+   "delta_res_affine": 0,
+   "delta_close_affine": 24,
+   "alpha_near": 4,
+   "alpha_sept": -8,
+   "equality_near": -116,
+   "equality_sept": -128
+  },
+  "type": 15,
+  "members": 2,
+  "C_atlas": 0,
+  "marks": [
+   "",
+   "abcd,abcf,abdg",
+   "abdef,acdeg",
+   ""
+  ],
+  "bank_members": 2,
+  "nominal_D": 2,
+  "rank_defect": 0,
+  "flat_near": 4,
+  "flat_sept": 2,
+  "flat_square_denom_sept": 3,
+  "calibrated_mass": 6.683171662477102e-06,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 3,
+  "ambient": 5,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": false,
+  "steps": [
+   [
+    "abcd",
+    "d"
+   ],
+   [
+    "abcf",
+    "f"
+   ]
+  ],
+  "defining_degrees": [
+   0,
+   0,
+   50,
+   40
+  ],
+  "independent_marks": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "coord_degrees": [
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  ],
+  "height_degree": 9,
+  "residual_basis": [
+   "bg"
+  ],
+  "residual_degrees": [
+   [
+    4,
+    4,
+    4,
+    0,
+    2,
+    0,
+    0
+   ]
+  ],
+  "delta_res": 14,
+  "closing_degree": [
+   4,
+   4,
+   4,
+   0,
+   2,
+   0,
+   0
+  ],
+  "closing_affine_degree": [
+   4,
+   4,
+   4,
+   0,
+   1,
+   0,
+   0
+  ],
+  "delta_close": 14,
+  "delta_res_affine": 13,
+  "delta_close_affine": 13,
+  "alpha_near": -1,
+  "alpha_sept": -8,
+  "equality_near": -87,
+  "equality_sept": -94,
+  "conic": {
+   "D": 3,
+   "ambient": 5,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [
+    "g"
+   ],
+   "regular_seed": false,
+   "steps": [
+    [
+     "abcd",
+     "d"
+    ],
+    [
+     "abcf",
+     "f"
+    ]
+   ],
+   "defining_degrees": [
+    0,
+    0,
+    50,
+    64
+   ],
+   "independent_marks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "coord_degrees": [
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     4,
+     0,
+     0
+    ]
+   ],
+   "height_degree": 16,
+   "residual_basis": [],
+   "residual_degrees": [],
+   "delta_res": 0,
+   "closing_degree": [
+    6,
+    6,
+    6,
+    0,
+    4,
+    0,
+    0
+   ],
+   "closing_affine_degree": [
+    6,
+    6,
+    6,
+    0,
+    4,
+    0,
+    0
+   ],
+   "delta_close": 22,
+   "delta_res_affine": 0,
+   "delta_close_affine": 22,
+   "alpha_near": 6,
+   "alpha_sept": -5,
+   "equality_near": -104,
+   "equality_sept": -115
+  },
+  "type": 22,
+  "members": 2,
+  "C_atlas": 3,
+  "marks": [
+   "",
+   "abcd,abcf",
+   "abdef,acdeg",
+   ""
+  ],
+  "bank_members": 2,
+  "nominal_D": 3,
+  "rank_defect": 0,
+  "flat_near": 0,
+  "flat_sept": -2,
+  "flat_square_denom_sept": -1,
+  "calibrated_mass": 0.0018069111673550326,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 3,
+  "ambient": 6,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": false,
+  "steps": [
+   [
+    "abcf",
+    "f"
+   ]
+  ],
+  "defining_degrees": [
+   0,
+   16,
+   40,
+   42
+  ],
+  "independent_marks": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "coord_degrees": [
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "height_degree": 9,
+  "residual_basis": [
+   "ad"
+  ],
+  "residual_degrees": [
+   [
+    4,
+    4,
+    4,
+    2,
+    0,
+    0,
+    0
+   ]
+  ],
+  "delta_res": 14,
+  "closing_degree": [
+   4,
+   4,
+   4,
+   0,
+   0,
+   2,
+   0
+  ],
+  "closing_affine_degree": [
+   4,
+   4,
+   4,
+   0,
+   0,
+   1,
+   0
+  ],
+  "delta_close": 14,
+  "delta_res_affine": 13,
+  "delta_close_affine": 13,
+  "alpha_near": -1,
+  "alpha_sept": -8,
+  "equality_near": -93,
+  "equality_sept": -100,
+  "conic": {
+   "D": 3,
+   "ambient": 6,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [
+    "g"
+   ],
+   "regular_seed": false,
+   "steps": [
+    [
+     "abcf",
+     "f"
+    ]
+   ],
+   "defining_degrees": [
+    0,
+    46,
+    40,
+    72
+   ],
+   "independent_marks": [
+    0,
+    2,
+    1,
+    3
+   ],
+   "coord_degrees": [
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     0,
+     4,
+     0
+    ]
+   ],
+   "height_degree": 16,
+   "residual_basis": [],
+   "residual_degrees": [],
+   "delta_res": 0,
+   "closing_degree": [
+    6,
+    6,
+    6,
+    0,
+    0,
+    4,
+    0
+   ],
+   "closing_affine_degree": [
+    6,
+    6,
+    6,
+    0,
+    0,
+    4,
+    0
+   ],
+   "delta_close": 22,
+   "delta_res_affine": 0,
+   "delta_close_affine": 22,
+   "alpha_near": 6,
+   "alpha_sept": -5,
+   "equality_near": -146,
+   "equality_sept": -157
+  },
+  "type": 42,
+  "members": 1,
+  "C_atlas": 2,
+  "marks": [
+   "",
+   "abcf,abdg",
+   "acdef",
+   "abcdeg"
+  ],
+  "bank_members": 1,
+  "nominal_D": 3,
+  "rank_defect": 0,
+  "flat_near": 2,
+  "flat_sept": 0,
+  "flat_square_denom_sept": 1,
+  "calibrated_mass": 1.6420938574731236e-05,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 2,
+  "ambient": 4,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": false,
+  "steps": [
+   [
+    "abcd",
+    "d"
+   ],
+   [
+    "abcf",
+    "f"
+   ],
+   [
+    "abef",
+    "e"
+   ]
+  ],
+  "defining_degrees": [
+   0,
+   0,
+   0,
+   84,
+   74
+  ],
+  "independent_marks": [
+   0,
+   1,
+   2,
+   4,
+   3
+  ],
+  "coord_degrees": [
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    6,
+    6,
+    6,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ]
+  ],
+  "height_degree": 18,
+  "residual_basis": [
+   "dg"
+  ],
+  "residual_degrees": [
+   [
+    4,
+    4,
+    4,
+    2,
+    0,
+    0,
+    0
+   ]
+  ],
+  "delta_res": 14,
+  "closing_degree": [
+   4,
+   4,
+   4,
+   2,
+   0,
+   0,
+   0
+  ],
+  "closing_affine_degree": [
+   4,
+   4,
+   4,
+   1,
+   0,
+   0,
+   0
+  ],
+  "delta_close": 14,
+  "delta_res_affine": 13,
+  "delta_close_affine": 13,
+  "alpha_near": -3,
+  "alpha_sept": -10,
+  "equality_near": -157,
+  "equality_sept": -164,
+  "conic": {
+   "D": 2,
+   "ambient": 4,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [
+    "g"
+   ],
+   "regular_seed": false,
+   "steps": [
+    [
+     "abcd",
+     "d"
+    ],
+    [
+     "abcf",
+     "f"
+    ],
+    [
+     "abef",
+     "e"
+    ]
+   ],
+   "defining_degrees": [
+    0,
+    0,
+    0,
+    84,
+    92
+   ],
+   "independent_marks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "coord_degrees": [
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     6,
+     6,
+     6,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     4,
+     0,
+     0,
+     0
+    ]
+   ],
+   "height_degree": 18,
+   "residual_basis": [
+    "dg"
+   ],
+   "residual_degrees": [
+    [
+     6,
+     6,
+     6,
+     4,
+     0,
+     0,
+     0
+    ]
+   ],
+   "delta_res": 22,
+   "closing_degree": [
+    6,
+    6,
+    6,
+    4,
+    0,
+    0,
+    0
+   ],
+   "closing_affine_degree": [
+    6,
+    6,
+    6,
+    4,
+    0,
+    0,
+    0
+   ],
+   "delta_close": 22,
+   "delta_res_affine": 22,
+   "delta_close_affine": 22,
+   "alpha_near": -7,
+   "alpha_sept": -18,
+   "equality_near": -179,
+   "equality_sept": -190
+  },
+  "type": 17,
+  "members": 1,
+  "C_atlas": 1,
+  "marks": [
+   "",
+   "abcd,abcf,abef",
+   "acdef,abceg",
+   ""
+  ],
+  "bank_members": 1,
+  "nominal_D": 2,
+  "rank_defect": 0,
+  "flat_near": 2,
+  "flat_sept": 0,
+  "flat_square_denom_sept": 1,
+  "calibrated_mass": 0.005267724262157197,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 3,
+  "ambient": 6,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": false,
+  "steps": [
+   [
+    "abcf",
+    "f"
+   ]
+  ],
+  "defining_degrees": [
+   0,
+   18,
+   40,
+   42
+  ],
+  "independent_marks": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "coord_degrees": [
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "height_degree": 9,
+  "residual_basis": [
+   "dg",
+   "bd"
+  ],
+  "residual_degrees": [
+   [
+    0,
+    0,
+    0,
+    2,
+    0,
+    2,
+    0
+   ],
+   [
+    4,
+    4,
+    4,
+    2,
+    0,
+    0,
+    0
+   ]
+  ],
+  "delta_res": 18,
+  "closing_degree": [
+   4,
+   4,
+   4,
+   0,
+   0,
+   2,
+   0
+  ],
+  "closing_affine_degree": [
+   4,
+   4,
+   4,
+   0,
+   0,
+   1,
+   0
+  ],
+  "delta_close": 14,
+  "delta_res_affine": 15,
+  "delta_close_affine": 13,
+  "alpha_near": -3,
+  "alpha_sept": -10,
+  "equality_near": -97,
+  "equality_sept": -104,
+  "conic": {
+   "D": 3,
+   "ambient": 6,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [
+    "g"
+   ],
+   "regular_seed": false,
+   "steps": [
+    [
+     "abcf",
+     "f"
+    ]
+   ],
+   "defining_degrees": [
+    0,
+    48,
+    40,
+    72
+   ],
+   "independent_marks": [
+    0,
+    2,
+    1,
+    3
+   ],
+   "coord_degrees": [
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     0,
+     4,
+     0
+    ]
+   ],
+   "height_degree": 16,
+   "residual_basis": [
+    "ad",
+    "bd"
+   ],
+   "residual_degrees": [
+    [
+     4,
+     4,
+     4,
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     2,
+     0,
+     0,
+     0
+    ]
+   ],
+   "delta_res": 28,
+   "closing_degree": [
+    6,
+    6,
+    6,
+    0,
+    0,
+    4,
+    0
+   ],
+   "closing_affine_degree": [
+    6,
+    6,
+    6,
+    0,
+    0,
+    4,
+    0
+   ],
+   "delta_close": 22,
+   "delta_res_affine": 26,
+   "delta_close_affine": 22,
+   "alpha_near": -8,
+   "alpha_sept": -19,
+   "equality_near": -162,
+   "equality_sept": -173
+  },
+  "type": 45,
+  "members": 1,
+  "C_atlas": 3,
+  "marks": [
+   "",
+   "abcf,adeg",
+   "abdef",
+   "abcdeg"
+  ],
+  "bank_members": 1,
+  "nominal_D": 3,
+  "rank_defect": 0,
+  "flat_near": 0,
+  "flat_sept": -2,
+  "flat_square_denom_sept": -1,
+  "calibrated_mass": 0.0010360792599679418,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 3,
+  "ambient": 5,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": false,
+  "steps": [
+   [
+    "abcf",
+    "f"
+   ],
+   [
+    "abdf",
+    "d"
+   ]
+  ],
+  "defining_degrees": [
+   0,
+   0,
+   74,
+   74
+  ],
+  "independent_marks": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "coord_degrees": [
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    6,
+    6,
+    6,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  ],
+  "height_degree": 18,
+  "residual_basis": [
+   "eg",
+   "be"
+  ],
+  "residual_degrees": [
+   [
+    0,
+    0,
+    0,
+    2,
+    2,
+    0,
+    0
+   ],
+   [
+    4,
+    4,
+    4,
+    2,
+    0,
+    0,
+    0
+   ]
+  ],
+  "delta_res": 18,
+  "closing_degree": [
+   4,
+   4,
+   4,
+   0,
+   2,
+   0,
+   0
+  ],
+  "closing_affine_degree": [
+   4,
+   4,
+   4,
+   0,
+   1,
+   0,
+   0
+  ],
+  "delta_close": 14,
+  "delta_res_affine": 15,
+  "delta_close_affine": 13,
+  "alpha_near": -3,
+  "alpha_sept": -10,
+  "equality_near": -147,
+  "equality_sept": -154,
+  "conic": {
+   "D": 3,
+   "ambient": 5,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [
+    "g"
+   ],
+   "regular_seed": false,
+   "steps": [
+    [
+     "abcf",
+     "f"
+    ],
+    [
+     "abdf",
+     "d"
+    ]
+   ],
+   "defining_degrees": [
+    0,
+    0,
+    74,
+    92
+   ],
+   "independent_marks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "coord_degrees": [
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     6,
+     6,
+     6,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     4,
+     0,
+     0
+    ]
+   ],
+   "height_degree": 18,
+   "residual_basis": [
+    "be",
+    "eg"
+   ],
+   "residual_degrees": [
+    [
+     4,
+     4,
+     4,
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     2,
+     4,
+     0,
+     0
+    ]
+   ],
+   "delta_res": 32,
+   "closing_degree": [
+    6,
+    6,
+    6,
+    0,
+    4,
+    0,
+    0
+   ],
+   "closing_affine_degree": [
+    6,
+    6,
+    6,
+    0,
+    4,
+    0,
+    0
+   ],
+   "delta_close": 22,
+   "delta_res_affine": 30,
+   "delta_close_affine": 22,
+   "alpha_near": -10,
+   "alpha_sept": -21,
+   "equality_near": -172,
+   "equality_sept": -183
+  },
+  "type": 39,
+  "members": 1,
+  "C_atlas": 3,
+  "marks": [
+   "",
+   "abcf,abdf",
+   "acdef,abcdg",
+   ""
+  ],
+  "bank_members": 1,
+  "nominal_D": 3,
+  "rank_defect": 0,
+  "flat_near": 0,
+  "flat_sept": -2,
+  "flat_square_denom_sept": -1,
+  "calibrated_mass": 4.32599574231161e-05,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 2,
+  "ambient": 5,
+  "rational_chart": false,
+  "seed": "abe",
+  "anchored": [],
+  "regular_seed": false,
+  "steps": [
+   [
+    "abef",
+    "f"
+   ],
+   [
+    "acef",
+    "c"
+   ]
+  ],
+  "defining_degrees": [
+   41,
+   0,
+   0,
+   41,
+   40,
+   64
+  ],
+  "independent_marks": [
+   1,
+   2,
+   4,
+   0,
+   3
+  ],
+  "coord_degrees": [
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    6,
+    6,
+    6,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  ],
+  "height_degree": 18,
+  "residual_basis": [
+   "df"
+  ],
+  "residual_degrees": [
+   [
+    4,
+    4,
+    4,
+    2,
+    0,
+    0,
+    0
+   ]
+  ],
+  "delta_res": 14,
+  "closing_degree": [
+   4,
+   4,
+   4,
+   0,
+   2,
+   0,
+   0
+  ],
+  "closing_affine_degree": [
+   4,
+   4,
+   4,
+   0,
+   1,
+   0,
+   0
+  ],
+  "delta_close": 14,
+  "delta_res_affine": 13,
+  "delta_close_affine": 13,
+  "alpha_near": -3,
+  "alpha_sept": -10,
+  "equality_near": -119,
+  "equality_sept": -126,
+  "conic": {
+   "D": 2,
+   "ambient": 5,
+   "rational_chart": false,
+   "seed": "abe",
+   "anchored": [
+    "g"
+   ],
+   "regular_seed": false,
+   "steps": [
+    [
+     "abef",
+     "f"
+    ],
+    [
+     "acef",
+     "c"
+    ]
+   ],
+   "defining_degrees": [
+    41,
+    0,
+    0,
+    68,
+    58,
+    82
+   ],
+   "independent_marks": [
+    1,
+    2,
+    0,
+    4,
+    3
+   ],
+   "coord_degrees": [
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     6,
+     6,
+     6,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     4,
+     0,
+     0
+    ]
+   ],
+   "height_degree": 18,
+   "residual_basis": [
+    "df"
+   ],
+   "residual_degrees": [
+    [
+     4,
+     4,
+     4,
+     2,
+     0,
+     0,
+     0
+    ]
+   ],
+   "delta_res": 14,
+   "closing_degree": [
+    6,
+    6,
+    6,
+    0,
+    4,
+    0,
+    0
+   ],
+   "closing_affine_degree": [
+    6,
+    6,
+    6,
+    0,
+    4,
+    0,
+    0
+   ],
+   "delta_close": 22,
+   "delta_res_affine": 13,
+   "delta_close_affine": 22,
+   "alpha_near": -3,
+   "alpha_sept": -14,
+   "equality_near": -164,
+   "equality_sept": -175
+  },
+  "type": 23,
+  "members": 1,
+  "C_atlas": 3,
+  "marks": [
+   "",
+   "abcd,abef,acef,bceg",
+   "abdeg,acdeg",
+   ""
+  ],
+  "bank_members": 1,
+  "nominal_D": 2,
+  "rank_defect": 1,
+  "flat_near": -2,
+  "flat_sept": -4,
+  "flat_square_denom_sept": -3,
+  "calibrated_mass": 2.432623092491695e-05,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 2,
+  "ambient": 5,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": false,
+  "steps": [
+   [
+    "abcd",
+    "d"
+   ],
+   [
+    "abcf",
+    "f"
+   ]
+  ],
+  "defining_degrees": [
+   0,
+   0,
+   38,
+   38,
+   40
+  ],
+  "independent_marks": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "coord_degrees": [
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  ],
+  "height_degree": 9,
+  "residual_basis": [
+   "bg"
+  ],
+  "residual_degrees": [
+   [
+    4,
+    4,
+    4,
+    0,
+    2,
+    0,
+    0
+   ]
+  ],
+  "delta_res": 14,
+  "closing_degree": [
+   4,
+   4,
+   4,
+   0,
+   2,
+   0,
+   0
+  ],
+  "closing_affine_degree": [
+   4,
+   4,
+   4,
+   0,
+   1,
+   0,
+   0
+  ],
+  "delta_close": 14,
+  "delta_res_affine": 13,
+  "delta_close_affine": 13,
+  "alpha_near": -3,
+  "alpha_sept": -10,
+  "equality_near": -113,
+  "equality_sept": -120,
+  "conic": {
+   "D": 2,
+   "ambient": 5,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [
+    "g"
+   ],
+   "regular_seed": false,
+   "steps": [
+    [
+     "abcd",
+     "d"
+    ],
+    [
+     "abcf",
+     "f"
+    ]
+   ],
+   "defining_degrees": [
+    0,
+    0,
+    38,
+    38,
+    64
+   ],
+   "independent_marks": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "coord_degrees": [
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     4,
+     0,
+     0
+    ]
+   ],
+   "height_degree": 16,
+   "residual_basis": [],
+   "residual_degrees": [],
+   "delta_res": 0,
+   "closing_degree": [
+    6,
+    6,
+    6,
+    0,
+    4,
+    0,
+    0
+   ],
+   "closing_affine_degree": [
+    6,
+    6,
+    6,
+    0,
+    4,
+    0,
+    0
+   ],
+   "delta_close": 22,
+   "delta_res_affine": 0,
+   "delta_close_affine": 22,
+   "alpha_near": 4,
+   "alpha_sept": -7,
+   "equality_near": -130,
+   "equality_sept": -141
+  },
+  "type": 19,
+  "members": 1,
+  "C_atlas": 2,
+  "marks": [
+   "",
+   "abcd,abcf,adef,bdef",
+   "acdeg",
+   ""
+  ],
+  "bank_members": 1,
+  "nominal_D": 2,
+  "rank_defect": 0,
+  "flat_near": 0,
+  "flat_sept": -2,
+  "flat_square_denom_sept": -1,
+  "calibrated_mass": 1.0942384793332446e-05,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 2,
+  "ambient": 5,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": false,
+  "steps": [
+   [
+    "abcd",
+    "d"
+   ],
+   [
+    "abcf",
+    "f"
+   ]
+  ],
+  "defining_degrees": [
+   0,
+   0,
+   28,
+   28,
+   50
+  ],
+  "independent_marks": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "coord_degrees": [
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  ],
+  "height_degree": 9,
+  "residual_basis": [
+   "cg"
+  ],
+  "residual_degrees": [
+   [
+    4,
+    4,
+    4,
+    0,
+    2,
+    0,
+    0
+   ]
+  ],
+  "delta_res": 14,
+  "closing_degree": [
+   4,
+   4,
+   4,
+   0,
+   2,
+   0,
+   0
+  ],
+  "closing_affine_degree": [
+   4,
+   4,
+   4,
+   0,
+   1,
+   0,
+   0
+  ],
+  "delta_close": 14,
+  "delta_res_affine": 13,
+  "delta_close_affine": 13,
+  "alpha_near": -3,
+  "alpha_sept": -10,
+  "equality_near": -103,
+  "equality_sept": -110,
+  "conic": {
+   "D": 2,
+   "ambient": 5,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [
+    "g"
+   ],
+   "regular_seed": false,
+   "steps": [
+    [
+     "abcd",
+     "d"
+    ],
+    [
+     "abcf",
+     "f"
+    ]
+   ],
+   "defining_degrees": [
+    0,
+    0,
+    58,
+    58,
+    50
+   ],
+   "independent_marks": [
+    0,
+    1,
+    4,
+    2,
+    3
+   ],
+   "coord_degrees": [
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     4,
+     0,
+     0
+    ]
+   ],
+   "height_degree": 16,
+   "residual_basis": [
+    "cg"
+   ],
+   "residual_degrees": [
+    [
+     4,
+     4,
+     4,
+     0,
+     4,
+     0,
+     0
+    ]
+   ],
+   "delta_res": 16,
+   "closing_degree": [
+    6,
+    6,
+    6,
+    0,
+    4,
+    0,
+    0
+   ],
+   "closing_affine_degree": [
+    6,
+    6,
+    6,
+    0,
+    4,
+    0,
+    0
+   ],
+   "delta_close": 22,
+   "delta_res_affine": 16,
+   "delta_close_affine": 22,
+   "alpha_near": -4,
+   "alpha_sept": -15,
+   "equality_near": -164,
+   "equality_sept": -175
+  },
+  "type": 20,
+  "members": 1,
+  "C_atlas": 2,
+  "marks": [
+   "",
+   "abcd,abcf,adeg,bdeg",
+   "acdef",
+   ""
+  ],
+  "bank_members": 1,
+  "nominal_D": 2,
+  "rank_defect": 0,
+  "flat_near": 0,
+  "flat_sept": -2,
+  "flat_square_denom_sept": -1,
+  "calibrated_mass": 0,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 4,
+  "ambient": 7,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": false,
+  "steps": [],
+  "defining_degrees": [
+   40,
+   40,
+   30
+  ],
+  "independent_marks": [
+   2,
+   0,
+   1
+  ],
+  "coord_degrees": [
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  ],
+  "height_degree": 6,
+  "residual_basis": [
+   "dg",
+   "ad",
+   "cg"
+  ],
+  "residual_degrees": [
+   [
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    2
+   ],
+   [
+    4,
+    4,
+    4,
+    2,
+    0,
+    0,
+    0
+   ],
+   [
+    4,
+    4,
+    4,
+    0,
+    0,
+    0,
+    2
+   ]
+  ],
+  "delta_res": 32,
+  "closing_degree": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   2
+  ],
+  "closing_affine_degree": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1
+  ],
+  "delta_close": 4,
+  "delta_res_affine": 28,
+  "delta_close_affine": 2,
+  "alpha_near": -8,
+  "alpha_sept": -10,
+  "equality_near": -112,
+  "equality_sept": -114,
+  "conic": {
+   "D": 4,
+   "ambient": 7,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [
+    "f",
+    "g"
+   ],
+   "regular_seed": false,
+   "steps": [],
+   "defining_degrees": [
+    58,
+    58,
+    48
+   ],
+   "independent_marks": [
+    2,
+    0,
+    1
+   ],
+   "coord_degrees": [
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     0,
+     4,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     0,
+     0,
+     4
+    ]
+   ],
+   "height_degree": 16,
+   "residual_basis": [
+    "cg"
+   ],
+   "residual_degrees": [
+    [
+     4,
+     4,
+     4,
+     0,
+     0,
+     0,
+     4
+    ]
+   ],
+   "delta_res": 16,
+   "closing_degree": [
+    8,
+    8,
+    8,
+    0,
+    0,
+    4,
+    4
+   ],
+   "closing_affine_degree": [
+    8,
+    8,
+    8,
+    0,
+    0,
+    4,
+    4
+   ],
+   "delta_close": 32,
+   "delta_res_affine": 16,
+   "delta_close_affine": 32,
+   "alpha_near": 0,
+   "alpha_sept": -16,
+   "equality_near": -158,
+   "equality_sept": -174
+  },
+  "type": 52,
+  "members": 6,
+  "C_atlas": 6,
+  "marks": [
+   "",
+   "",
+   "abcdf,abcef,abdeg",
+   ""
+  ],
+  "bank_members": 6,
+  "nominal_D": 4,
+  "rank_defect": 0,
+  "flat_near": -4,
+  "flat_sept": -6,
+  "flat_square_denom_sept": -5,
+  "calibrated_mass": 0.00010341976088228001,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 3,
+  "ambient": 6,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": false,
+  "steps": [
+   [
+    "abcd",
+    "d"
+   ]
+  ],
+  "defining_degrees": [
+   0,
+   40,
+   40,
+   40
+  ],
+  "independent_marks": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "coord_degrees": [
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "height_degree": 9,
+  "residual_basis": [
+   "be",
+   "bg"
+  ],
+  "residual_degrees": [
+   [
+    4,
+    4,
+    4,
+    2,
+    0,
+    0,
+    0
+   ],
+   [
+    4,
+    4,
+    4,
+    0,
+    0,
+    2,
+    0
+   ]
+  ],
+  "delta_res": 28,
+  "closing_degree": [
+   0,
+   0,
+   0,
+   0,
+   2,
+   2,
+   0
+  ],
+  "closing_affine_degree": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0
+  ],
+  "delta_close": 4,
+  "delta_res_affine": 26,
+  "delta_close_affine": 2,
+  "alpha_near": -8,
+  "alpha_sept": -10,
+  "equality_near": -122,
+  "equality_sept": -124,
+  "conic": {
+   "D": 3,
+   "ambient": 6,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [
+    "f",
+    "g"
+   ],
+   "regular_seed": false,
+   "steps": [
+    [
+     "abcd",
+     "d"
+    ]
+   ],
+   "defining_degrees": [
+    0,
+    58,
+    64,
+    64
+   ],
+   "independent_marks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "coord_degrees": [
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     4,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     0,
+     4,
+     0
+    ]
+   ],
+   "height_degree": 16,
+   "residual_basis": [],
+   "residual_degrees": [],
+   "delta_res": 0,
+   "closing_degree": [
+    8,
+    8,
+    8,
+    0,
+    4,
+    4,
+    0
+   ],
+   "closing_affine_degree": [
+    8,
+    8,
+    8,
+    0,
+    4,
+    4,
+    0
+   ],
+   "delta_close": 32,
+   "delta_res_affine": 0,
+   "delta_close_affine": 32,
+   "alpha_near": 6,
+   "alpha_sept": -10,
+   "equality_near": -174,
+   "equality_sept": -190
+  },
+  "type": 25,
+  "members": 1,
+  "C_atlas": 3,
+  "marks": [
+   "",
+   "abcd",
+   "abcef,abdef,acdeg",
+   ""
+  ],
+  "bank_members": 1,
+  "nominal_D": 3,
+  "rank_defect": 0,
+  "flat_near": 0,
+  "flat_sept": -2,
+  "flat_square_denom_sept": -1,
+  "calibrated_mass": 9.747406028935904e-05,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 3,
+  "ambient": 5,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": false,
+  "steps": [
+   [
+    "abcd",
+    "d"
+   ],
+   [
+    "abce",
+    "e"
+   ]
+  ],
+  "defining_degrees": [
+   0,
+   0,
+   50,
+   50
+  ],
+  "independent_marks": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "coord_degrees": [
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  ],
+  "height_degree": 9,
+  "residual_basis": [
+   "bg",
+   "cf"
+  ],
+  "residual_degrees": [
+   [
+    4,
+    4,
+    4,
+    0,
+    2,
+    0,
+    0
+   ],
+   [
+    4,
+    4,
+    4,
+    2,
+    0,
+    0,
+    0
+   ]
+  ],
+  "delta_res": 28,
+  "closing_degree": [
+   0,
+   0,
+   0,
+   2,
+   2,
+   0,
+   0
+  ],
+  "closing_affine_degree": [
+   0,
+   0,
+   0,
+   1,
+   1,
+   0,
+   0
+  ],
+  "delta_close": 4,
+  "delta_res_affine": 26,
+  "delta_close_affine": 2,
+  "alpha_near": -8,
+  "alpha_sept": -10,
+  "equality_near": -104,
+  "equality_sept": -106,
+  "conic": {
+   "D": 3,
+   "ambient": 5,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [
+    "f",
+    "g"
+   ],
+   "regular_seed": false,
+   "steps": [
+    [
+     "abcd",
+     "d"
+    ],
+    [
+     "abce",
+     "e"
+    ]
+   ],
+   "defining_degrees": [
+    0,
+    0,
+    68,
+    68
+   ],
+   "independent_marks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "coord_degrees": [
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     4,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     4,
+     0,
+     0
+    ]
+   ],
+   "height_degree": 16,
+   "residual_basis": [
+    "cf"
+   ],
+   "residual_degrees": [
+    [
+     4,
+     4,
+     4,
+     4,
+     0,
+     0,
+     0
+    ]
+   ],
+   "delta_res": 16,
+   "closing_degree": [
+    8,
+    8,
+    8,
+    4,
+    4,
+    0,
+    0
+   ],
+   "closing_affine_degree": [
+    8,
+    8,
+    8,
+    4,
+    4,
+    0,
+    0
+   ],
+   "delta_close": 32,
+   "delta_res_affine": 16,
+   "delta_close_affine": 32,
+   "alpha_near": -2,
+   "alpha_sept": -18,
+   "equality_near": -134,
+   "equality_sept": -150
+  },
+  "type": 13,
+  "members": 2,
+  "C_atlas": 3,
+  "marks": [
+   "",
+   "abcd,abce",
+   "abdef,acdeg",
+   ""
+  ],
+  "bank_members": 2,
+  "nominal_D": 3,
+  "rank_defect": 0,
+  "flat_near": 0,
+  "flat_sept": -2,
+  "flat_square_denom_sept": -1,
+  "calibrated_mass": 2.923799094045502e-05,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 3,
+  "ambient": 6,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": false,
+  "steps": [
+   [
+    "abcd",
+    "d"
+   ]
+  ],
+  "defining_degrees": [
+   0,
+   16,
+   40,
+   40,
+   40
+  ],
+  "independent_marks": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "coord_degrees": [
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "height_degree": 9,
+  "residual_basis": [
+   "ae",
+   "dg"
+  ],
+  "residual_degrees": [
+   [
+    4,
+    4,
+    4,
+    2,
+    0,
+    0,
+    0
+   ],
+   [
+    4,
+    4,
+    4,
+    0,
+    0,
+    2,
+    0
+   ]
+  ],
+  "delta_res": 28,
+  "closing_degree": [
+   0,
+   0,
+   0,
+   0,
+   2,
+   2,
+   0
+  ],
+  "closing_affine_degree": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0
+  ],
+  "delta_close": 4,
+  "delta_res_affine": 26,
+  "delta_close_affine": 2,
+  "alpha_near": -8,
+  "alpha_sept": -10,
+  "equality_near": -98,
+  "equality_sept": -100,
+  "conic": {
+   "D": 3,
+   "ambient": 6,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [
+    "f",
+    "g"
+   ],
+   "regular_seed": false,
+   "steps": [
+    [
+     "abcd",
+     "d"
+    ]
+   ],
+   "defining_degrees": [
+    0,
+    46,
+    64,
+    64,
+    58
+   ],
+   "independent_marks": [
+    0,
+    1,
+    4,
+    2
+   ],
+   "coord_degrees": [
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     4,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     0,
+     4,
+     0
+    ]
+   ],
+   "height_degree": 16,
+   "residual_basis": [
+    "dg"
+   ],
+   "residual_degrees": [
+    [
+     6,
+     6,
+     6,
+     0,
+     0,
+     4,
+     0
+    ]
+   ],
+   "delta_res": 22,
+   "closing_degree": [
+    8,
+    8,
+    8,
+    0,
+    4,
+    4,
+    0
+   ],
+   "closing_affine_degree": [
+    8,
+    8,
+    8,
+    0,
+    4,
+    4,
+    0
+   ],
+   "delta_close": 32,
+   "delta_res_affine": 22,
+   "delta_close_affine": 32,
+   "alpha_near": -5,
+   "alpha_sept": -21,
+   "equality_near": -167,
+   "equality_sept": -183
+  },
+  "type": 24,
+  "members": 2,
+  "C_atlas": 3,
+  "marks": [
+   "",
+   "abcd,abef",
+   "acdef,bcdef,abceg",
+   ""
+  ],
+  "bank_members": 2,
+  "nominal_D": 3,
+  "rank_defect": 1,
+  "flat_near": 0,
+  "flat_sept": -2,
+  "flat_square_denom_sept": -1,
+  "calibrated_mass": 1.8910737898669688e-06,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 4,
+  "ambient": 6,
+  "rational_chart": false,
+  "seed": "abf",
+  "anchored": [],
+  "regular_seed": true,
+  "steps": [],
+  "defining_degrees": [
+   0,
+   16,
+   14
+  ],
+  "independent_marks": [
+   0,
+   2,
+   1
+  ],
+  "coord_degrees": [
+   [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "height_degree": 4,
+  "residual_basis": [
+   "ac",
+   "ad",
+   "cd",
+   "ce",
+   "cg",
+   "eg",
+   "be"
+  ],
+  "residual_degrees": [
+   [
+    2,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    2,
+    2,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    2,
+    0,
+    2,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    2,
+    0,
+    0,
+    2,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    2,
+    2,
+    0
+   ],
+   [
+    2,
+    2,
+    0,
+    0,
+    2,
+    0,
+    0
+   ]
+  ],
+  "delta_res": 30,
+  "closing_degree": [
+   4,
+   2,
+   0,
+   0,
+   0,
+   2,
+   0
+  ],
+  "closing_affine_degree": [
+   3,
+   2,
+   0,
+   0,
+   0,
+   1,
+   0
+  ],
+  "delta_close": 8,
+  "delta_res_affine": 17,
+  "delta_close_affine": 6,
+  "alpha_near": -7,
+  "alpha_sept": -11,
+  "equality_near": -33,
+  "equality_sept": -37,
+  "conic": {
+   "D": 4,
+   "ambient": 6,
+   "rational_chart": false,
+   "seed": "abf",
+   "anchored": [
+    "g"
+   ],
+   "regular_seed": true,
+   "steps": [],
+   "defining_degrees": [
+    0,
+    16,
+    36
+   ],
+   "independent_marks": [
+    0,
+    1,
+    2
+   ],
+   "coord_degrees": [
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     0,
+     0,
+     0,
+     4,
+     0
+    ]
+   ],
+   "height_degree": 12,
+   "residual_basis": [
+    "ac",
+    "ce",
+    "bc",
+    "be",
+    "eg"
+   ],
+   "residual_degrees": [
+    [
+     2,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     2,
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     0,
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     0,
+     0,
+     2,
+     4,
+     0
+    ]
+   ],
+   "delta_res": 34,
+   "closing_degree": [
+    4,
+    4,
+    0,
+    0,
+    0,
+    4,
+    0
+   ],
+   "closing_affine_degree": [
+    4,
+    4,
+    0,
+    0,
+    0,
+    4,
+    0
+   ],
+   "delta_close": 12,
+   "delta_res_affine": 27,
+   "delta_close_affine": 12,
+   "alpha_near": -9,
+   "alpha_sept": -15,
+   "equality_near": -57,
+   "equality_sept": -63
+  },
+  "type": 12,
+  "members": 1,
+  "C_atlas": 7,
+  "marks": [
+   "abf",
+   "",
+   "acdef,abcdg",
+   ""
+  ],
+  "bank_members": 1,
+  "nominal_D": 4,
+  "rank_defect": 0,
+  "flat_near": -6,
+  "flat_sept": -8,
+  "flat_square_denom_sept": -7,
+  "calibrated_mass": 0.001245374396470292,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 3,
+  "ambient": 6,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": false,
+  "steps": [
+   [
+    "abcf",
+    "f"
+   ]
+  ],
+  "defining_degrees": [
+   0,
+   18,
+   40,
+   40
+  ],
+  "independent_marks": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "coord_degrees": [
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "height_degree": 9,
+  "residual_basis": [
+   "bd",
+   "ce"
+  ],
+  "residual_degrees": [
+   [
+    4,
+    4,
+    4,
+    2,
+    0,
+    0,
+    0
+   ],
+   [
+    4,
+    4,
+    4,
+    0,
+    2,
+    0,
+    0
+   ]
+  ],
+  "delta_res": 28,
+  "closing_degree": [
+   4,
+   4,
+   4,
+   0,
+   0,
+   2,
+   0
+  ],
+  "closing_affine_degree": [
+   4,
+   4,
+   4,
+   0,
+   0,
+   1,
+   0
+  ],
+  "delta_close": 14,
+  "delta_res_affine": 26,
+  "delta_close_affine": 13,
+  "alpha_near": -8,
+  "alpha_sept": -15,
+  "equality_near": -100,
+  "equality_sept": -107,
+  "conic": {
+   "D": 3,
+   "ambient": 6,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [
+    "g"
+   ],
+   "regular_seed": false,
+   "steps": [
+    [
+     "abcf",
+     "f"
+    ]
+   ],
+   "defining_degrees": [
+    0,
+    48,
+    40,
+    58
+   ],
+   "independent_marks": [
+    0,
+    2,
+    1,
+    3
+   ],
+   "coord_degrees": [
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     0,
+     4,
+     0
+    ]
+   ],
+   "height_degree": 16,
+   "residual_basis": [
+    "ce"
+   ],
+   "residual_degrees": [
+    [
+     4,
+     4,
+     4,
+     0,
+     2,
+     0,
+     0
+    ]
+   ],
+   "delta_res": 14,
+   "closing_degree": [
+    6,
+    6,
+    6,
+    0,
+    0,
+    4,
+    0
+   ],
+   "closing_affine_degree": [
+    6,
+    6,
+    6,
+    0,
+    0,
+    4,
+    0
+   ],
+   "delta_close": 22,
+   "delta_res_affine": 13,
+   "delta_close_affine": 22,
+   "alpha_near": -1,
+   "alpha_sept": -12,
+   "equality_near": -141,
+   "equality_sept": -152
+  },
+  "type": 44,
+  "members": 1,
+  "C_atlas": 2,
+  "marks": [
+   "",
+   "abcf,adeg",
+   "abdef,abcdg",
+   ""
+  ],
+  "bank_members": 1,
+  "nominal_D": 3,
+  "rank_defect": 0,
+  "flat_near": 2,
+  "flat_sept": 0,
+  "flat_square_denom_sept": 1,
+  "calibrated_mass": 0.0020820837351303925,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 3,
+  "ambient": 6,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": false,
+  "steps": [
+   [
+    "abcf",
+    "f"
+   ]
+  ],
+  "defining_degrees": [
+   0,
+   40,
+   40,
+   40
+  ],
+  "independent_marks": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "coord_degrees": [
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "height_degree": 9,
+  "residual_basis": [
+   "ad",
+   "bd"
+  ],
+  "residual_degrees": [
+   [
+    4,
+    4,
+    4,
+    2,
+    0,
+    0,
+    0
+   ],
+   [
+    4,
+    4,
+    4,
+    2,
+    0,
+    0,
+    0
+   ]
+  ],
+  "delta_res": 28,
+  "closing_degree": [
+   4,
+   4,
+   4,
+   0,
+   0,
+   2,
+   0
+  ],
+  "closing_affine_degree": [
+   4,
+   4,
+   4,
+   0,
+   0,
+   1,
+   0
+  ],
+  "delta_close": 14,
+  "delta_res_affine": 26,
+  "delta_close_affine": 13,
+  "alpha_near": -8,
+  "alpha_sept": -15,
+  "equality_near": -122,
+  "equality_sept": -129,
+  "conic": {
+   "D": 3,
+   "ambient": 6,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [
+    "g"
+   ],
+   "regular_seed": false,
+   "steps": [
+    [
+     "abcf",
+     "f"
+    ]
+   ],
+   "defining_degrees": [
+    0,
+    40,
+    58,
+    58
+   ],
+   "independent_marks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "coord_degrees": [
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     0,
+     4,
+     0
+    ]
+   ],
+   "height_degree": 16,
+   "residual_basis": [],
+   "residual_degrees": [],
+   "delta_res": 0,
+   "closing_degree": [
+    6,
+    6,
+    6,
+    0,
+    0,
+    4,
+    0
+   ],
+   "closing_affine_degree": [
+    6,
+    6,
+    6,
+    0,
+    0,
+    4,
+    0
+   ],
+   "delta_close": 22,
+   "delta_res_affine": 0,
+   "delta_close_affine": 22,
+   "alpha_near": 6,
+   "alpha_sept": -5,
+   "equality_near": -144,
+   "equality_sept": -155
+  },
+  "type": 46,
+  "members": 1,
+  "C_atlas": 2,
+  "marks": [
+   "",
+   "abcf",
+   "abdef,abcdg,abceg",
+   ""
+  ],
+  "bank_members": 1,
+  "nominal_D": 3,
+  "rank_defect": 0,
+  "flat_near": 2,
+  "flat_sept": 0,
+  "flat_square_denom_sept": 1,
+  "calibrated_mass": 0.0010896656176807664,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 3,
+  "ambient": 6,
+  "rational_chart": false,
+  "seed": "abf",
+  "anchored": [],
+  "regular_seed": true,
+  "steps": [],
+  "defining_degrees": [
+   0,
+   12,
+   12,
+   10,
+   14
+  ],
+  "independent_marks": [
+   0,
+   3,
+   1,
+   2
+  ],
+  "coord_degrees": [
+   [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "height_degree": 4,
+  "residual_basis": [
+   "ac",
+   "ae",
+   "ce",
+   "cf",
+   "df",
+   "ef"
+  ],
+  "residual_degrees": [
+   [
+    2,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    2,
+    0,
+    2,
+    0,
+    0
+   ],
+   [
+    4,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    4,
+    2,
+    0,
+    2,
+    0,
+    0,
+    0
+   ],
+   [
+    4,
+    2,
+    0,
+    0,
+    2,
+    0,
+    0
+   ]
+  ],
+  "delta_res": 36,
+  "closing_degree": [
+   4,
+   2,
+   0,
+   0,
+   0,
+   2,
+   0
+  ],
+  "closing_affine_degree": [
+   3,
+   2,
+   0,
+   0,
+   0,
+   1,
+   0
+  ],
+  "delta_close": 8,
+  "delta_res_affine": 24,
+  "delta_close_affine": 6,
+  "alpha_near": -12,
+  "alpha_sept": -16,
+  "equality_near": -40,
+  "equality_sept": -44,
+  "conic": {
+   "D": 3,
+   "ambient": 6,
+   "rational_chart": false,
+   "seed": "abf",
+   "anchored": [
+    "g"
+   ],
+   "regular_seed": true,
+   "steps": [],
+   "defining_degrees": [
+    0,
+    12,
+    34,
+    32,
+    36
+   ],
+   "independent_marks": [
+    0,
+    1,
+    3,
+    2
+   ],
+   "coord_degrees": [
+    [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     0,
+     0,
+     0,
+     4,
+     0
+    ]
+   ],
+   "height_degree": 12,
+   "residual_basis": [
+    "ac",
+    "ce",
+    "cf",
+    "df",
+    "ef"
+   ],
+   "residual_degrees": [
+    [
+     2,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     2,
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     4,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     2,
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     2,
+     0,
+     0,
+     2,
+     0,
+     0
+    ]
+   ],
+   "delta_res": 32,
+   "closing_degree": [
+    4,
+    4,
+    0,
+    0,
+    0,
+    4,
+    0
+   ],
+   "closing_affine_degree": [
+    4,
+    4,
+    0,
+    0,
+    0,
+    4,
+    0
+   ],
+   "delta_close": 12,
+   "delta_res_affine": 22,
+   "delta_close_affine": 12,
+   "alpha_near": -10,
+   "alpha_sept": -16,
+   "equality_near": -82,
+   "equality_sept": -88
+  },
+  "type": 6,
+  "members": 1,
+  "C_atlas": 6,
+  "marks": [
+   "abf",
+   "abcd,abeg",
+   "acdeg,bcdeg",
+   ""
+  ],
+  "bank_members": 1,
+  "nominal_D": 3,
+  "rank_defect": 1,
+  "flat_near": -6,
+  "flat_sept": -8,
+  "flat_square_denom_sept": -7,
+  "calibrated_mass": 0.00031063075161341273,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 3,
+  "ambient": 6,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": false,
+  "steps": [
+   [
+    "abcf",
+    "f"
+   ]
+  ],
+  "defining_degrees": [
+   0,
+   28,
+   40,
+   40
+  ],
+  "independent_marks": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "coord_degrees": [
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "height_degree": 9,
+  "residual_basis": [
+   "eg",
+   "ad",
+   "bd"
+  ],
+  "residual_degrees": [
+   [
+    0,
+    0,
+    0,
+    0,
+    2,
+    2,
+    0
+   ],
+   [
+    4,
+    4,
+    4,
+    2,
+    0,
+    0,
+    0
+   ],
+   [
+    4,
+    4,
+    4,
+    2,
+    0,
+    0,
+    0
+   ]
+  ],
+  "delta_res": 32,
+  "closing_degree": [
+   4,
+   4,
+   4,
+   0,
+   0,
+   2,
+   0
+  ],
+  "closing_affine_degree": [
+   4,
+   4,
+   4,
+   0,
+   0,
+   1,
+   0
+  ],
+  "delta_close": 14,
+  "delta_res_affine": 28,
+  "delta_close_affine": 13,
+  "alpha_near": -10,
+  "alpha_sept": -17,
+  "equality_near": -112,
+  "equality_sept": -119,
+  "conic": {
+   "D": 3,
+   "ambient": 6,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [
+    "g"
+   ],
+   "regular_seed": false,
+   "steps": [
+    [
+     "abcf",
+     "f"
+    ]
+   ],
+   "defining_degrees": [
+    0,
+    28,
+    40,
+    58
+   ],
+   "independent_marks": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "coord_degrees": [
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     0,
+     4,
+     0
+    ]
+   ],
+   "height_degree": 16,
+   "residual_basis": [
+    "eg"
+   ],
+   "residual_degrees": [
+    [
+     4,
+     4,
+     4,
+     0,
+     2,
+     4,
+     0
+    ]
+   ],
+   "delta_res": 18,
+   "closing_degree": [
+    6,
+    6,
+    6,
+    0,
+    0,
+    4,
+    0
+   ],
+   "closing_affine_degree": [
+    6,
+    6,
+    6,
+    0,
+    0,
+    4,
+    0
+   ],
+   "delta_close": 22,
+   "delta_res_affine": 17,
+   "delta_close_affine": 22,
+   "alpha_near": -3,
+   "alpha_sept": -14,
+   "equality_near": -123,
+   "equality_sept": -134
+  },
+  "type": 43,
+  "members": 1,
+  "C_atlas": 4,
+  "marks": [
+   "",
+   "abcf,adef",
+   "bcdef,abcdg",
+   ""
+  ],
+  "bank_members": 1,
+  "nominal_D": 3,
+  "rank_defect": 0,
+  "flat_near": -2,
+  "flat_sept": -4,
+  "flat_square_denom_sept": -3,
+  "calibrated_mass": 0.0003246512299759639,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 4,
+  "ambient": 6,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": false,
+  "steps": [
+   [
+    "abcf",
+    "f"
+   ]
+  ],
+  "defining_degrees": [
+   0,
+   40,
+   30
+  ],
+  "independent_marks": [
+   0,
+   2,
+   1
+  ],
+  "coord_degrees": [
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "height_degree": 9,
+  "residual_basis": [
+   "dg",
+   "ad",
+   "bd",
+   "bg"
+  ],
+  "residual_degrees": [
+   [
+    0,
+    0,
+    0,
+    2,
+    0,
+    2,
+    0
+   ],
+   [
+    4,
+    4,
+    4,
+    2,
+    0,
+    0,
+    0
+   ],
+   [
+    4,
+    4,
+    4,
+    2,
+    0,
+    0,
+    0
+   ],
+   [
+    4,
+    4,
+    4,
+    0,
+    0,
+    2,
+    0
+   ]
+  ],
+  "delta_res": 46,
+  "closing_degree": [
+   4,
+   4,
+   4,
+   0,
+   0,
+   2,
+   0
+  ],
+  "closing_affine_degree": [
+   4,
+   4,
+   4,
+   0,
+   0,
+   1,
+   0
+  ],
+  "delta_close": 14,
+  "delta_res_affine": 41,
+  "delta_close_affine": 13,
+  "alpha_near": -15,
+  "alpha_sept": -22,
+  "equality_near": -81,
+  "equality_sept": -88,
+  "conic": {
+   "D": 4,
+   "ambient": 6,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [
+    "g"
+   ],
+   "regular_seed": false,
+   "steps": [
+    [
+     "abcf",
+     "f"
+    ]
+   ],
+   "defining_degrees": [
+    0,
+    40,
+    48
+   ],
+   "independent_marks": [
+    0,
+    1,
+    2
+   ],
+   "coord_degrees": [
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     0,
+     4,
+     0
+    ]
+   ],
+   "height_degree": 16,
+   "residual_basis": [
+    "ad",
+    "bd",
+    "cd"
+   ],
+   "residual_degrees": [
+    [
+     4,
+     4,
+     4,
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     2,
+     0,
+     0,
+     0
+    ]
+   ],
+   "delta_res": 42,
+   "closing_degree": [
+    6,
+    6,
+    6,
+    0,
+    0,
+    4,
+    0
+   ],
+   "closing_affine_degree": [
+    6,
+    6,
+    6,
+    0,
+    0,
+    4,
+    0
+   ],
+   "delta_close": 22,
+   "delta_res_affine": 39,
+   "delta_close_affine": 22,
+   "alpha_near": -13,
+   "alpha_sept": -24,
+   "equality_near": -97,
+   "equality_sept": -108
+  },
+  "type": 49,
+  "members": 4,
+  "C_atlas": 6,
+  "marks": [
+   "",
+   "abcf",
+   "abdef,acdeg",
+   ""
+  ],
+  "bank_members": 4,
+  "nominal_D": 4,
+  "rank_defect": 0,
+  "flat_near": -4,
+  "flat_sept": -6,
+  "flat_square_denom_sept": -5,
+  "calibrated_mass": 0.00016584271441340403,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 4,
+  "ambient": 6,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": false,
+  "steps": [
+   [
+    "abcf",
+    "f"
+   ]
+  ],
+  "defining_degrees": [
+   0,
+   40,
+   42
+  ],
+  "independent_marks": [
+   0,
+   1,
+   2
+  ],
+  "coord_degrees": [
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "height_degree": 9,
+  "residual_basis": [
+   "dg",
+   "ad",
+   "ag",
+   "bd"
+  ],
+  "residual_degrees": [
+   [
+    0,
+    0,
+    0,
+    2,
+    0,
+    2,
+    0
+   ],
+   [
+    4,
+    4,
+    4,
+    2,
+    0,
+    0,
+    0
+   ],
+   [
+    4,
+    4,
+    4,
+    0,
+    0,
+    2,
+    0
+   ],
+   [
+    4,
+    4,
+    4,
+    2,
+    0,
+    0,
+    0
+   ]
+  ],
+  "delta_res": 46,
+  "closing_degree": [
+   4,
+   4,
+   4,
+   0,
+   0,
+   2,
+   0
+  ],
+  "closing_affine_degree": [
+   4,
+   4,
+   4,
+   0,
+   0,
+   1,
+   0
+  ],
+  "delta_close": 14,
+  "delta_res_affine": 41,
+  "delta_close_affine": 13,
+  "alpha_near": -15,
+  "alpha_sept": -22,
+  "equality_near": -93,
+  "equality_sept": -100,
+  "conic": {
+   "D": 4,
+   "ambient": 6,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [
+    "g"
+   ],
+   "regular_seed": false,
+   "steps": [
+    [
+     "abcf",
+     "f"
+    ]
+   ],
+   "defining_degrees": [
+    0,
+    40,
+    72
+   ],
+   "independent_marks": [
+    0,
+    1,
+    2
+   ],
+   "coord_degrees": [
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     0,
+     4,
+     0
+    ]
+   ],
+   "height_degree": 16,
+   "residual_basis": [
+    "ad",
+    "bd",
+    "cd"
+   ],
+   "residual_degrees": [
+    [
+     4,
+     4,
+     4,
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     2,
+     0,
+     0,
+     0
+    ]
+   ],
+   "delta_res": 42,
+   "closing_degree": [
+    6,
+    6,
+    6,
+    0,
+    0,
+    4,
+    0
+   ],
+   "closing_affine_degree": [
+    6,
+    6,
+    6,
+    0,
+    0,
+    4,
+    0
+   ],
+   "delta_close": 22,
+   "delta_res_affine": 39,
+   "delta_close_affine": 22,
+   "alpha_near": -13,
+   "alpha_sept": -24,
+   "equality_near": -121,
+   "equality_sept": -132
+  },
+  "type": 50,
+  "members": 1,
+  "C_atlas": 6,
+  "marks": [
+   "",
+   "abcf",
+   "abdef",
+   "abcdeg"
+  ],
+  "bank_members": 1,
+  "nominal_D": 4,
+  "rank_defect": 0,
+  "flat_near": -4,
+  "flat_sept": -6,
+  "flat_square_denom_sept": -5,
+  "calibrated_mass": 6.675928363258322e-05,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 4,
+  "ambient": 6,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": false,
+  "steps": [
+   [
+    "abcf",
+    "f"
+   ]
+  ],
+  "defining_degrees": [
+   0,
+   40,
+   40
+  ],
+  "independent_marks": [
+   0,
+   1,
+   2
+  ],
+  "coord_degrees": [
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "height_degree": 9,
+  "residual_basis": [
+   "eg",
+   "ad",
+   "bd",
+   "ce"
+  ],
+  "residual_degrees": [
+   [
+    0,
+    0,
+    0,
+    0,
+    2,
+    2,
+    0
+   ],
+   [
+    4,
+    4,
+    4,
+    2,
+    0,
+    0,
+    0
+   ],
+   [
+    4,
+    4,
+    4,
+    2,
+    0,
+    0,
+    0
+   ],
+   [
+    4,
+    4,
+    4,
+    0,
+    2,
+    0,
+    0
+   ]
+  ],
+  "delta_res": 46,
+  "closing_degree": [
+   4,
+   4,
+   4,
+   0,
+   0,
+   2,
+   0
+  ],
+  "closing_affine_degree": [
+   4,
+   4,
+   4,
+   0,
+   0,
+   1,
+   0
+  ],
+  "delta_close": 14,
+  "delta_res_affine": 41,
+  "delta_close_affine": 13,
+  "alpha_near": -15,
+  "alpha_sept": -22,
+  "equality_near": -91,
+  "equality_sept": -98,
+  "conic": {
+   "D": 4,
+   "ambient": 6,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [
+    "g"
+   ],
+   "regular_seed": false,
+   "steps": [
+    [
+     "abcf",
+     "f"
+    ]
+   ],
+   "defining_degrees": [
+    0,
+    40,
+    58
+   ],
+   "independent_marks": [
+    0,
+    1,
+    2
+   ],
+   "coord_degrees": [
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     0,
+     4,
+     0
+    ]
+   ],
+   "height_degree": 16,
+   "residual_basis": [
+    "ce",
+    "eg"
+   ],
+   "residual_degrees": [
+    [
+     4,
+     4,
+     4,
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     2,
+     4,
+     0
+    ]
+   ],
+   "delta_res": 32,
+   "closing_degree": [
+    6,
+    6,
+    6,
+    0,
+    0,
+    4,
+    0
+   ],
+   "closing_affine_degree": [
+    6,
+    6,
+    6,
+    0,
+    0,
+    4,
+    0
+   ],
+   "delta_close": 22,
+   "delta_res_affine": 30,
+   "delta_close_affine": 22,
+   "alpha_near": -8,
+   "alpha_sept": -19,
+   "equality_near": -102,
+   "equality_sept": -113
+  },
+  "type": 48,
+  "members": 2,
+  "C_atlas": 6,
+  "marks": [
+   "",
+   "abcf",
+   "abdef,abcdg",
+   ""
+  ],
+  "bank_members": 2,
+  "nominal_D": 4,
+  "rank_defect": 0,
+  "flat_near": -4,
+  "flat_sept": -6,
+  "flat_square_denom_sept": -5,
+  "calibrated_mass": 2.447570011324724e-05,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 4,
+  "ambient": 6,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": false,
+  "steps": [
+   [
+    "abcd",
+    "d"
+   ]
+  ],
+  "defining_degrees": [
+   0,
+   40,
+   40
+  ],
+  "independent_marks": [
+   0,
+   1,
+   2
+  ],
+  "coord_degrees": [
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "height_degree": 9,
+  "residual_basis": [
+   "ae",
+   "be",
+   "cg",
+   "df"
+  ],
+  "residual_degrees": [
+   [
+    4,
+    4,
+    4,
+    2,
+    0,
+    0,
+    0
+   ],
+   [
+    4,
+    4,
+    4,
+    2,
+    0,
+    0,
+    0
+   ],
+   [
+    4,
+    4,
+    4,
+    0,
+    0,
+    2,
+    0
+   ],
+   [
+    4,
+    4,
+    4,
+    0,
+    2,
+    0,
+    0
+   ]
+  ],
+  "delta_res": 56,
+  "closing_degree": [
+   0,
+   0,
+   0,
+   0,
+   2,
+   2,
+   0
+  ],
+  "closing_affine_degree": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0
+  ],
+  "delta_close": 4,
+  "delta_res_affine": 52,
+  "delta_close_affine": 2,
+  "alpha_near": -20,
+  "alpha_sept": -22,
+  "equality_near": -96,
+  "equality_sept": -98,
+  "conic": {
+   "D": 4,
+   "ambient": 6,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [
+    "f",
+    "g"
+   ],
+   "regular_seed": false,
+   "steps": [
+    [
+     "abcd",
+     "d"
+    ]
+   ],
+   "defining_degrees": [
+    0,
+    58,
+    64
+   ],
+   "independent_marks": [
+    0,
+    1,
+    2
+   ],
+   "coord_degrees": [
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     4,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     0,
+     4,
+     0
+    ]
+   ],
+   "height_degree": 16,
+   "residual_basis": [
+    "cg",
+    "df"
+   ],
+   "residual_degrees": [
+    [
+     4,
+     4,
+     4,
+     0,
+     0,
+     4,
+     0
+    ],
+    [
+     6,
+     6,
+     6,
+     0,
+     4,
+     0,
+     0
+    ]
+   ],
+   "delta_res": 38,
+   "closing_degree": [
+    8,
+    8,
+    8,
+    0,
+    4,
+    4,
+    0
+   ],
+   "closing_affine_degree": [
+    8,
+    8,
+    8,
+    0,
+    4,
+    4,
+    0
+   ],
+   "delta_close": 32,
+   "delta_res_affine": 38,
+   "delta_close_affine": 32,
+   "alpha_near": -11,
+   "alpha_sept": -27,
+   "equality_near": -129,
+   "equality_sept": -145
+  },
+  "type": 26,
+  "members": 12,
+  "C_atlas": 6,
+  "marks": [
+   "",
+   "abcd",
+   "abcef,abdeg",
+   ""
+  ],
+  "bank_members": 6,
+  "nominal_D": 4,
+  "rank_defect": 0,
+  "flat_near": -4,
+  "flat_sept": -6,
+  "flat_square_denom_sept": -5,
+  "calibrated_mass": 0.0010020406172774365,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 5,
+  "ambient": 7,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": false,
+  "steps": [],
+  "defining_degrees": [
+   40,
+   40
+  ],
+  "independent_marks": [
+   0,
+   1
+  ],
+  "coord_degrees": [
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  ],
+  "height_degree": 6,
+  "residual_basis": [
+   "de",
+   "dg",
+   "ef",
+   "ad",
+   "ae",
+   "bd",
+   "be"
+  ],
+  "residual_degrees": [
+   [
+    0,
+    0,
+    0,
+    2,
+    2,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    2
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    2,
+    2,
+    0
+   ],
+   [
+    4,
+    4,
+    4,
+    2,
+    0,
+    0,
+    0
+   ],
+   [
+    4,
+    4,
+    4,
+    0,
+    2,
+    0,
+    0
+   ],
+   [
+    4,
+    4,
+    4,
+    2,
+    0,
+    0,
+    0
+   ],
+   [
+    4,
+    4,
+    4,
+    0,
+    2,
+    0,
+    0
+   ]
+  ],
+  "delta_res": 68,
+  "closing_degree": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   2
+  ],
+  "closing_affine_degree": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1
+  ],
+  "delta_close": 4,
+  "delta_res_affine": 58,
+  "delta_close_affine": 2,
+  "alpha_near": -24,
+  "alpha_sept": -26,
+  "equality_near": -100,
+  "equality_sept": -102,
+  "conic": {
+   "D": 5,
+   "ambient": 7,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [
+    "f",
+    "g"
+   ],
+   "regular_seed": false,
+   "steps": [],
+   "defining_degrees": [
+    58,
+    58
+   ],
+   "independent_marks": [
+    0,
+    1
+   ],
+   "coord_degrees": [
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     0,
+     4,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     0,
+     0,
+     4
+    ]
+   ],
+   "height_degree": 16,
+   "residual_basis": [
+    "de",
+    "dg",
+    "ef"
+   ],
+   "residual_degrees": [
+    [
+     0,
+     0,
+     0,
+     2,
+     2,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     2,
+     4,
+     0
+    ]
+   ],
+   "delta_res": 40,
+   "closing_degree": [
+    8,
+    8,
+    8,
+    0,
+    0,
+    4,
+    4
+   ],
+   "closing_affine_degree": [
+    8,
+    8,
+    8,
+    0,
+    0,
+    4,
+    4
+   ],
+   "delta_close": 32,
+   "delta_res_affine": 36,
+   "delta_close_affine": 32,
+   "alpha_near": -10,
+   "alpha_sept": -26,
+   "equality_near": -122,
+   "equality_sept": -138
+  },
+  "type": 53,
+  "members": 3,
+  "C_atlas": 10,
+  "marks": [
+   "",
+   "",
+   "abcdf,abceg",
+   ""
+  ],
+  "bank_members": 3,
+  "nominal_D": 5,
+  "rank_defect": 0,
+  "flat_near": -10,
+  "flat_sept": -12,
+  "flat_square_denom_sept": -11,
+  "calibrated_mass": 0.00012828683867100262,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 5,
+  "ambient": 7,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": false,
+  "steps": [],
+  "defining_degrees": [
+   40,
+   42
+  ],
+  "independent_marks": [
+   0,
+   1
+  ],
+  "coord_degrees": [
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  ],
+  "height_degree": 6,
+  "residual_basis": [
+   "de",
+   "dg",
+   "ef",
+   "ad",
+   "ae",
+   "bd",
+   "be"
+  ],
+  "residual_degrees": [
+   [
+    0,
+    0,
+    0,
+    2,
+    2,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    2
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    2,
+    2,
+    0
+   ],
+   [
+    4,
+    4,
+    4,
+    2,
+    0,
+    0,
+    0
+   ],
+   [
+    4,
+    4,
+    4,
+    0,
+    2,
+    0,
+    0
+   ],
+   [
+    4,
+    4,
+    4,
+    2,
+    0,
+    0,
+    0
+   ],
+   [
+    4,
+    4,
+    4,
+    0,
+    2,
+    0,
+    0
+   ]
+  ],
+  "delta_res": 68,
+  "closing_degree": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   2
+  ],
+  "closing_affine_degree": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1
+  ],
+  "delta_close": 4,
+  "delta_res_affine": 58,
+  "delta_close_affine": 2,
+  "alpha_near": -24,
+  "alpha_sept": -26,
+  "equality_near": -102,
+  "equality_sept": -104,
+  "conic": {
+   "D": 5,
+   "ambient": 7,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [
+    "f",
+    "g"
+   ],
+   "regular_seed": false,
+   "steps": [],
+   "defining_degrees": [
+    58,
+    72
+   ],
+   "independent_marks": [
+    0,
+    1
+   ],
+   "coord_degrees": [
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     0,
+     4,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     0,
+     0,
+     4
+    ]
+   ],
+   "height_degree": 16,
+   "residual_basis": [
+    "de",
+    "ae",
+    "ef"
+   ],
+   "residual_degrees": [
+    [
+     0,
+     0,
+     0,
+     2,
+     2,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     2,
+     4,
+     0
+    ]
+   ],
+   "delta_res": 36,
+   "closing_degree": [
+    8,
+    8,
+    8,
+    0,
+    0,
+    4,
+    4
+   ],
+   "closing_affine_degree": [
+    8,
+    8,
+    8,
+    0,
+    0,
+    4,
+    4
+   ],
+   "delta_close": 32,
+   "delta_res_affine": 32,
+   "delta_close_affine": 32,
+   "alpha_near": -8,
+   "alpha_sept": -24,
+   "equality_near": -134,
+   "equality_sept": -150
+  },
+  "type": 54,
+  "members": 1,
+  "C_atlas": 10,
+  "marks": [
+   "",
+   "",
+   "abcdf",
+   "abcdeg"
+  ],
+  "bank_members": 1,
+  "nominal_D": 5,
+  "rank_defect": 0,
+  "flat_near": -10,
+  "flat_sept": -12,
+  "flat_square_denom_sept": -11,
+  "calibrated_mass": 8.907371815697617e-08,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 5,
+  "ambient": 7,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": false,
+  "steps": [],
+  "defining_degrees": [
+   40,
+   40
+  ],
+  "independent_marks": [
+   0,
+   1
+  ],
+  "coord_degrees": [
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  ],
+  "height_degree": 6,
+  "residual_basis": [
+   "dg",
+   "ef",
+   "eg",
+   "ad",
+   "ag",
+   "bd",
+   "bg",
+   "cg"
+  ],
+  "residual_degrees": [
+   [
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    2
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    2,
+    2,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    2
+   ],
+   [
+    4,
+    4,
+    4,
+    2,
+    0,
+    0,
+    0
+   ],
+   [
+    4,
+    4,
+    4,
+    0,
+    0,
+    0,
+    2
+   ],
+   [
+    4,
+    4,
+    4,
+    2,
+    0,
+    0,
+    0
+   ],
+   [
+    4,
+    4,
+    4,
+    0,
+    0,
+    0,
+    2
+   ],
+   [
+    4,
+    4,
+    4,
+    0,
+    0,
+    0,
+    2
+   ]
+  ],
+  "delta_res": 82,
+  "closing_degree": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   2
+  ],
+  "closing_affine_degree": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1
+  ],
+  "delta_close": 4,
+  "delta_res_affine": 71,
+  "delta_close_affine": 2,
+  "alpha_near": -31,
+  "alpha_sept": -33,
+  "equality_near": -107,
+  "equality_sept": -109,
+  "conic": {
+   "D": 5,
+   "ambient": 7,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [
+    "f",
+    "g"
+   ],
+   "regular_seed": false,
+   "steps": [],
+   "defining_degrees": [
+    40,
+    58
+   ],
+   "independent_marks": [
+    0,
+    1
+   ],
+   "coord_degrees": [
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     0,
+     4,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     0,
+     0,
+     4
+    ]
+   ],
+   "height_degree": 16,
+   "residual_basis": [
+    "cg",
+    "dg",
+    "ef",
+    "eg"
+   ],
+   "residual_degrees": [
+    [
+     4,
+     4,
+     4,
+     0,
+     0,
+     0,
+     4
+    ],
+    [
+     4,
+     4,
+     4,
+     2,
+     0,
+     0,
+     4
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     2,
+     4,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     2,
+     0,
+     4
+    ]
+   ],
+   "delta_res": 70,
+   "closing_degree": [
+    8,
+    8,
+    8,
+    0,
+    0,
+    4,
+    4
+   ],
+   "closing_affine_degree": [
+    8,
+    8,
+    8,
+    0,
+    0,
+    4,
+    4
+   ],
+   "delta_close": 32,
+   "delta_res_affine": 67,
+   "delta_close_affine": 32,
+   "alpha_near": -25,
+   "alpha_sept": -41,
+   "equality_near": -119,
+   "equality_sept": -135
+  },
+  "type": 51,
+  "members": 1,
+  "C_atlas": 11,
+  "marks": [
+   "",
+   "",
+   "abcde,abcdf",
+   ""
+  ],
+  "bank_members": 1,
+  "nominal_D": 5,
+  "rank_defect": 0,
+  "flat_near": -12,
+  "flat_sept": -14,
+  "flat_square_denom_sept": -13,
+  "calibrated_mass": 7.736519730619408e-07,
+  "pricing_flag": false,
+  "failed_charts": []
+ },
+ {
+  "D": 4,
+  "ambient": 5,
+  "rational_chart": false,
+  "seed": "abc",
+  "anchored": [],
+  "regular_seed": false,
+  "steps": [
+   [
+    "abcd",
+    "d"
+   ],
+   [
+    "abce",
+    "e"
+   ]
+  ],
+  "defining_degrees": [
+   0,
+   0,
+   50
+  ],
+  "independent_marks": [
+   0,
+   1,
+   2
+  ],
+  "coord_degrees": [
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  ],
+  "height_degree": 9,
+  "residual_basis": [
+   "ag",
+   "bg",
+   "cf",
+   "cg",
+   "dg",
+   "eg"
+  ],
+  "residual_degrees": [
+   [
+    4,
+    4,
+    4,
+    0,
+    2,
+    0,
+    0
+   ],
+   [
+    4,
+    4,
+    4,
+    0,
+    2,
+    0,
+    0
+   ],
+   [
+    4,
+    4,
+    4,
+    2,
+    0,
+    0,
+    0
+   ],
+   [
+    4,
+    4,
+    4,
+    0,
+    2,
+    0,
+    0
+   ],
+   [
+    4,
+    4,
+    4,
+    0,
+    2,
+    0,
+    0
+   ],
+   [
+    4,
+    4,
+    4,
+    0,
+    2,
+    0,
+    0
+   ]
+  ],
+  "delta_res": 84,
+  "closing_degree": [
+   0,
+   0,
+   0,
+   2,
+   2,
+   0,
+   0
+  ],
+  "closing_affine_degree": [
+   0,
+   0,
+   0,
+   1,
+   1,
+   0,
+   0
+  ],
+  "delta_close": 4,
+  "delta_res_affine": 78,
+  "delta_close_affine": 2,
+  "alpha_near": -34,
+  "alpha_sept": -36,
+  "equality_near": -82,
+  "equality_sept": -84,
+  "conic": {
+   "D": 4,
+   "ambient": 5,
+   "rational_chart": false,
+   "seed": "abc",
+   "anchored": [
+    "f",
+    "g"
+   ],
+   "regular_seed": false,
+   "steps": [
+    [
+     "abcd",
+     "d"
+    ],
+    [
+     "abce",
+     "e"
+    ]
+   ],
+   "defining_degrees": [
+    0,
+    0,
+    68
+   ],
+   "independent_marks": [
+    0,
+    1,
+    2
+   ],
+   "coord_degrees": [
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     4,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     4,
+     0,
+     0
+    ]
+   ],
+   "height_degree": 16,
+   "residual_basis": [
+    "cf",
+    "cg",
+    "dg",
+    "eg"
+   ],
+   "residual_degrees": [
+    [
+     4,
+     4,
+     4,
+     4,
+     0,
+     0,
+     0
+    ],
+    [
+     4,
+     4,
+     4,
+     0,
+     4,
+     0,
+     0
+    ],
+    [
+     6,
+     6,
+     6,
+     0,
+     4,
+     0,
+     0
+    ],
+    [
+     6,
+     6,
+     6,
+     0,
+     4,
+     0,
+     0
+    ]
+   ],
+   "delta_res": 76,
+   "closing_degree": [
+    8,
+    8,
+    8,
+    4,
+    4,
+    0,
+    0
+   ],
+   "closing_affine_degree": [
+    8,
+    8,
+    8,
+    4,
+    4,
+    0,
+    0
+   ],
+   "delta_close": 32,
+   "delta_res_affine": 76,
+   "delta_close_affine": 32,
+   "alpha_near": -30,
+   "alpha_sept": -46,
+   "equality_near": -96,
+   "equality_sept": -112
+  },
+  "type": 14,
+  "members": 1,
+  "C_atlas": 8,
+  "marks": [
+   "",
+   "abcd,abce",
+   "abdef",
+   ""
+  ],
+  "bank_members": 1,
+  "nominal_D": 4,
+  "rank_defect": 0,
+  "flat_near": -8,
+  "flat_sept": -10,
+  "flat_square_denom_sept": -9,
+  "calibrated_mass": 0,
+  "pricing_flag": false,
+  "failed_charts": []
+ }
+]

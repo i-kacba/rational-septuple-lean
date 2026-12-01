@@ -1,9 +1,10 @@
+#include <algorithm>
 #include <array>
+#include <cstdlib>
 #include <cstdint>
 #include <fstream>
 #include <iostream>
 #include <map>
-#include <set>
 #include <vector>
 
 constexpr int N = 10, D = 6, Pairs = 15, Marks = 6;

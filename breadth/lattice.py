@@ -19,8 +19,9 @@ def sqrt_upper(q):
 def duplication_limits(E):
     b2, b4, b6, b8 = (int(E[i]) for i in range(5, 9))
     C = max(1+abs(b4)+2*abs(b6)+abs(b8), 4+abs(b2)+2*abs(b4)+abs(b6))
-    # Coefficient bound for the homogeneous Bezout identities obtained
-    # by taking the adjugate of the 8x8 Sylvester matrix.
+    # The Sylvester matrix columns have l1 norm <= C. Hadamard gives
+    # <= C^7 per adjugate entry, hence <= 8*C^7 per Bezout identity.
+    # Retain the pilot's looser coefficient bound for reproducibility.
     return log_upper(C), log_upper(5040*C**7)
 
 

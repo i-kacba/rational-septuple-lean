@@ -1041,6 +1041,102 @@ The three coordinate or line covers have degree eight over the displayed project
 The explicit pole replays check the rational projections where either fifth's parent product becomes one on the first three slices, as well as \(r=\pm1,\pm1/2\) on the varying-\(r\) slices. They give no further return. [Fixed \(\eta\) sieve](as039_eta_sieve.json) · [Fixed \(r\) sieve](as039_r_sieve.json) · [Line sieve](as039_line_sieve.json) · [Constant-level sieve](as039_level_sieve.json) · [Fixed \(\eta\) poles](as039_eta_poles.json) · [Fixed \(r\) poles](as039_r_poles.json) · [Line poles](as039_line_poles.json)
 
 
+## 14. Height pricing of the 54 near-septuple types
+
+The degree calculation covers all 54 atlas types and their 100 controls. The main model flags types **3, 8, 11, 2 and 5** with septuple exponents \(2,0,0,0,0\). An equally explicit choice that builds two anchor square conditions into each loose endpoint gives exponents \(-8,-2,-2,-8,-8\) on the same types. Its maximum over the inventory is \(-2\). These flags are sensitive to the chart. The rankings are heuristic prices for a height shell. They give no all-height exclusion or infinitude statement. [Strategy and price model](../panel/computational.md#top-2-price-every-family-by-residual-septuple-mass-and-look-for-an-uncapped-locus) · [Atlas](../nearfam/atlas.tsv) · [Ranked TSV](atlas_pricing.tsv)
+
+### Computing the prices
+
+For each marked system, take a regular triple when available, using \(a,s\), \(b=(s^2-1)/a\), \(c=a+b+2s\). Otherwise use the three-parameter Lasić chart on a triple of passing edges. Apply a maximal chain of marked regular fourth and fifth extensions whose parent edges are already rooted. Both signs are available when needed to avoid zero entries or collisions. Keep the remaining labels as independent physical coordinates on this rational ambient chart. The procedure realizes zero to three extension steps per type. The sensitivity chart replaces each still-free endpoint \(f\) or \(g\) by the conic parametrization through the two available core anchors \(a,b\), using \(w=2(at-b)/(b-at^2)\) and the entry \(w(w+2)/a\). This imposes the two anchor squares and leaves the same number of parameters. The chart and exact degree calculations require seconds. [Implementation](atlas_pricing.py) · [Per-chart data](atlas_pricing.json)
+
+The exact rational Jacobian rank at each representative agrees with the atlas rank. The dimension used is \(D=7-\operatorname{rank}J\). It is exact at 50 controls where the equations are independent. For types 6, 23, 24 and 35 the rank falls one short of the equation count, so \(D\) is a tangent-space upper bound there. The chart still carries independent unsolved mark equations in every row. Thus its rational parametrization is of an ambient chart with some marks and square roots built in. A dominating rational parametrization of the full marked component remains unestablished. [Atlas generator and identity basis](../nearfam/atlas.py) · [Control data](../nearfam/census.json)
+
+For each gate \(q=N/D_q\), remove the even factors of \(ND_q\) and count its multidegree, including the odd pole at each parameter infinity. This is the degree in homogeneous parameter heights. The affine degrees are also in the TSV. The independent good-edge basis is obtained modulo the regularity square-class identities and all squares already built into the chart. The cheapest independent edge generators take priority. For a balanced box in the chart parameters, the conditional prices are
+
+\[
+\widehat\alpha_{\rm near}=2D-\delta_{\rm good}/2,\qquad
+\widehat\alpha_7=2D-(\delta_{\rm good}+\delta_{fg})/2.
+\]
+
+The parameter height is the maximum reduced numerator or denominator of the chart inputs. Different maps have different height inflation into tuple coordinates. The JSON records the individual coordinate degrees. The TSV gives their maximum total multidegree \(h\), which would rescale a balanced-box price by \(1/h\) under generic height growth. An exponent below zero prices decay of the newly searched shell. The conditional prices make the marked dimension available at the same parameter height. In particular, specializing to the unsolved equations can change the degrees, split the square classes, or change the counting measure. The resulting order ranks those chart assumptions. [Exact degree and height data](atlas_pricing.json)
+
+The TSV includes two controls. The flat physical-coordinate price uses \(\delta=4\) for each unresolved gate and flags 29 types, discarding the real growth of the dependent entries. The literal equality price starts with \(2d_{\rm chart}\), subtracts the degrees of the independent unsolved defining numerators as exact-zero costs, and then subtracts the gate prices. Its septuple exponents range from \(-264\) to \(-37\) in the main chart. It treats the unsolved equations as random integer equalities and penalizes their algebraic structure heavily. Neither control furnishes an exponent for the intrinsic marked locus. [Definitions and sensitivity columns](atlas_pricing.tsv)
+
+### Ranked table
+
+Sort by the main septuple price, then the main near price, then the calibrated last-gate mass on the controls. The calibration uses \(5/(2\sqrt{N})\) for positive failing radicands with square reduced denominator and numerator \(N\). The sum is 0.036, matching the strategist’s estimate before square-part corrections. The near price has Spearman correlation \(0.016\) with the observed type sizes, \(0.014\) with the conic chart. With only the 92 bank controls the corresponding values are \(0.010\) and \(0.012\). The catalogue sizes give essentially no validation of either ranking. [Calibrated mass](atlas_pricing.tsv) · [Strategist’s calibration](../panel/computational.md#22-the-worlds-near-septuples-priced)
+
+| Rank | Type | Controls | \(D\) | \(\delta_{\rm good}\) | \(\delta_{fg}\) | \(\widehat\alpha_{\rm near}\) | \(\widehat\alpha_7\) | Conic \((\widehat\alpha_{\rm near},\widehat\alpha_7)\) | Flag |
+|---:|---:|---:|---:|---:|---:|---:|---:|:---:|---|
+
+| 1 | 3 | 1 | 2 | 0 | 4 | 4 | 2 | 4, -8 | Nonnegative |
+| 2 | 8 | 1 | 2 | 0 | 8 | 4 | 0 | 4, -2 | Nonnegative |
+| 3 | 11 | 1 | 2 | 0 | 8 | 4 | 0 | 4, -2 | Nonnegative |
+| 4 | 2 | 1 | 2 | 4 | 4 | 2 | 0 | 4, -8 | Nonnegative |
+| 5 | 5 | 1 | 2 | 4 | 4 | 2 | 0 | 4, -8 | Nonnegative |
+| 6 | 47 | 9 | 3 | 0 | 14 | 6 | -1 | 6, -5 | Anchored geometry |
+| 7 | 40 | 4 | 3 | 0 | 14 | 6 | -1 | 6, -5 | — |
+| 8 | 41 | 2 | 3 | 0 | 14 | 6 | -1 | 6, -5 | — |
+| 9 | 27 | 1 | 2 | 0 | 12 | 4 | -2 | 4, -2 | — |
+| 10 | 7 | 1 | 2 | 4 | 8 | 2 | -2 | 4, -2 | — |
+| 11 | 37 | 1 | 2 | 0 | 14 | 4 | -3 | 4, -7 | — |
+| 12 | 34 | 2 | 2 | 0 | 14 | 4 | -3 | 4, -7 | — |
+| 13 | 33 | 1 | 2 | 0 | 14 | 4 | -3 | 4, -7 | — |
+| 14 | 29 | 4 | 2 | 0 | 14 | 4 | -3 | 4, -7 | — |
+| 15 | 38 | 1 | 2 | 0 | 14 | 4 | -3 | 4, -7 | — |
+| 16 | 18 | 1 | 2 | 0 | 14 | 4 | -3 | 4, -7 | — |
+| 17 | 28 | 1 | 2 | 0 | 14 | 4 | -3 | 4, -7 | — |
+| 18 | 32 | 1 | 2 | 0 | 14 | 4 | -3 | 4, -7 | — |
+| 19 | 36 | 1 | 2 | 0 | 14 | 4 | -3 | 4, -7 | — |
+| 20 | 21 | 1 | 2 | 0 | 14 | 4 | -3 | 4, -7 | — |
+| 21 | 4 | 1 | 3 | 14 | 4 | -1 | -3 | 4, -8 | — |
+| 22 | 1 | 3 | 3 | 14 | 4 | -1 | -3 | -1, -13 | — |
+| 23 | 9 | 1 | 3 | 12 | 8 | 0 | -4 | 2, -4 | — |
+| 24 | 30 | 1 | 1 | 0 | 14 | 2 | -5 | 2, -9 | — |
+| 25 | 31 | 1 | 1 | 0 | 14 | 2 | -5 | 2, -9 | — |
+| 26 | 35 | 1 | 1 | 0 | 14 | 2 | -5 | 2, -9 | — |
+| 27 | 10 | 1 | 3 | 14 | 8 | -1 | -5 | 3, -3 | — |
+| 28 | 16 | 3 | 2 | 0 | 24 | 4 | -8 | 4, -8 | — |
+| 29 | 15 | 2 | 2 | 0 | 24 | 4 | -8 | 4, -8 | — |
+| 30 | 22 | 2 | 3 | 14 | 14 | -1 | -8 | 6, -5 | — |
+| 31 | 42 | 1 | 3 | 14 | 14 | -1 | -8 | 6, -5 | — |
+| 32 | 17 | 1 | 2 | 14 | 14 | -3 | -10 | -7, -18 | — |
+| 33 | 45 | 1 | 3 | 18 | 14 | -3 | -10 | -8, -19 | — |
+| 34 | 39 | 1 | 3 | 18 | 14 | -3 | -10 | -10, -21 | — |
+| 35 | 23 | 1 | 2 | 14 | 14 | -3 | -10 | -3, -14 | Elliptic quotient, rank 0 |
+| 36 | 19 | 1 | 2 | 14 | 14 | -3 | -10 | 4, -7 | — |
+| 37 | 20 | 1 | 2 | 14 | 14 | -3 | -10 | -4, -15 | — |
+| 38 | 52 | 6 | 4 | 32 | 4 | -8 | -10 | 0, -16 | Anchored geometry |
+| 39 | 25 | 1 | 3 | 28 | 4 | -8 | -10 | 6, -10 | — |
+| 40 | 13 | 2 | 3 | 28 | 4 | -8 | -10 | -2, -18 | — |
+| 41 | 24 | 2 | 3 | 28 | 4 | -8 | -10 | -5, -21 | — |
+| 42 | 12 | 1 | 4 | 30 | 8 | -7 | -11 | -9, -15 | — |
+| 43 | 44 | 1 | 3 | 28 | 14 | -8 | -15 | -1, -12 | — |
+| 44 | 46 | 1 | 3 | 28 | 14 | -8 | -15 | 6, -5 | — |
+| 45 | 6 | 1 | 3 | 36 | 8 | -12 | -16 | -10, -16 | — |
+| 46 | 43 | 1 | 3 | 32 | 14 | -10 | -17 | -3, -14 | — |
+| 47 | 49 | 4 | 4 | 46 | 14 | -15 | -22 | -13, -24 | — |
+| 48 | 50 | 1 | 4 | 46 | 14 | -15 | -22 | -13, -24 | — |
+| 49 | 48 | 2 | 4 | 46 | 14 | -15 | -22 | -8, -19 | — |
+| 50 | 26 | 12 | 4 | 56 | 4 | -20 | -22 | -11, -27 | Anchored geometry |
+| 51 | 53 | 3 | 5 | 68 | 4 | -24 | -26 | -10, -26 | — |
+| 52 | 54 | 1 | 5 | 68 | 4 | -24 | -26 | -8, -24 | — |
+| 53 | 51 | 1 | 5 | 82 | 4 | -31 | -33 | -25, -41 | — |
+| 54 | 14 | 1 | 4 | 84 | 4 | -34 | -36 | -30, -46 | — |
+
+### Comparison with the anchored geometry
+
+The full atlas systems for 26, 47 and 52 have dimensions **4, 3 and 4** at their controls. Fixing a pair gives the two-dimensional 26 and 52 slices and a curve in type 47. Fixing a third anchor on 26 and 52 also gives curves. The prices below concern the full atlas marks. The geometry concerns the stated fixed-anchor slices. [Control relabelling and marks](../refl/atlas_busy.py) · [Exact anchored covers](../refl/atlas_busy_covers.jsonl) · [Type 47 plane models](../refl/atlas47_plane.jsonl)
+
+| Type | Controls | Main near / septuple | Conic near / septuple | Geometry on the tested slices |
+|---:|---:|---|---|---|
+| 26 | 12 | \(-20,-22\) | \(-11,-27\) | All 12 rooted triple slices have genus 49 before the last gate and 161 after it. The separate Konavle component has genus 17 after closure. |
+| 47 | 9 | \(6,-1\) | \(6,-5\) | All nine fixed-pair controls give \((20,20)\) projected curves. The best genus lower bounds on their finite-field images are 83–85. |
+| 52 | 6 | \(-8,-10\) | \(0,-16\) | All six rooted triple slices have genus 33 before the last gate and 113 after it. |
+
+No confirmed closing cover of genus at most one or of K3 type is available in this inventory. In particular, a small closing bidegree on a partial rational chart does not establish such a cover. Type 23 does have a genus-one **necessary quotient** of the fixed-ratio closing test. Its rank is zero and the full pencil has genus 17. The analysed moving full completion surface on that branch has Kodaira dimension two. Other known restrictions include the genus-33 AS039 fibre of type 19, the genus-15 olive branch of type 29 and the genus-23 Paper 72 completion of type 35. These results concern their specified branches. The five nonnegative flags and the other unclassified components remain heuristic or geometrically open. [Near-family geometry](../nearfam/REPORT.md#explicit-branches-and-rational-point-status) · [AS025 quotients and surfaces](../nearfam/REPORT.md#rank-zero-exclusion-for-the-fixed-ratio-as025-branches) · [AS039](#13-the-split-s_3-surface-through-as039)
+
+
 ## Lean statements
 
 The statements below specify the algebraic handoff for Lean 4 and Mathlib. Existing Lean results are named where they apply. The additional identities and finite verification goals below are pending formalization. For the conclusion over `ℚ`, use `S = Finset.univ.image X` for `X : Fin 7 → ℚ`. Given `Function.Injective X`, `∀ i, X i ≠ 0`, and `∀ i < j, W i j ^ 2 = 1 + X i * X j`, conclude `DiophantineTuple.IsRationalDiophantineTuple S ∧ S.card = 7`. The algebraic witness identities below work over any field of characteristic zero.

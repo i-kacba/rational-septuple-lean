@@ -17,7 +17,8 @@ from sx import is_sq, septuple_ok
 import cypari2
 from cysignals.alarm import alarm, cancel_alarm, AlarmInterrupt
 pari = cypari2.Pari()
-pari.allocatemem(400 * 10**6)
+pari.allocatemem(800 * 10**6)
+pari.default('parisizemax', 3 * 10**9)
 
 inp, outp, wi, nw, B6, B5 = sys.argv[1], sys.argv[2], int(sys.argv[3]), int(sys.argv[4]), int(sys.argv[5]), int(sys.argv[6])
 Hmax = int(sys.argv[7]) if len(sys.argv) > 7 else 10**400
@@ -90,6 +91,8 @@ with open(outp, 'a') as fo:
             res['B6'] = B6
         except AlarmInterrupt:
             pts = []; res['B6'] = 'timeout'
+        except cypari2.PariError:
+            cancel_alarm(); pts = []; res['B6'] = 'pari-error'
         for e in pts:
             v = [1 + x * e for x in xs]
             nsq = sum(1 for z in v if z == 0 or is_sq(z))
@@ -112,6 +115,8 @@ with open(outp, 'a') as fo:
                 cancel_alarm()
             except AlarmInterrupt:
                 q5s.append('timeout'); continue
+            except cypari2.PariError:
+                cancel_alarm(); q5s.append('pari-error'); continue
             q5s.append(len(pts))
             for e in pts:
                 if e == xs[j] or e in xs:

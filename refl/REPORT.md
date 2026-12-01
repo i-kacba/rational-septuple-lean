@@ -321,6 +321,61 @@ example (a b c d l : ℚ) :
   edge_rescaling a b c d l
 ```
 
+## Three populated near-septuple atlas types
+
+Through each of the 27 known near-septuples of types 26, 47 and 52 there is an explicit surface of **Kodaira dimension two**. Adding the missing square preserves general type on every component dominating such a surface. The full marked loci have dimensions four, three and four, respectively, at the known points. The surface and curve results below concern the indicated cuts. The bounded search recovered the 27 known sets and found no rational septuple. [Atlas](../nearfam/atlas.tsv) · [Control coordinates and relabelling](atlas_busy.py) · [Search results](atlas_busy_search.jsonl)
+
+Write the entries as $a,b,c,d,e,f,g$. For a label set $S$ of size four or five let $R(S)=(\sigma_1-\sigma_5)^2-4(1+\sigma_2+\sigma_4)$, with elementary symmetric polynomials on $S$. Each listed mark imposes $R(S)=0$. Adjoin the individual square roots of $1+x_i x_j$ on the 20 edges other than $fg$. The closing cover adds $w^2=1+fg$. At the controls all 21 radicands are nonzero and the marked Jacobian has full row rank, so adjoining the 20 roots preserves the indicated local dimension. The surfaces and curves are taken on components through the corresponding signed points. [Census](../nearfam/census.json) · [Equations and ordinary-point checks](atlas_busy.py)
+
+| Type | Controls | Marks | Full dimension | Surface cut at the control | Curve cut at the control | Near genus | Genus after closure |
+|---|---:|---|---:|---|---|---:|---:|
+| 26 | 12 | $abcd,abcef,abdeg$ | 4 | Fix $abce,d$ | Fix $a,b,c$ | 49 | 161 |
+| 47 | 9 | $abcf,abdef,abcdg,acdeg$ | 3 | Fix $abce$ | Fix $a,b$ | $\ge101$ | $\ge273$ |
+| 52 | 6 | $abcdf,abcef,abdeg$ | 4 | Fix $abcd,e$ | Fix $a,b,c$ | 33 | 113 |
+
+In the surface column a four-letter expression denotes the **product** of its four entries. For example, type 26 fixes two scalars, the product $abce$ and the entry $d$. The curve column gives a separate coordinate slice.
+
+### A canonical map on the product slices
+
+Fix a quartet omitting at least one of $f,g$, and fix its product $M\ne0,1$. Each of its three partitions into two pairs gives a map to the same elliptic curve
+$$
+ E_M:\quad Y^2=U(U+1)(U+M),\qquad
+ U=x_i x_j,\quad Y=U\sqrt{1+U}\sqrt{1+M/U}.
+$$
+Resolve the maps on a smooth projective model of the signed surface. The three pullbacks of $dU/Y$ are regular one-forms. Their pairwise wedges are global sections of the canonical bundle. In local coordinates $s,t$, write the rows of the pulled-back differentials as $A,B$. The canonical sections give the projective map represented by $N=A\times B$. A nonzero $\det(N,\partial_sN,\partial_tN)$ proves that its image has dimension two, hence $\kappa=2$. This also rules out a dominant rational two-parameter parametrization and a genus-zero or genus-one fibration of the certified surface. Finite dominant covers in characteristic zero pull back its canonical sections, so the conclusion applies to the closing cover as well.
+
+At each control, the implicit equations plus two local parameters have an invertible seven-by-seven Jacobian. Their second-order expansions give the determinant over a good finite field. Multiplying each elliptic differential by its nonzero value of $Y$ at the control clears its constant denominator. A nonzero determinant in reduction certifies a nonzero characteristic-zero determinant. This test succeeds for 287 control/quartet pairs of type 26, 215 of type 47 and 149 of type 52. The cuts in the table each succeed at every control of their type. These 651 results count tests, and several controls can lie on the same component. [Second-jet calculation](atlas_gauss.py) · [Parameters, normals and determinants](atlas_busy_gauss.jsonl)
+
+### Fixed-pair surfaces of types 26 and 52
+
+Fix $a,b$ at a control and choose $r^2=1+ab$. The conic $s^2=1+ax,\ t^2=1+bx$ has parameter $k=(t-1)/(s-1)$, with
+$$
+ s=(ak^2-2ak+b)/(ak^2-b),\qquad t=1+k(s-1),\qquad X(k)=(s^2-1)/a.
+$$
+The map $X$ has degree four, with branch values $-1/a,-1/b,\infty$ and two double poles.
+
+For **type 26**, take $c=X(k), e=X(l)$. The regular mate $d=a+b+c+2abc+2rst$ has the same branch values as $c$. Indeed $(s,t)\mapsto(rs+at,bs+rt)$ is an automorphism of the signed conic with determinant one. Changing the sign of a root handles the other mate. The equations for $\sqrt{1+ce}$ and $\sqrt{1+de}$ give a bidouble cover of $\mathbb P^1_k\times\mathbb P^1_l$. Each branch divisor is smooth and geometrically integral of bidegree $(4,4)$. On either divisor the two degree-four maps are related by $x\mapsto-1/x$, and their branch sets $\{-1/a,-1/b,\infty\}$ and $\{a,b,0\}$ are disjoint. The two Galois covers therefore have no common nontrivial subcover. The divisors are distinct and all poles have even order. Where they meet with contact order $m$, the local bidouble cover has equation $z_1^2-z_2^2=y^m$ up to analytic coordinates. Its singularities are rational double points. The canonical divisor pulls back $\mathcal O(2,2)$, proving general type on the bidouble cover. The remaining signed fifths and edge roots give finite extensions on the ordinary locus.
+
+For **type 52**, take $c=X(k), f=X(l)$. The distinct regular fifths $d,e$ of $a,b,c,f$ solve $A T^2-2NT+C=0$, with $A=(1-abcf)^2$ and $C=R(abcf)$. Hence $1+de=(A+C)/A$. In $(c,f)$, the branch equation $A+C=0$ has bidegree $(2,2)$. At all six controls its projection has squarefree quartic discriminant and no vertical component. By symmetry the same holds for the other projection. It meets the six branch lines of the two conic maps transversely and avoids their nine intersections. Consequently its pullback is smooth of bidegree $(8,8)$, and the double cover again has canonical bundle pulled back from $\mathcal O(2,2)$. The near surface and its closure under the last square dominate this model generically finitely. This gives fixed-pair surfaces of general type at all 18 controls of types 26 and 52. [Branch calculation](atlas_anchors.py) · [Exact quartics and intersection checks](atlas52_branch.jsonl)
+
+### The last square on anchored curves
+
+For **type 26**, fix $a,b,c$ and choose the regular mate $d$ through the control. Vary $e$ and adjoin the four roots of $1+ue$ for $u=a,b,c,d$. The resulting curve has genus five. On it the signed regular fifths $f,g$ on $abce,abde$ are functions. The remaining near conditions adjoin $\sqrt{1+df},\sqrt{1+cg}$. These give a degree-four cover with 32 geometric branch points on the genus-five base. Including $\sqrt{1+fg}$ gives a degree-eight cover with branch union 64 on that same base. Riemann–Hurwitz gives genera **49 and 161**. The last double cover has 128 branch points on the near curve.
+
+For **type 52**, fix $a,b,c$ and vary $f$. Start with the three roots of $1+uf$ for $u=a,b,c$ and adjoin $\sqrt{A+C}$ for the two regular fifths $d,e$. This base curve has genus nine. The regular fifth $g$ of $abde$ is a function on it. The near curve adjoins $\sqrt{1+cg}$, giving degree two with 32 branch points. Including $\sqrt{1+fg}$ gives degree four with branch union 80 on the same base. The genera are **33 and 113**, with 96 branch points on the last double cover.
+
+For both types the counts hold in characteristic zero for every control. The calculation factors the exact norms of the radicands after clearing square denominators. At each candidate place, including infinity, it expands all sign choices at a split good reduction. The sum of the resulting orders, divided by the inertia index, equals the valuation of the exact norm. Thus no sheet acquired extra vanishing on reduction. The parity vectors span the full character space at each stage, which proves geometric connectedness. For a degree-$2^r$ multiquadratic cover of a genus-$h$ curve with $b$ geometric branch points the genus is $1+2^r(h-1)+2^{r-2}b$. [Norms and local orders](atlas_busy_covers.py) · [Branch counts for all 18 controls](atlas_busy_covers.jsonl)
+
+For **type 47**, fix $a,b$, put $c=X(k), d=X(l)$, and let $f$ be the regular mate of $c$. Eliminate $e,g$ from their fifth equations on $abdf,abcd$ and the last mark on $acdeg$. At each of the nine controls, modulo 1009, the three equations have Jacobian rank three. After removing guard factors the plane image has a unique multiplicity-one factor through the control, smooth there and of bidegree $(20,20)$. Its irreducibility over the residue field and its smooth rational point imply geometric irreducibility. The arithmetic genus is 361. Resolving the singularities, including those above infinity and at infinitely near points, gives total $\delta=260$ in each case. Both projection directions give **geometric genus 101 in reduction**. [Eliminants and factors](atlas47_plane.jsonl) · [Normalization](atlas47_genus.py) · [First projection](atlas47_genus.jsonl) · [Second projection](atlas47_genus_other.jsonl)
+
+On that plane factor a linear remainder $Lg+K=0$ recovers $g$. Writing $f=f_n/f_d$ gives $1+fg=(f_dL-f_nK)/(f_dL)$. Away from poles, leading-coefficient zeros and projection ramification, the odd valuations of its norm certify at least 144 geometric branch points. Its double cover therefore has genus at least $2\cdot101-1+144/2=273$ in reduction. The smooth marked germs lift. After semistable reduction the genus of a component of the special fibre bounds the genus of its geometric generic source from below, and any further finite signed cover preserves these lower bounds. Thus the characteristic-zero anchored curves have genus **at least 101 before and 273 after closure**. The exact characteristic-zero genera remain open. [Closing function and odd norm factors](atlas47_plane.py) · [Branch counts in both projections](atlas47_plane.jsonl)
+
+### Rational points and comparison with the height ranking
+
+On compute-host the search fixed $a,b$ at each control. It tried rational slopes $(k,l)$ both in $H(k),H(l)\le8$ and in $H(k-k_0),H(l-l_0)\le8$ about the known point, where $H(n/d)=\max(|n|,d)$ in lowest terms. The two free entries were $(c,e),(c,d),(c,f)$ for types 26, 47 and 52. After deduplication within each control there were 176,508, 132,381 and 88,254 ordered pairs, respectively. Regular extensions were reconstructed exactly and all 21 square conditions checked on each surviving ordinary candidate. The 397,143 trials yielded 12, 9 and 12 labelled near hits. The extra six labels for type 52 interchange $d,e$. Up to permutation and common negation these are exactly the 27 known sets, each failing only at $fg$. [Search](atlas_busy_search.py) · [Per-control trials and hits](atlas_busy_search.jsonl) · [Verification on compute-host](atlas_busy_check.log)
+
+Regconf ranks types 26, 47 and 52 **50th, 6th and 38th** among 54 by its main septuple price. The respective exponents are $-22,-1,-10$ in the main chart and $-27,-5,-16$ in its conic chart. Even for type 47, the best-ranked of these three, the tested closing curves have genus at least 273. These exponents are heuristic and depend on the chart. The Kodaira dimensions of the full moving threefold and fourfolds and the existence of exceptional loci with further rational points remain open. [Regconf §14](../regconf/REPORT.md#14-height-pricing-of-the-54-near-septuple-types) · [Ranked prices](../regconf/atlas_pricing.tsv)
+
 ## Five-mark surfaces with all 21 squares forced
 
 The last eleven rows of the shared census contain at least **24 geometrically integral surfaces defined over $\mathbb Q$**. Every one of these 24 has ordinary points over $\mathbb R$ and every $\mathbb Q_p$, including at bad primes. No ordinary rational septuple was found. All eleven implications from the marked equations and guards to the 21 square conditions passed Lean's kernel check. The component count is a lower bound. [Definitions](five_surface_rows.json) · [Lean witnesses](FiveSurfaces.lean) · [Lean check](five_surface_lean.log)

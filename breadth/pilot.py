@@ -9,7 +9,7 @@ from time import monotonic, process_time
 
 from cysignals.alarm import AlarmInterrupt, alarm, cancel_alarm
 from cypari2 import Pari
-from gmpy2 import is_square, mpq
+from gmpy2 import is_square, isqrt, mpq
 from lattice import certified_ellipsoid, log_upper
 from sage.libs.eclib.interface import mwrank_EllipticCurve, mwrank_MordellWeil
 
@@ -19,6 +19,7 @@ minimal_model = pari('(E)->{my(v,F); F=ellminimalmodel(E,&v); [F,v]}')
 BOUND = 10**7
 SAT = 50
 TIMEOUT = 2
+EFFORT = 0
 
 
 def height(d):
@@ -63,11 +64,25 @@ def extension_points(triple):
     E0 = pari.ellinit([0, u+v+w, 0, u*v+u*w+v*w, u*v*w])
     E, change = minimal_model(E0)
     P0 = pari.ellchangepoint([0, int(h*scale**3)], change)
-    r, R, _, gens = pari.ellrank(E)
+    if EFFORT:
+        pair_roots = [a*b+1, a*c+1, b*c+1]
+        sy = mpq(1)
+        for q in pair_roots:
+            sy *= mpq(isqrt(q.numerator), isqrt(q.denominator))
+        S0 = pari.ellchangepoint([k, int(sy*scale**3)], change)
+        result = pari.ellrank(E, EFFORT, [P0, S0])
+    else:
+        result = pari.ellrank(E)
+    r, R, _, gens = result
     r, R = int(r), int(R)
+    if EFFORT and r != R:
+        em = mwrank_EllipticCurve([int(E[i]) for i in range(5)])
+        em.two_descent(verbose=False)
+        if em.certain():
+            r = R = int(em.rank())
+            gens = [pari([pari(int(x))/int(z), pari(int(y))/int(z)]) for x, y, z in em.gens()]
     if len(gens):
-        # PARI accepts partial-rank independent points, but the result then
-        # only enumerates that subgroup, even after finite-prime saturation.
+        # PARI's saturation removes small prime divisors of the index.
         gens = pari.ellsaturation(E, gens, SAT)
     certified = r == R == len(gens)
     if certified and len(gens):
@@ -81,6 +96,7 @@ def extension_points(triple):
         certified, _, _ = mw.saturate()
         if certified:
             gens = [pari([pari(int(x))/int(z), pari(int(y))/int(z)]) for x, y, z in mw.points()]
+            assert len(gens) == r
     torsion = pari.elltors(E)
     shifts = [P0]
     for g, o in zip(torsion[2], torsion[1]):
@@ -171,14 +187,18 @@ def evaluate(item):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('triples')
-    parser.add_argument('mode', choices=['random1', 'first10', 'smoke'])
+    parser.add_argument('mode', choices=['random1', 'first10', 'smoke', 'ids'])
     parser.add_argument('out')
     parser.add_argument('--workers', type=int, default=5)
     parser.add_argument('--timeout', type=int, default=2)
     parser.add_argument('--limit', type=int)
+    parser.add_argument('--ids')
+    parser.add_argument('--effort', type=int, default=0)
     args = parser.parse_args()
-    global TIMEOUT
+    global TIMEOUT, EFFORT
     TIMEOUT = args.timeout
+    EFFORT = args.effort
+    pari.allocatemem(8*10**6, 256*10**6)
     # Pass settings as inherited state so macOS' default spawn cannot reset
     # the configured per-triple timeout.
     from multiprocessing import get_context
@@ -188,6 +208,8 @@ def main():
         ids = sorted(random.Random(20261201).sample(range(n), n//100))
     elif args.mode == 'first10':
         ids = list(range(n//10))
+    elif args.mode == 'ids':
+        ids = list(map(int, open(args.ids)))
     else:
         ids = list(range(min(n, 100)))
     if args.limit is not None:
