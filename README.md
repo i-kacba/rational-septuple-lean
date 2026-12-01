@@ -28,7 +28,7 @@ direction. License: Apache-2.0.
 
 ## What is proved in Lean (selection)
 
-About 1,900 theorems/lemmas (`lean/Septuple`, `lean/Disproof`, `refl`, `honest`, `regconf`, `funcfield`); no file contains
+About 1,770 theorems/lemmas (`lean/Septuple`, `lean/Disproof`, `refl`, `honest`, `regconf`, `funcfield`); no file contains
 `sorry` or `native_decide`. Every file was checked with `lean/check.sh` (which rejects `sorry` and any axiom other
 than `propext`, `Classical.choice`, `Quot.sound`) by its author, and the results cited below were re-checked
 independently. Final audit (1 Dec 2026): every `.lean` file in `lean/Septuple`, `lean/Disproof`, `refl`, `honest`
